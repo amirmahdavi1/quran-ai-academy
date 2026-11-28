@@ -75,3 +75,6 @@ function init(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
+
+/* v340: standalone curriculum links on the homepage; independent of Mabadi progress. */
+(()=>{const add=()=>{const nav=document.getElementById("nav");if(!nav||document.getElementById("academy-resource-links"))return;const box=document.createElement("div");box.id="academy-resource-links";box.style.cssText="display:flex;flex-wrap:wrap;gap:12px;padding:10px 16px;align-items:center";for(const [href,title] of [["tafsir-sciences.html","تفسیر قرآن — المیزان"],["curriculum-roadmap.html","نقشه منابع آکادمی"]]){const a=document.createElement("a");a.href=href;a.textContent=title;a.style.cssText="font-weight:bold;color:#145b48;text-decoration:underline";box.append(a);}nav.before(box);};if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);else add();})();
