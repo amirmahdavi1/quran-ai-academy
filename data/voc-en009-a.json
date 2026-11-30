@@ -1,0 +1,724 @@
+{
+  "data": [
+    [
+      90,
+      "compile",
+      "v",
+      "kəmˈpaɪl",
+      "گردآوری یا تألیف کردن",
+      "collect",
+      "Compile a list of sources.",
+      "compile data"
+    ],
+    [
+      90,
+      "compilation",
+      "n",
+      "ˌkɒmpɪˈleɪʃən",
+      "مجموعه گردآوری‌شده یا گردآوری",
+      "collection",
+      "The compilation contains essays.",
+      "compilation of"
+    ],
+    [
+      90,
+      "apex",
+      "n",
+      "ˈeɪpeks",
+      "رأس یا اوج",
+      "peak",
+      "The tower marks the apex.",
+      "at the apex of"
+    ],
+    [
+      90,
+      "beneficence",
+      "n",
+      "bəˈnefɪsəns",
+      "نیکوکاری",
+      "benevolence",
+      "The foundation promotes beneficence.",
+      "غیرشمارا"
+    ],
+    [
+      90,
+      "beneficent",
+      "adj",
+      "bəˈnefɪsənt",
+      "نیکوکارانه",
+      "benevolent",
+      "The trust supports beneficent projects.",
+      "beneficial یعنی سودمند"
+    ],
+    [
+      90,
+      "exclude",
+      "v",
+      "ɪkˈskluːd",
+      "مستثنا یا محروم کردن",
+      "omit",
+      "Exclude irrelevant details.",
+      "exclude A from B"
+    ],
+    [
+      90,
+      "captivate",
+      "v",
+      "ˈkæptɪveɪt",
+      "مجذوب کردن",
+      "fascinate",
+      "The story captivated readers.",
+      "captivated by"
+    ],
+    [
+      90,
+      "captive",
+      "adj",
+      "ˈkæptɪv",
+      "اسیر",
+      "confined",
+      "The captive bird was released.",
+      "take captive"
+    ],
+    [
+      90,
+      "captive",
+      "n",
+      "ˈkæptɪv",
+      "اسیر",
+      "prisoner",
+      "The novel describes a captive.",
+      "شمارا"
+    ],
+    [
+      90,
+      "defraud",
+      "v",
+      "dɪˈfrɔːd",
+      "کلاهبرداری کردن از",
+      "cheat",
+      "The firm was accused of defrauding clients.",
+      "defraud sb of sth"
+    ],
+    [
+      90,
+      "fabricate",
+      "v",
+      "ˈfæbrɪkeɪt",
+      "ساختن یا جعل کردن",
+      "manufacture",
+      "The workshop fabricates components.",
+      "fabricate evidence جعل"
+    ],
+    [
+      90,
+      "obvious",
+      "adj",
+      "ˈɒbviəs",
+      "آشکار",
+      "evident",
+      "The error was obvious.",
+      "obvious to"
+    ],
+    [
+      90,
+      "cite",
+      "v",
+      "saɪt",
+      "استناد یا ذکر کردن",
+      "quote",
+      "Cite reliable sources.",
+      "cite a reference؛ site و sight هم‌آوا"
+    ],
+    [
+      90,
+      "suggest",
+      "v",
+      "səˈdʒest",
+      "پیشنهاد کردن یا نشان دادن",
+      "propose",
+      "She suggested reviewing the notes.",
+      "suggest doing؛ suggest that"
+    ],
+    [
+      90,
+      "suggestion",
+      "n",
+      "səˈdʒestʃən",
+      "پیشنهاد یا نشانه",
+      "proposal",
+      "His suggestion was useful.",
+      "suggestion for"
+    ],
+    [
+      90,
+      "habit",
+      "n",
+      "ˈhæbɪt",
+      "عادت",
+      "custom",
+      "Reading became a habit.",
+      "habit of doing"
+    ],
+    [
+      90,
+      "pleasure",
+      "n",
+      "ˈpleʒə",
+      "لذت",
+      "enjoyment",
+      "She reads for pleasure.",
+      "take pleasure in"
+    ],
+    [
+      90,
+      "excuse",
+      "v",
+      "ɪkˈskjuːz",
+      "بخشیدن یا معاف کردن",
+      "pardon",
+      "Please excuse my delay.",
+      "excuse sb from؛ پایان z"
+    ],
+    [
+      90,
+      "excuse",
+      "n",
+      "ɪkˈskjuːs",
+      "عذر یا بهانه",
+      "pretext",
+      "He offered an excuse.",
+      "make an excuse؛ پایان s"
+    ],
+    [
+      90,
+      "scatter",
+      "v",
+      "ˈskætə",
+      "پراکنده کردن یا شدن",
+      "disperse",
+      "The wind scattered the leaves.",
+      "scatter across"
+    ],
+    [
+      90,
+      "abate",
+      "v",
+      "əˈbeɪt",
+      "فروکش کردن یا کاهش دادن",
+      "subside",
+      "The noise gradually abated.",
+      "abate a nuisance"
+    ],
+    [
+      90,
+      "trivial",
+      "adj",
+      "ˈtrɪviəl",
+      "ناچیز یا کم‌اهمیت",
+      "minor",
+      "Do not focus on trivial errors.",
+      "trivial vs significant"
+    ],
+    [
+      91,
+      "enormity",
+      "n",
+      "ɪˈnɔːməti",
+      "زشتی عظیم یا عظمت مسئله",
+      "gravity",
+      "They grasped the enormity of the task.",
+      "معنای سنتی شرارت فاحش؛ enormity of"
+    ],
+    [
+      91,
+      "enormous",
+      "adj",
+      "ɪˈnɔːməs",
+      "عظیم",
+      "huge",
+      "The project requires enormous effort.",
+      "enormously قید"
+    ],
+    [
+      91,
+      "recede",
+      "v",
+      "rɪˈsiːd",
+      "عقب رفتن یا کاهش یافتن",
+      "retreat",
+      "The water receded slowly.",
+      "receding hairline"
+    ],
+    [
+      91,
+      "fashion",
+      "v",
+      "ˈfæʃən",
+      "شکل دادن یا ساختن",
+      "shape",
+      "She fashioned a bowl from clay.",
+      "fashion A from B"
+    ],
+    [
+      91,
+      "fashion",
+      "n",
+      "ˈfæʃən",
+      "مد یا شیوه",
+      "style",
+      "The style came into fashion.",
+      "in fashion"
+    ],
+    [
+      91,
+      "fashionable",
+      "adj",
+      "ˈfæʃənəbəl",
+      "مد روز",
+      "trendy",
+      "The design became fashionable.",
+      "unfashionable"
+    ],
+    [
+      91,
+      "homogeneous",
+      "adj",
+      "ˌhɒməˈdʒiːniəs",
+      "همگن",
+      "uniform",
+      "The mixture is homogeneous.",
+      "heterogeneous ناهمگن"
+    ],
+    [
+      91,
+      "triumph",
+      "v",
+      "ˈtraɪəmf",
+      "پیروز شدن",
+      "prevail",
+      "Patience triumphed over haste.",
+      "triumph over"
+    ],
+    [
+      91,
+      "triumph",
+      "n",
+      "ˈtraɪəmf",
+      "پیروزی",
+      "victory",
+      "The result was a triumph.",
+      "a triumph over"
+    ],
+    [
+      91,
+      "plausible",
+      "adj",
+      "ˈplɔːzəbəl",
+      "باورپذیر",
+      "credible",
+      "She offered a plausible explanation.",
+      "باورپذیری نه اثبات"
+    ],
+    [
+      91,
+      "will",
+      "v",
+      "wɪl",
+      "وصیت کردن یا با اراده خواستن",
+      "bequeath",
+      "He willed the books to the library.",
+      "will sth to sb؛ فعل کمکی معنای دیگر"
+    ],
+    [
+      91,
+      "will",
+      "n",
+      "wɪl",
+      "اراده یا وصیت‌نامه",
+      "determination",
+      "She has a strong will.",
+      "last will"
+    ],
+    [
+      91,
+      "willing",
+      "adj",
+      "ˈwɪlɪŋ",
+      "مایل یا آماده",
+      "ready",
+      "They are willing to help.",
+      "willing to do"
+    ],
+    [
+      91,
+      "abroad",
+      "adv",
+      "əˈbrɔːd",
+      "خارج از کشور",
+      "overseas",
+      "She studied abroad.",
+      "go abroad بدون to"
+    ],
+    [
+      91,
+      "hesitate",
+      "v",
+      "ˈhezɪteɪt",
+      "درنگ یا تردید کردن",
+      "pause",
+      "Do not hesitate to ask.",
+      "hesitate to do"
+    ],
+    [
+      91,
+      "hesitation",
+      "n",
+      "ˌhezɪˈteɪʃən",
+      "تردید",
+      "reluctance",
+      "He answered without hesitation.",
+      "without hesitation"
+    ],
+    [
+      91,
+      "shock",
+      "v",
+      "ʃɒk",
+      "شوکه کردن",
+      "astonish",
+      "The result shocked the team.",
+      "shocked by"
+    ],
+    [
+      91,
+      "shock",
+      "n",
+      "ʃɒk",
+      "شوک یا تکان",
+      "jolt",
+      "The news came as a shock.",
+      "in shock"
+    ],
+    [
+      91,
+      "shock",
+      "adj",
+      "ʃɒk",
+      "غافلگیرکننده",
+      "unexpected",
+      "The team suffered a shock defeat.",
+      "کاربرد وصفی پیش از اسم"
+    ],
+    [
+      91,
+      "shocking",
+      "adj",
+      "ˈʃɒkɪŋ",
+      "تکان‌دهنده",
+      "appalling",
+      "The report exposed shocking errors.",
+      "shocked حالت فرد"
+    ],
+    [
+      91,
+      "illusion",
+      "n",
+      "ɪˈluːʒən",
+      "توهم یا خیال باطل",
+      "false impression",
+      "The mirror creates an illusion.",
+      "illusion of"
+    ],
+    [
+      91,
+      "wave",
+      "v",
+      "weɪv",
+      "دست تکان دادن",
+      "signal",
+      "She waved at us.",
+      "wave at"
+    ],
+    [
+      91,
+      "wave",
+      "n",
+      "weɪv",
+      "موج",
+      "surge",
+      "A wave of relief followed.",
+      "wave of"
+    ],
+    [
+      91,
+      "affair",
+      "n",
+      "əˈfeə",
+      "امر یا رابطه عاشقانه",
+      "matter",
+      "It is a private affair.",
+      "public affairs"
+    ],
+    [
+      91,
+      "bachelor",
+      "n",
+      "ˈbætʃələ",
+      "مرد مجرد یا دارنده مدرک کارشناسی",
+      "unmarried man",
+      "He earned a bachelor's degree.",
+      "bachelor's degree"
+    ],
+    [
+      91,
+      "humid",
+      "adj",
+      "ˈhjuːmɪd",
+      "مرطوب یا شرجی",
+      "damp",
+      "The air was humid.",
+      "humidity اسم"
+    ],
+    [
+      91,
+      "rapid",
+      "adj",
+      "ˈræpɪd",
+      "سریع",
+      "swift",
+      "The region saw rapid growth.",
+      "rapidly"
+    ],
+    [
+      91,
+      "quantity",
+      "n",
+      "ˈkwɒntəti",
+      "مقدار یا کمیت",
+      "amount",
+      "Check the quantity of water.",
+      "quantity vs quality"
+    ],
+    [
+      92,
+      "recollect",
+      "v",
+      "ˌrekəˈlekt",
+      "به خاطر آوردن",
+      "recall",
+      "I recollect meeting her.",
+      "recollect doing"
+    ],
+    [
+      92,
+      "audacity",
+      "n",
+      "ɔːˈdæsəti",
+      "جسارت",
+      "boldness",
+      "The proposal showed audacity.",
+      "have the audacity to"
+    ],
+    [
+      92,
+      "audacious",
+      "adj",
+      "ɔːˈdeɪʃəs",
+      "جسورانه",
+      "bold",
+      "It was an audacious plan.",
+      "گاه بار منفی"
+    ],
+    [
+      92,
+      "stamina",
+      "n",
+      "ˈstæmɪnə",
+      "استقامت",
+      "endurance",
+      "Long study sessions require stamina.",
+      "غیرشمارا"
+    ],
+    [
+      92,
+      "pungent",
+      "adj",
+      "ˈpʌndʒənt",
+      "تند یا زننده",
+      "sharp",
+      "The spice has a pungent smell.",
+      "pungent criticism"
+    ],
+    [
+      92,
+      "feign",
+      "v",
+      "feɪn",
+      "وانمود کردن",
+      "pretend",
+      "He feigned surprise.",
+      "feign ignorance؛ g بی‌صدا"
+    ],
+    [
+      92,
+      "avoid",
+      "v",
+      "əˈvɔɪd",
+      "اجتناب کردن",
+      "evade",
+      "Avoid repeating the error.",
+      "avoid doing"
+    ],
+    [
+      92,
+      "repute",
+      "n",
+      "rɪˈpjuːt",
+      "شهرت یا اعتبار",
+      "reputation",
+      "She is a scholar of repute.",
+      "by repute"
+    ],
+    [
+      92,
+      "reputed",
+      "adj",
+      "rɪˈpjuːtɪd",
+      "مشهور یا به قول دیگران",
+      "supposed",
+      "The text is reputed to be ancient.",
+      "reputed to be"
+    ],
+    [
+      92,
+      "fun",
+      "n",
+      "fʌn",
+      "سرگرمی",
+      "enjoyment",
+      "Learning can be fun.",
+      "have fun"
+    ],
+    [
+      92,
+      "fun",
+      "adj",
+      "fʌn",
+      "سرگرم‌کننده",
+      "enjoyable",
+      "It was a fun lesson.",
+      "غیررسمی"
+    ],
+    [
+      92,
+      "funny",
+      "adj",
+      "ˈfʌni",
+      "خنده‌دار یا عجیب",
+      "amusing",
+      "He told a funny story.",
+      "funny vs fun"
+    ],
+    [
+      92,
+      "pleasant",
+      "adj",
+      "ˈplezənt",
+      "دلپذیر یا خوش‌برخورد",
+      "agreeable",
+      "We had a pleasant discussion.",
+      "pleasant to"
+    ],
+    [
+      92,
+      "latent",
+      "adj",
+      "ˈleɪtənt",
+      "نهفته",
+      "hidden",
+      "The test revealed latent abilities.",
+      "latent vs patent آشکار"
+    ],
+    [
+      92,
+      "tear",
+      "v",
+      "teə",
+      "پاره کردن",
+      "rip",
+      "Do not tear the page.",
+      "tear–tore–torn"
+    ],
+    [
+      92,
+      "tear",
+      "n",
+      "teə",
+      "پارگی",
+      "rip",
+      "There is a tear in the fabric.",
+      "تلفظ متفاوت از اشک"
+    ],
+    [
+      92,
+      "tear",
+      "n",
+      "tɪə",
+      "اشک",
+      "drop from the eye",
+      "A tear ran down her cheek.",
+      "in tears"
+    ],
+    [
+      92,
+      "prison",
+      "n",
+      "ˈprɪzən",
+      "زندان",
+      "jail",
+      "The novel is set in a prison.",
+      "in prison"
+    ],
+    [
+      92,
+      "imprison",
+      "v",
+      "ɪmˈprɪzən",
+      "زندانی کردن",
+      "incarcerate",
+      "The court could imprison him.",
+      "imprisonment"
+    ],
+    [
+      92,
+      "through",
+      "prep",
+      "θruː",
+      "از میان یا از طریق",
+      "via",
+      "We walked through the hall.",
+      "through vs throughout"
+    ],
+    [
+      92,
+      "through",
+      "adv",
+      "θruː",
+      "تا انتها یا از ابتدا تا آخر",
+      "all the way",
+      "Read the passage through.",
+      "read through"
+    ],
+    [
+      92,
+      "province",
+      "n",
+      "ˈprɒvɪns",
+      "استان یا حوزه",
+      "region",
+      "The archive serves the province.",
+      "province of knowledge"
+    ]
+  ]
+}
