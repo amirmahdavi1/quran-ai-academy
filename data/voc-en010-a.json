@@ -1,0 +1,854 @@
+{
+  "data": [
+    [
+      99,
+      "entrance",
+      "n",
+      "ˈentrəns",
+      "ورود یا ورودی",
+      "entry",
+      "Meet me at the entrance.",
+      "entrance to"
+    ],
+    [
+      99,
+      "swarm",
+      "v",
+      "swɔːm",
+      "ازدحام کردن",
+      "crowd",
+      "Visitors swarmed around the display.",
+      "swarm around"
+    ],
+    [
+      99,
+      "swarm",
+      "n",
+      "swɔːm",
+      "گروه انبوه",
+      "crowd",
+      "A swarm of bees flew past.",
+      "a swarm of"
+    ],
+    [
+      99,
+      "boiler",
+      "n",
+      "ˈbɔɪlə",
+      "دیگ بخار",
+      "heating unit",
+      "The boiler heats the building.",
+      "boil فعل"
+    ],
+    [
+      99,
+      "mystery",
+      "n",
+      "ˈmɪstəri",
+      "معما یا راز",
+      "enigma",
+      "The missing page remains a mystery.",
+      "solve a mystery"
+    ],
+    [
+      99,
+      "mysterious",
+      "adj",
+      "mɪˈstɪəriəs",
+      "مرموز",
+      "enigmatic",
+      "A mysterious note appeared.",
+      "mystery اسم"
+    ],
+    [
+      99,
+      "voluble",
+      "adj",
+      "ˈvɒljəbəl",
+      "پرحرف و روان‌گو",
+      "talkative",
+      "The guest became voluble.",
+      "با valuable اشتباه نشود"
+    ],
+    [
+      99,
+      "note",
+      "v",
+      "nəʊt",
+      "توجه یا ذکر کردن",
+      "observe",
+      "Note the difference in meaning.",
+      "note that"
+    ],
+    [
+      99,
+      "note",
+      "n",
+      "nəʊt",
+      "یادداشت یا نت",
+      "record",
+      "She made a note of the date.",
+      "make a note of"
+    ],
+    [
+      99,
+      "notable",
+      "adj",
+      "ˈnəʊtəbəl",
+      "قابل توجه",
+      "remarkable",
+      "The study made notable progress.",
+      "notable for"
+    ],
+    [
+      99,
+      "humiliate",
+      "v",
+      "hjuːˈmɪlieɪt",
+      "تحقیر کردن",
+      "degrade",
+      "Do not humiliate a learner.",
+      "humiliated حالت فرد"
+    ],
+    [
+      99,
+      "humiliation",
+      "n",
+      "hjuːˌmɪliˈeɪʃən",
+      "تحقیر یا شرمساری",
+      "disgrace",
+      "He felt humiliation after the remark.",
+      "humiliation of"
+    ],
+    [
+      99,
+      "castigate",
+      "v",
+      "ˈkæstɪɡeɪt",
+      "به شدت نکوهش کردن",
+      "rebuke",
+      "Critics castigated the proposal.",
+      "castigate sb for"
+    ],
+    [
+      99,
+      "interfere",
+      "v",
+      "ˌɪntəˈfɪə",
+      "دخالت یا اختلال ایجاد کردن",
+      "meddle",
+      "Do not interfere in their affairs.",
+      "interfere in امور؛ with عملکرد"
+    ],
+    [
+      99,
+      "interference",
+      "n",
+      "ˌɪntəˈfɪərəns",
+      "دخالت یا اختلال",
+      "disruption",
+      "Radio interference affected reception.",
+      "interference with"
+    ],
+    [
+      99,
+      "convince",
+      "v",
+      "kənˈvɪns",
+      "قانع کردن",
+      "persuade",
+      "She convinced us to reconsider.",
+      "convince sb of/that/to do"
+    ],
+    [
+      99,
+      "convincing",
+      "adj",
+      "kənˈvɪnsɪŋ",
+      "متقاعدکننده",
+      "persuasive",
+      "He offered a convincing explanation.",
+      "convinced حالت فرد"
+    ],
+    [
+      99,
+      "seed",
+      "n",
+      "siːd",
+      "دانه یا بذر",
+      "grain",
+      "Plant the seeds in spring.",
+      "seed of doubt"
+    ],
+    [
+      99,
+      "apparent",
+      "adj",
+      "əˈpærənt",
+      "آشکار یا ظاهری",
+      "evident",
+      "The error became apparent.",
+      "apparent to؛ ظاهری نه لزوماً واقعی"
+    ],
+    [
+      99,
+      "last",
+      "v",
+      "lɑːst",
+      "دوام آوردن",
+      "endure",
+      "The lecture lasted an hour.",
+      "last for"
+    ],
+    [
+      99,
+      "last",
+      "adj",
+      "lɑːst",
+      "آخرین یا گذشته",
+      "final",
+      "Read the last chapter.",
+      "last week بدون حرف تعریف"
+    ],
+    [
+      99,
+      "last",
+      "adv",
+      "lɑːst",
+      "آخرین بار یا آخر از همه",
+      "most recently",
+      "I last saw him in May.",
+      "come last"
+    ],
+    [
+      99,
+      "otherwise",
+      "adv",
+      "ˈʌðəwaɪz",
+      "وگرنه یا به‌گونه دیگر",
+      "or else",
+      "Hurry, otherwise we may be late.",
+      "otherwise engaged"
+    ],
+    [
+      99,
+      "deny",
+      "v",
+      "dɪˈnaɪ",
+      "انکار یا محروم کردن",
+      "reject a claim",
+      "He denied breaking the rule.",
+      "deny doing؛ refute رد با دلیل"
+    ],
+    [
+      99,
+      "symbolize",
+      "v",
+      "ˈsɪmbəlaɪz",
+      "نماد چیزی بودن",
+      "represent",
+      "The dove symbolizes peace.",
+      "symbolise بریتانیایی"
+    ],
+    [
+      99,
+      "symbol",
+      "n",
+      "ˈsɪmbəl",
+      "نماد یا نشان",
+      "sign",
+      "The symbol represents unity.",
+      "symbol of"
+    ],
+    [
+      102,
+      "abeyance",
+      "n",
+      "əˈbeɪəns",
+      "تعلیق",
+      "suspension",
+      "The proposal is in abeyance.",
+      "in abeyance"
+    ],
+    [
+      102,
+      "exception",
+      "n",
+      "ɪkˈsepʃən",
+      "استثنا",
+      "exclusion",
+      "There is one exception to the rule.",
+      "with the exception of"
+    ],
+    [
+      102,
+      "exceptional",
+      "adj",
+      "ɪkˈsepʃənəl",
+      "استثنایی یا ممتاز",
+      "outstanding",
+      "She showed exceptional skill.",
+      "exceptionally قید"
+    ],
+    [
+      102,
+      "drown",
+      "v",
+      "draʊn",
+      "غرق شدن یا کردن",
+      "submerge",
+      "The seedlings drowned in the flood.",
+      "drown in؛ drowned out صدایی را پوشاندن"
+    ],
+    [
+      102,
+      "assortment",
+      "n",
+      "əˈsɔːtmənt",
+      "مجموعه متنوع",
+      "variety",
+      "The shop sells an assortment of books.",
+      "assortment of"
+    ],
+    [
+      102,
+      "sceptic",
+      "n",
+      "ˈskeptɪk",
+      "فرد شکاک",
+      "doubter",
+      "The evidence persuaded a sceptic.",
+      "skeptic آمریکایی"
+    ],
+    [
+      102,
+      "skepticism",
+      "n",
+      "ˈskeptɪsɪzəm",
+      "شک‌گرایی",
+      "doubt",
+      "The claim met with skepticism.",
+      "scepticism بریتانیایی"
+    ],
+    [
+      102,
+      "skeptical",
+      "adj",
+      "ˈskeptɪkəl",
+      "شکاک یا دیرباور",
+      "doubtful",
+      "She was skeptical about the result.",
+      "sceptical بریتانیایی؛ about"
+    ],
+    [
+      102,
+      "rhythm",
+      "n",
+      "ˈrɪðəm",
+      "ریتم یا آهنگ",
+      "beat",
+      "The poem has a steady rhythm.",
+      "rhythmic صفت"
+    ],
+    [
+      102,
+      "prejudice",
+      "v",
+      "ˈpredʒədɪs",
+      "تأثیر نامطلوب یا جانبدارانه گذاشتن",
+      "bias",
+      "The publicity may prejudice the decision.",
+      "prejudice one's chances"
+    ],
+    [
+      102,
+      "prejudice",
+      "n",
+      "ˈpredʒədɪs",
+      "پیش‌داوری یا تعصب",
+      "bias",
+      "Education can challenge prejudice.",
+      "prejudice against"
+    ],
+    [
+      102,
+      "commonplace",
+      "adj",
+      "ˈkɒmənpleɪs",
+      "رایج یا پیش‌پاافتاده",
+      "ordinary",
+      "Such errors are commonplace.",
+      "اسم نیز به معنی سخن کلیشه‌ای"
+    ],
+    [
+      102,
+      "military",
+      "n",
+      "ˈmɪlɪtəri",
+      "نیروهای نظامی",
+      "armed forces",
+      "He served in the military.",
+      "the military"
+    ],
+    [
+      102,
+      "military",
+      "adj",
+      "ˈmɪlɪtəri",
+      "نظامی",
+      "armed forces-related",
+      "The museum displays military history.",
+      "military service"
+    ],
+    [
+      102,
+      "oven",
+      "n",
+      "ˈʌvən",
+      "فر",
+      "cooking chamber",
+      "Put the bread in the oven.",
+      "oven با stove تفاوت دارد"
+    ],
+    [
+      102,
+      "antique",
+      "n",
+      "ænˈtiːk",
+      "شیء عتیقه",
+      "collectible",
+      "The vase is an antique.",
+      "شمارا"
+    ],
+    [
+      102,
+      "antique",
+      "adj",
+      "ænˈtiːk",
+      "عتیقه یا قدیمی ارزشمند",
+      "old collectible",
+      "They restored antique furniture.",
+      "antiquated اغلب منفی"
+    ],
+    [
+      102,
+      "antiquated",
+      "adj",
+      "ˈæntɪkweɪtɪd",
+      "کهنه و منسوخ",
+      "outdated",
+      "The system uses antiquated rules.",
+      "بار منفی"
+    ],
+    [
+      102,
+      "gain",
+      "v",
+      "ɡeɪn",
+      "به دست آوردن",
+      "acquire",
+      "Students gain experience.",
+      "gain access to"
+    ],
+    [
+      102,
+      "gain",
+      "n",
+      "ɡeɪn",
+      "منفعت یا افزایش",
+      "benefit",
+      "The reforms produced gains.",
+      "gain in"
+    ],
+    [
+      102,
+      "impulse",
+      "n",
+      "ˈɪmpʌls",
+      "میل ناگهانی یا تکانه",
+      "urge",
+      "She bought it on impulse.",
+      "on impulse"
+    ],
+    [
+      102,
+      "impulsive",
+      "adj",
+      "ɪmˈpʌlsɪv",
+      "تکانشی یا بی‌فکر",
+      "rash",
+      "It was an impulsive decision.",
+      "impulsively"
+    ],
+    [
+      102,
+      "uniqueness",
+      "n",
+      "juˈniːknəs",
+      "یکتایی",
+      "distinctiveness",
+      "The work has a sense of uniqueness.",
+      "unique صفت"
+    ],
+    [
+      102,
+      "unique",
+      "adj",
+      "juˈniːk",
+      "یکتا یا بی‌همتا",
+      "one of a kind",
+      "Each manuscript is unique.",
+      "unique to"
+    ],
+    [
+      102,
+      "merge",
+      "v",
+      "mɜːdʒ",
+      "ادغام کردن یا شدن",
+      "combine",
+      "The two files merged.",
+      "merge A with B"
+    ],
+    [
+      102,
+      "disregard",
+      "v",
+      "ˌdɪsrɪˈɡɑːd",
+      "نادیده گرفتن",
+      "ignore",
+      "Do not disregard the warning.",
+      "مفعول مستقیم"
+    ],
+    [
+      102,
+      "disregard",
+      "n",
+      "ˌdɪsrɪˈɡɑːd",
+      "بی‌اعتنایی",
+      "neglect",
+      "They showed disregard for the rules.",
+      "disregard for"
+    ],
+    [
+      102,
+      "witness",
+      "v",
+      "ˈwɪtnəs",
+      "شاهد بودن",
+      "observe",
+      "She witnessed the event.",
+      "witness sth"
+    ],
+    [
+      102,
+      "witness",
+      "n",
+      "ˈwɪtnəs",
+      "شاهد",
+      "observer",
+      "A witness described the incident.",
+      "witness to"
+    ],
+    [
+      102,
+      "exemplify",
+      "v",
+      "ɪɡˈzemplɪfaɪ",
+      "نمونه بودن یا نشان دادن با مثال",
+      "illustrate",
+      "This passage exemplifies the rule.",
+      "exemplify sth"
+    ],
+    [
+      102,
+      "likely",
+      "adj",
+      "ˈlaɪkli",
+      "محتمل",
+      "probable",
+      "This is the likely explanation.",
+      "be likely to"
+    ],
+    [
+      102,
+      "likely",
+      "adv",
+      "ˈlaɪkli",
+      "احتمالاً",
+      "probably",
+      "It will most likely rain.",
+      "most likely"
+    ],
+    [
+      103,
+      "council",
+      "n",
+      "ˈkaʊnsəl",
+      "شورا",
+      "committee",
+      "The council approved the plan.",
+      "counsel مشورت یا وکیل"
+    ],
+    [
+      103,
+      "abandon",
+      "v",
+      "əˈbændən",
+      "رها کردن",
+      "forsake",
+      "They abandoned the plan.",
+      "abandon hope"
+    ],
+    [
+      103,
+      "abandon",
+      "n",
+      "əˈbændən",
+      "بی‌قیدی یا بی‌محابایی",
+      "uninhibited freedom",
+      "They danced with abandon.",
+      "with abandon"
+    ],
+    [
+      103,
+      "generalize",
+      "v",
+      "ˈdʒenərəlaɪz",
+      "تعمیم دادن",
+      "extend a conclusion",
+      "Do not generalize from one case.",
+      "generalize from/to"
+    ],
+    [
+      103,
+      "tone",
+      "v",
+      "təʊn",
+      "سفت یا تقویت کردن عضله",
+      "firm",
+      "Exercise tones the muscles.",
+      "tone up"
+    ],
+    [
+      103,
+      "tone",
+      "n",
+      "təʊn",
+      "لحن یا آهنگ",
+      "intonation",
+      "Her tone was calm.",
+      "tone of voice"
+    ],
+    [
+      103,
+      "atmosphere",
+      "n",
+      "ˈætməsfɪə",
+      "جو یا فضا",
+      "ambience",
+      "The library has a quiet atmosphere.",
+      "atmospheric"
+    ],
+    [
+      103,
+      "scene",
+      "n",
+      "siːn",
+      "صحنه یا محل وقوع",
+      "setting",
+      "The film opens with a quiet scene.",
+      "scene of"
+    ],
+    [
+      103,
+      "scenery",
+      "n",
+      "ˈsiːnəri",
+      "مناظر",
+      "landscape",
+      "We admired the scenery.",
+      "غیرشمارا"
+    ],
+    [
+      103,
+      "prone",
+      "adj",
+      "prəʊn",
+      "مستعد یا دمر",
+      "susceptible",
+      "The device is prone to errors.",
+      "prone to sth/doing؛ prone position"
+    ],
+    [
+      103,
+      "affirm",
+      "v",
+      "əˈfɜːm",
+      "تأیید یا تصریح کردن",
+      "assert",
+      "The findings affirm the conclusion.",
+      "affirm that"
+    ],
+    [
+      103,
+      "affirmation",
+      "n",
+      "ˌæfəˈmeɪʃən",
+      "تأیید یا تصدیق",
+      "confirmation",
+      "She nodded in affirmation.",
+      "affirmation of"
+    ],
+    [
+      103,
+      "deserve",
+      "v",
+      "dɪˈzɜːv",
+      "سزاوار بودن",
+      "merit",
+      "The issue deserves attention.",
+      "deserve to do"
+    ],
+    [
+      103,
+      "deserving",
+      "adj",
+      "dɪˈzɜːvɪŋ",
+      "شایسته یا سزاوار",
+      "worthy",
+      "The project is deserving of support.",
+      "deserving of"
+    ],
+    [
+      103,
+      "embassy",
+      "n",
+      "ˈembəsi",
+      "سفارت",
+      "diplomatic mission",
+      "She visited the embassy.",
+      "embassy of"
+    ],
+    [
+      103,
+      "abstract",
+      "adj",
+      "ˈæbstrækt",
+      "انتزاعی",
+      "conceptual",
+      "Justice is an abstract concept.",
+      "متضاد concrete"
+    ],
+    [
+      103,
+      "abstract",
+      "n",
+      "ˈæbstrækt",
+      "چکیده",
+      "summary",
+      "Read the article's abstract.",
+      "in the abstract یعنی به‌صورت انتزاعی"
+    ],
+    [
+      103,
+      "strike",
+      "v",
+      "straɪk",
+      "ضربه زدن یا اعتصاب کردن یا خطور کردن",
+      "hit",
+      "An idea struck me.",
+      "strike–struck–struck"
+    ],
+    [
+      103,
+      "strike",
+      "n",
+      "straɪk",
+      "اعتصاب یا ضربه",
+      "work stoppage",
+      "Workers went on strike.",
+      "on strike"
+    ],
+    [
+      103,
+      "contempt",
+      "n",
+      "kənˈtempt",
+      "تحقیر یا اهانت",
+      "scorn",
+      "He showed contempt for the rules.",
+      "contempt for؛ contempt of court"
+    ],
+    [
+      103,
+      "argue",
+      "v",
+      "ˈɑːɡjuː",
+      "استدلال یا مشاجره کردن",
+      "reason",
+      "The author argues that the theory is incomplete.",
+      "argue for/against"
+    ],
+    [
+      103,
+      "argument",
+      "n",
+      "ˈɑːɡjəmənt",
+      "استدلال یا مشاجره",
+      "reasoning",
+      "The argument lacks evidence.",
+      "argument for"
+    ],
+    [
+      103,
+      "hurdle",
+      "v",
+      "ˈhɜːdəl",
+      "از مانع پریدن",
+      "jump over",
+      "The athlete hurdled the barrier.",
+      "hurdle sth"
+    ],
+    [
+      103,
+      "hurdle",
+      "n",
+      "ˈhɜːdəl",
+      "مانع",
+      "obstacle",
+      "Cost is the first hurdle.",
+      "overcome a hurdle"
+    ],
+    [
+      103,
+      "report",
+      "v",
+      "rɪˈpɔːt",
+      "گزارش دادن",
+      "notify",
+      "The team reported its findings.",
+      "report on"
+    ],
+    [
+      103,
+      "report",
+      "n",
+      "rɪˈpɔːt",
+      "گزارش",
+      "account",
+      "Read the annual report.",
+      "report on"
+    ],
+    [
+      103,
+      "reportedly",
+      "adv",
+      "rɪˈpɔːtɪdli",
+      "بنا بر گزارش‌ها",
+      "according to reports",
+      "The library is reportedly closed.",
+      "قید، نه صفت"
+    ]
+  ]
+}
