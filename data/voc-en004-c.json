@@ -1,0 +1,400 @@
+{
+  "data": [
+    [
+      45,
+      "straight",
+      "adj",
+      "streɪt",
+      "صاف یا مستقیم",
+      "linear",
+      "Draw a straight line.",
+      "straight line"
+    ],
+    [
+      45,
+      "straight",
+      "adv",
+      "streɪt",
+      "مستقیماً",
+      "directly",
+      "Go straight home.",
+      "بدون ly"
+    ],
+    [
+      45,
+      "constant",
+      "adj",
+      "ˈkɒnstənt",
+      "ثابت یا مداوم",
+      "continuous",
+      "The temperature remained constant.",
+      "constant speed"
+    ],
+    [
+      45,
+      "constant",
+      "n",
+      "ˈkɒnstənt",
+      "مقدار ثابت",
+      "fixed value",
+      "The equation contains a constant.",
+      "متضاد variable"
+    ],
+    [
+      45,
+      "mood",
+      "n",
+      "muːd",
+      "حالت روحی یا حوصله",
+      "state of mind",
+      "She is in a good mood.",
+      "in the mood for"
+    ],
+    [
+      45,
+      "disable",
+      "v",
+      "dɪsˈeɪbəl",
+      "ناتوان یا غیرفعال کردن",
+      "deactivate",
+      "Disable the notification.",
+      "disable a feature"
+    ],
+    [
+      45,
+      "disabled",
+      "adj",
+      "dɪsˈeɪbəld",
+      "دارای معلولیت یا ناتوان",
+      "impaired",
+      "The building has access for disabled people.",
+      "در اشاره به افراد از زبان محترمانه استفاده شود"
+    ],
+    [
+      45,
+      "tool",
+      "n",
+      "tuːl",
+      "ابزار",
+      "instrument",
+      "A dictionary is a useful tool.",
+      "tool for"
+    ],
+    [
+      45,
+      "entertain",
+      "v",
+      "ˌentəˈteɪn",
+      "سرگرم یا مهمان کردن",
+      "amuse",
+      "The story entertained the children.",
+      "entertain guests"
+    ],
+    [
+      45,
+      "entertainment",
+      "n",
+      "ˌentəˈteɪnmənt",
+      "سرگرمی",
+      "amusement",
+      "The town offers entertainment.",
+      "معمولاً غیرقابل شمارش"
+    ],
+    [
+      45,
+      "process",
+      "v",
+      "ˈprəʊses",
+      "پردازش یا فرآوری کردن",
+      "handle",
+      "The system processes data.",
+      "process an application"
+    ],
+    [
+      45,
+      "process",
+      "n",
+      "ˈprəʊses",
+      "فرآیند یا روند",
+      "procedure",
+      "Learning is a gradual process.",
+      "in the process of"
+    ],
+    [
+      45,
+      "act",
+      "v",
+      "ækt",
+      "عمل یا رفتار کردن",
+      "behave",
+      "Act responsibly.",
+      "act as"
+    ],
+    [
+      45,
+      "act",
+      "n",
+      "ækt",
+      "عمل یا قانون یا پرده نمایش",
+      "deed",
+      "It was an act of kindness.",
+      "an act of parliament"
+    ],
+    [
+      45,
+      "actor",
+      "n",
+      "ˈæktə",
+      "بازیگر",
+      "performer",
+      "The actor rehearsed the scene.",
+      "actor برای هر جنسیت نیز رایج"
+    ],
+    [
+      45,
+      "actress",
+      "n",
+      "ˈæktrəs",
+      "بازیگر زن",
+      "female actor",
+      "The actress won an award.",
+      "actor نیز کاربرد فراگیر دارد"
+    ],
+    [
+      45,
+      "capacity",
+      "n",
+      "kəˈpæsəti",
+      "ظرفیت یا گنجایش",
+      "volume",
+      "The room has limited capacity.",
+      "capacity for"
+    ],
+    [
+      45,
+      "available",
+      "adj",
+      "əˈveɪləbəl",
+      "در دسترس یا موجود",
+      "accessible",
+      "The book is available online.",
+      "available to/for"
+    ],
+    [
+      45,
+      "network",
+      "n",
+      "ˈnetwɜːk",
+      "شبکه",
+      "system",
+      "The library has a computer network.",
+      "network of"
+    ],
+    [
+      46,
+      "project",
+      "v",
+      "prəˈdʒekt",
+      "پیش‌بینی یا طرح‌ریزی کردن",
+      "forecast",
+      "Analysts project further growth.",
+      "تکیه دوم؛ project an image"
+    ],
+    [
+      46,
+      "project",
+      "n",
+      "ˈprɒdʒekt",
+      "پروژه یا طرح",
+      "undertaking",
+      "The project took a month.",
+      "تکیه اول"
+    ],
+    [
+      46,
+      "personnel",
+      "n",
+      "ˌpɜːsəˈnel",
+      "کارکنان یا پرسنل",
+      "staff",
+      "Medical personnel arrived.",
+      "اسم جمعی؛ personal صفت شخصی"
+    ],
+    [
+      46,
+      "injure",
+      "v",
+      "ˈɪndʒə",
+      "آسیب زدن",
+      "hurt",
+      "The fall injured his knee.",
+      "injure someone"
+    ],
+    [
+      46,
+      "injury",
+      "n",
+      "ˈɪndʒəri",
+      "آسیب یا جراحت",
+      "wound",
+      "The injury healed.",
+      "جمع injuries"
+    ],
+    [
+      46,
+      "injured",
+      "adj",
+      "ˈɪndʒəd",
+      "مجروح یا آسیب‌دیده",
+      "hurt",
+      "The injured player rested.",
+      "the injured افراد مجروح"
+    ],
+    [
+      46,
+      "foreign",
+      "adj",
+      "ˈfɒrən",
+      "خارجی",
+      "overseas",
+      "She studies foreign languages.",
+      "foreign to ناآشنا"
+    ],
+    [
+      46,
+      "arrest",
+      "v",
+      "əˈrest",
+      "بازداشت یا متوقف کردن",
+      "detain",
+      "Police arrested the suspect.",
+      "arrest the spread متوقف کردن"
+    ],
+    [
+      46,
+      "arrest",
+      "n",
+      "əˈrest",
+      "بازداشت",
+      "detention",
+      "The arrest was reported.",
+      "under arrest"
+    ],
+    [
+      46,
+      "centre",
+      "n",
+      "ˈsentə",
+      "مرکز",
+      "middle",
+      "Meet me in the centre.",
+      "center املای آمریکایی"
+    ],
+    [
+      46,
+      "central",
+      "adj",
+      "ˈsentrəl",
+      "مرکزی یا اساسی",
+      "key",
+      "Evidence is central to the argument.",
+      "central to"
+    ],
+    [
+      46,
+      "importance",
+      "n",
+      "ɪmˈpɔːtəns",
+      "اهمیت",
+      "significance",
+      "We recognize its importance.",
+      "importance of"
+    ],
+    [
+      46,
+      "important",
+      "adj",
+      "ɪmˈpɔːtənt",
+      "مهم",
+      "significant",
+      "This is an important point.",
+      "important to/for"
+    ],
+    [
+      46,
+      "fix",
+      "v",
+      "fɪks",
+      "تعمیر یا تعیین یا محکم کردن",
+      "repair",
+      "Can you fix the printer?",
+      "fix a date تعیین تاریخ"
+    ],
+    [
+      46,
+      "fix",
+      "n",
+      "fɪks",
+      "راه‌حل",
+      "solution",
+      "There is no quick fix.",
+      "quick fix"
+    ],
+    [
+      46,
+      "fixed",
+      "adj",
+      "fɪkst",
+      "ثابت یا تعیین‌شده",
+      "set",
+      "The course has fixed dates.",
+      "fixed price"
+    ],
+    [
+      46,
+      "develop",
+      "v",
+      "dɪˈveləp",
+      "توسعه دادن یا یافتن",
+      "expand",
+      "She developed a new method.",
+      "develop an illness مبتلا شدن"
+    ],
+    [
+      46,
+      "development",
+      "n",
+      "dɪˈveləpmənt",
+      "توسعه یا رشد",
+      "growth",
+      "The development took years.",
+      "research and development"
+    ],
+    [
+      46,
+      "colourful",
+      "adj",
+      "ˈkʌləfəl",
+      "رنگارنگ یا جالب",
+      "vivid",
+      "The book has colourful pictures.",
+      "colorful آمریکایی"
+    ]
+  ],
+  "grammar": [
+    [
+      "چهار زمان گذشته",
+      "گذشته ساده: I read yesterday؛ استمراری: I was reading at noon؛ کامل: I had read before class؛ کامل استمراری: I had been reading for an hour before class. گذشته کامل رویداد پیش‌تر از زمان مرجع گذشته؛ استمراری کامل تأکید مدت.",
+      "When I arrived, she had already ___ the report.",
+      "finished",
+      "finish|finishing|finishes"
+    ],
+    [
+      "اسم‌های شمارا",
+      "اسم شمارا مفرد یا جمع است؛ a/an با مفرد نامعین، عدد و many/few با جمع. اسم مفرد شمارا معمولاً به تعیین‌کننده نیاز دارد؛ a book, three books, some books.",
+      "I bought three ___.",
+      "books",
+      "book|a book|booking"
+    ]
+  ]
+}
