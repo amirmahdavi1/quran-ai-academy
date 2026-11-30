@@ -1,0 +1,2968 @@
+{
+  "generated": [
+    {
+      "stem": "معنی compile (v) در این کاربرد: Compile a list of sources.",
+      "opts": [
+        "گردآوری یا تألیف کردن",
+        "عقب رفتن یا کاهش یافتن",
+        "تحت تأثیر قرار دادن",
+        "جریمه کردن"
+      ],
+      "key": 1,
+      "why": "گردآوری یا تألیف کردن؛ compile data",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی compilation (n) در این کاربرد: The compilation contains essays.",
+      "opts": [
+        "موج",
+        "مجموعه گردآوری‌شده یا گردآوری",
+        "بنزین",
+        "زحمت یا دردسر"
+      ],
+      "key": 2,
+      "why": "مجموعه گردآوری‌شده یا گردآوری؛ compilation of",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی apex (n) در این کاربرد: The tower marks the apex.",
+      "opts": [
+        "سرگرمی",
+        "مهارت یا چابکی",
+        "رأس یا اوج",
+        "سرعت"
+      ],
+      "key": 3,
+      "why": "رأس یا اوج؛ at the apex of",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی beneficence (n) در این کاربرد: The foundation promotes beneficence.",
+      "opts": [
+        "سفر اکتشافی یا هیئت اعزامی",
+        "شرح وقایع یا تاریخچه",
+        "نقطه بسیار کوچک",
+        "نیکوکاری"
+      ],
+      "key": 4,
+      "why": "نیکوکاری؛ غیرشمارا",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی beneficent (adj) در این کاربرد: The trust supports beneficent projects.",
+      "opts": [
+        "نیکوکارانه",
+        "خوب یا ظریف",
+        "عظیم",
+        "خنده‌دار یا عجیب"
+      ],
+      "key": 1,
+      "why": "نیکوکارانه؛ beneficial یعنی سودمند",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی exclude (v) در این کاربرد: Exclude irrelevant details.",
+      "opts": [
+        "شناختن یا به رسمیت شناختن",
+        "مستثنا یا محروم کردن",
+        "مسموم کردن",
+        "پیروز شدن"
+      ],
+      "key": 2,
+      "why": "مستثنا یا محروم کردن؛ exclude A from B",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی captivate (v) در این کاربرد: The story captivated readers.",
+      "opts": [
+        "طفره رفتن یا گریختن",
+        "حروف‌نگاری کردن",
+        "مجذوب کردن",
+        "اجتناب کردن"
+      ],
+      "key": 3,
+      "why": "مجذوب کردن؛ captivated by",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی captive (adj) در این کاربرد: The captive bird was released.",
+      "opts": [
+        "سریع",
+        "طعنه‌آمیز",
+        "اجتماعی و معاشرتی",
+        "اسیر"
+      ],
+      "key": 4,
+      "why": "اسیر؛ take captive",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی captive (n) در این کاربرد: The novel describes a captive.",
+      "opts": [
+        "اسیر",
+        "حیوان خانگی یا عزیزدردانه",
+        "عکاس",
+        "ایستگاه یا محل استقرار"
+      ],
+      "key": 1,
+      "why": "اسیر؛ شمارا",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی defraud (v) در این کاربرد: The firm was accused of defrauding clients.",
+      "opts": [
+        "درنگ یا تردید کردن",
+        "کلاهبرداری کردن از",
+        "اذیت کردن یا زحمت کشیدن",
+        "انتقال دادن یا بیان کردن"
+      ],
+      "key": 2,
+      "why": "کلاهبرداری کردن از؛ defraud sb of sth",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی fabricate (v) در این کاربرد: The workshop fabricates components.",
+      "opts": [
+        "به تعویق انداختن",
+        "موشکافی کردن",
+        "ساختن یا جعل کردن",
+        "با زانو ضربه زدن"
+      ],
+      "key": 3,
+      "why": "ساختن یا جعل کردن؛ fabricate evidence جعل",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی obvious (adj) در این کاربرد: The error was obvious.",
+      "opts": [
+        "شیمیایی",
+        "سریع",
+        "طعنه‌آمیز",
+        "آشکار"
+      ],
+      "key": 4,
+      "why": "آشکار؛ obvious to",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی cite (v) در این کاربرد: Cite reliable sources.",
+      "opts": [
+        "استناد یا ذکر کردن",
+        "فراتر رفتن از",
+        "بزرگ‌نمایی کردن",
+        "همراهی کردن"
+      ],
+      "key": 1,
+      "why": "استناد یا ذکر کردن؛ cite a reference؛ site و sight هم‌آوا",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی suggest (v) در این کاربرد: She suggested reviewing the notes.",
+      "opts": [
+        "دقیقاً مشخص کردن",
+        "پیشنهاد کردن یا نشان دادن",
+        "مانع پیشرفت شدن",
+        "از سر گرفتن"
+      ],
+      "key": 2,
+      "why": "پیشنهاد کردن یا نشان دادن؛ suggest doing؛ suggest that",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی suggestion (n) در این کاربرد: His suggestion was useful.",
+      "opts": [
+        "امر یا رابطه عاشقانه",
+        "سفر اکتشافی یا هیئت اعزامی",
+        "پیشنهاد یا نشانه",
+        "شرح وقایع یا تاریخچه"
+      ],
+      "key": 3,
+      "why": "پیشنهاد یا نشانه؛ suggestion for",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی habit (n) در این کاربرد: Reading became a habit.",
+      "opts": [
+        "پارگی",
+        "توافق یا قرارداد",
+        "بخار",
+        "عادت"
+      ],
+      "key": 4,
+      "why": "عادت؛ habit of doing",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی pleasure (n) در این کاربرد: She reads for pleasure.",
+      "opts": [
+        "لذت",
+        "پناه یا پناهگاه",
+        "پرتاب",
+        "قصد یا نیت"
+      ],
+      "key": 1,
+      "why": "لذت؛ take pleasure in",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی excuse (v) در این کاربرد: Please excuse my delay.",
+      "opts": [
+        "شکل دادن یا ساختن",
+        "بخشیدن یا معاف کردن",
+        "به تعویق انداختن",
+        "موشکافی کردن"
+      ],
+      "key": 2,
+      "why": "بخشیدن یا معاف کردن؛ excuse sb from؛ پایان z",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی excuse (n) در این کاربرد: He offered an excuse.",
+      "opts": [
+        "تأیید یا تأییدیه",
+        "وسیله خانگی یا دستگاه",
+        "عذر یا بهانه",
+        "پاک‌کردن یا دستمال"
+      ],
+      "key": 3,
+      "why": "عذر یا بهانه؛ make an excuse؛ پایان s",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی scatter (v) در این کاربرد: The wind scattered the leaves.",
+      "opts": [
+        "خجالت‌زده کردن",
+        "پاک یا محو کردن",
+        "زانو زدن",
+        "پراکنده کردن یا شدن"
+      ],
+      "key": 4,
+      "why": "پراکنده کردن یا شدن؛ scatter across",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی abate (v) در این کاربرد: The noise gradually abated.",
+      "opts": [
+        "فروکش کردن یا کاهش دادن",
+        "فراتر رفتن از",
+        "بزرگ‌نمایی کردن",
+        "همراهی کردن"
+      ],
+      "key": 1,
+      "why": "فروکش کردن یا کاهش دادن؛ abate a nuisance",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی trivial (adj) در این کاربرد: Do not focus on trivial errors.",
+      "opts": [
+        "بی‌اعتنا",
+        "ناچیز یا کم‌اهمیت",
+        "کند یا کسل",
+        "جسورانه"
+      ],
+      "key": 2,
+      "why": "ناچیز یا کم‌اهمیت؛ trivial vs significant",
+      "source": "تمرین تألیفی PDF 90"
+    },
+    {
+      "stem": "معنی enormity (n) در این کاربرد: They grasped the enormity of the task.",
+      "opts": [
+        "ظرف یا غذا",
+        "بزرگی یا اهمیت",
+        "زشتی عظیم یا عظمت مسئله",
+        "لذت"
+      ],
+      "key": 3,
+      "why": "زشتی عظیم یا عظمت مسئله؛ معنای سنتی شرارت فاحش؛ enormity of",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی enormous (adj) در این کاربرد: The project requires enormous effort.",
+      "opts": [
+        "بزدلانه",
+        "دور یا غیرصمیمی",
+        "سرگرم‌کننده",
+        "عظیم"
+      ],
+      "key": 4,
+      "why": "عظیم؛ enormously قید",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی recede (v) در این کاربرد: The water receded slowly.",
+      "opts": [
+        "عقب رفتن یا کاهش یافتن",
+        "برداشت کردن یا کنار کشیدن",
+        "ساختن یا جعل کردن",
+        "خجالت‌زده کردن"
+      ],
+      "key": 1,
+      "why": "عقب رفتن یا کاهش یافتن؛ receding hairline",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی fashion (v) در این کاربرد: She fashioned a bowl from clay.",
+      "opts": [
+        "مرمت یا نوسازی کردن",
+        "شکل دادن یا ساختن",
+        "فروکش کردن یا کاهش دادن",
+        "شرح وقایع کردن"
+      ],
+      "key": 2,
+      "why": "شکل دادن یا ساختن؛ fashion A from B",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی fashion (n) در این کاربرد: The style came into fashion.",
+      "opts": [
+        "جسارت",
+        "وضوح",
+        "مد یا شیوه",
+        "جریمه"
+      ],
+      "key": 3,
+      "why": "مد یا شیوه؛ in fashion",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی fashionable (adj) در این کاربرد: The design became fashionable.",
+      "opts": [
+        "دلپذیر یا خوش‌برخورد",
+        "گاه‌به‌گاه یا پراکنده",
+        "گیاهی",
+        "مد روز"
+      ],
+      "key": 4,
+      "why": "مد روز؛ unfashionable",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی homogeneous (adj) در این کاربرد: The mixture is homogeneous.",
+      "opts": [
+        "همگن",
+        "طعنه‌آمیز",
+        "اجتماعی و معاشرتی",
+        "مشهور یا به قول دیگران"
+      ],
+      "key": 1,
+      "why": "همگن؛ heterogeneous ناهمگن",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی triumph (v) در این کاربرد: Patience triumphed over haste.",
+      "opts": [
+        "به تعویق انداختن",
+        "پیروز شدن",
+        "موشکافی کردن",
+        "با زانو ضربه زدن"
+      ],
+      "key": 2,
+      "why": "پیروز شدن؛ triumph over",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی triumph (n) در این کاربرد: The result was a triumph.",
+      "opts": [
+        "پاک‌کن",
+        "کار برجسته یا جسورانه",
+        "پیروزی",
+        "سم"
+      ],
+      "key": 3,
+      "why": "پیروزی؛ a triumph over",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی plausible (adj) در این کاربرد: She offered a plausible explanation.",
+      "opts": [
+        "اسیر",
+        "لجباز یا سرسخت",
+        "بااستعداد",
+        "باورپذیر"
+      ],
+      "key": 4,
+      "why": "باورپذیر؛ باورپذیری نه اثبات",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی will (v) در این کاربرد: He willed the books to the library.",
+      "opts": [
+        "وصیت کردن یا با اراده خواستن",
+        "شناختن یا به رسمیت شناختن",
+        "مسموم کردن",
+        "مجذوب کردن"
+      ],
+      "key": 1,
+      "why": "وصیت کردن یا با اراده خواستن؛ will sth to sb؛ فعل کمکی معنای دیگر",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی will (n) در این کاربرد: She has a strong will.",
+      "opts": [
+        "کارگاه یا کوره آهنگری",
+        "اراده یا وصیت‌نامه",
+        "ماده شیمیایی",
+        "مسافر"
+      ],
+      "key": 2,
+      "why": "اراده یا وصیت‌نامه؛ last will",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی willing (adj) در این کاربرد: They are willing to help.",
+      "opts": [
+        "گاه‌به‌گاه یا پراکنده",
+        "گیاهی",
+        "مایل یا آماده",
+        "روشن یا شفاف"
+      ],
+      "key": 3,
+      "why": "مایل یا آماده؛ willing to do",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی abroad (adv) در این کاربرد: She studied abroad.",
+      "opts": [
+        "به‌شدت",
+        "تا انتها یا از ابتدا تا آخر",
+        "هنوز یا با این حال",
+        "خارج از کشور"
+      ],
+      "key": 4,
+      "why": "خارج از کشور؛ go abroad بدون to",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی hesitate (v) در این کاربرد: Do not hesitate to ask.",
+      "opts": [
+        "درنگ یا تردید کردن",
+        "ساختن یا جعل کردن",
+        "به تعویق انداختن",
+        "موشکافی کردن"
+      ],
+      "key": 1,
+      "why": "درنگ یا تردید کردن؛ hesitate to do",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی hesitation (n) در این کاربرد: He answered without hesitation.",
+      "opts": [
+        "رزومه یا خلاصه",
+        "تردید",
+        "سرگرمی",
+        "مهارت یا چابکی"
+      ],
+      "key": 2,
+      "why": "تردید؛ without hesitation",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی shock (v) در این کاربرد: The result shocked the team.",
+      "opts": [
+        "خجالت‌زده کردن",
+        "پاک یا محو کردن",
+        "شوکه کردن",
+        "زانو زدن"
+      ],
+      "key": 3,
+      "why": "شوکه کردن؛ shocked by",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی shock (n) در این کاربرد: The news came as a shock.",
+      "opts": [
+        "پارگی",
+        "توافق یا قرارداد",
+        "بخار",
+        "شوک یا تکان"
+      ],
+      "key": 4,
+      "why": "شوک یا تکان؛ in shock",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی shock (adj) در این کاربرد: The team suffered a shock defeat.",
+      "opts": [
+        "غافلگیرکننده",
+        "خالی یا بدون متصدی",
+        "تند یا زننده",
+        "خستگی‌ناپذیر"
+      ],
+      "key": 1,
+      "why": "غافلگیرکننده؛ کاربرد وصفی پیش از اسم",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی shocking (adj) در این کاربرد: The report exposed shocking errors.",
+      "opts": [
+        "گیاهی",
+        "تکان‌دهنده",
+        "روشن یا شفاف",
+        "اصلی یا ابتدایی"
+      ],
+      "key": 2,
+      "why": "تکان‌دهنده؛ shocked حالت فرد",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی illusion (n) در این کاربرد: The mirror creates an illusion.",
+      "opts": [
+        "تأیید یا تأییدیه",
+        "وسیله خانگی یا دستگاه",
+        "توهم یا خیال باطل",
+        "پاک‌کردن یا دستمال"
+      ],
+      "key": 3,
+      "why": "توهم یا خیال باطل؛ illusion of",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی wave (v) در این کاربرد: She waved at us.",
+      "opts": [
+        "حروف‌نگاری کردن",
+        "فروکش کردن یا کاهش دادن",
+        "شرح وقایع کردن",
+        "دست تکان دادن"
+      ],
+      "key": 4,
+      "why": "دست تکان دادن؛ wave at",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی wave (n) در این کاربرد: A wave of relief followed.",
+      "opts": [
+        "موج",
+        "شناخت یا به رسمیت شناختن",
+        "کنگره یا مجلس",
+        "بازه یا کشش"
+      ],
+      "key": 1,
+      "why": "موج؛ wave of",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی affair (n) در این کاربرد: It is a private affair.",
+      "opts": [
+        "زانو",
+        "امر یا رابطه عاشقانه",
+        "ظرف یا غذا",
+        "بزرگی یا اهمیت"
+      ],
+      "key": 2,
+      "why": "امر یا رابطه عاشقانه؛ public affairs",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی bachelor (n) در این کاربرد: He earned a bachelor's degree.",
+      "opts": [
+        "شانه",
+        "عبادت یا پرستش",
+        "مرد مجرد یا دارنده مدرک کارشناسی",
+        "مجموعه گردآوری‌شده یا گردآوری"
+      ],
+      "key": 3,
+      "why": "مرد مجرد یا دارنده مدرک کارشناسی؛ bachelor's degree",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی humid (adj) در این کاربرد: The air was humid.",
+      "opts": [
+        "تند یا زننده",
+        "خستگی‌ناپذیر",
+        "شیمیایی",
+        "مرطوب یا شرجی"
+      ],
+      "key": 4,
+      "why": "مرطوب یا شرجی؛ humidity اسم",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی rapid (adj) در این کاربرد: The region saw rapid growth.",
+      "opts": [
+        "سریع",
+        "روشن یا شفاف",
+        "اصلی یا ابتدایی",
+        "آشکار"
+      ],
+      "key": 1,
+      "why": "سریع؛ rapidly",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی quantity (n) در این کاربرد: Check the quantity of water.",
+      "opts": [
+        "رمز عبور",
+        "مقدار یا کمیت",
+        "جسارت",
+        "وضوح"
+      ],
+      "key": 2,
+      "why": "مقدار یا کمیت؛ quantity vs quality",
+      "source": "تمرین تألیفی PDF 91"
+    },
+    {
+      "stem": "معنی recollect (v) در این کاربرد: I recollect meeting her.",
+      "opts": [
+        "هدایت یا رهبری کردن",
+        "پاک کردن",
+        "به خاطر آوردن",
+        "عبور کردن یا قبول شدن یا دادن"
+      ],
+      "key": 3,
+      "why": "به خاطر آوردن؛ recollect doing",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی audacity (n) در این کاربرد: The proposal showed audacity.",
+      "opts": [
+        "کابوس یا وضع دشوار",
+        "پیروزی",
+        "پناهنده",
+        "جسارت"
+      ],
+      "key": 4,
+      "why": "جسارت؛ have the audacity to",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی audacious (adj) در این کاربرد: It was an audacious plan.",
+      "opts": [
+        "جسورانه",
+        "بی‌حرکت یا ساکن",
+        "جسور یا درشت",
+        "تکان‌دهنده"
+      ],
+      "key": 1,
+      "why": "جسورانه؛ گاه بار منفی",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی stamina (n) در این کاربرد: Long study sessions require stamina.",
+      "opts": [
+        "اراده یا وصیت‌نامه",
+        "استقامت",
+        "وضوح",
+        "جریمه"
+      ],
+      "key": 2,
+      "why": "استقامت؛ غیرشمارا",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی pungent (adj) در این کاربرد: The spice has a pungent smell.",
+      "opts": [
+        "کشنده",
+        "مرطوب یا شرجی",
+        "تند یا زننده",
+        "گاه‌به‌گاه یا پراکنده"
+      ],
+      "key": 3,
+      "why": "تند یا زننده؛ pungent criticism",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی feign (v) در این کاربرد: He feigned surprise.",
+      "opts": [
+        "مستثنا یا محروم کردن",
+        "درنگ یا تردید کردن",
+        "تأیید کردن",
+        "وانمود کردن"
+      ],
+      "key": 4,
+      "why": "وانمود کردن؛ feign ignorance؛ g بی‌صدا",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی avoid (v) در این کاربرد: Avoid repeating the error.",
+      "opts": [
+        "اجتناب کردن",
+        "پراکنده کردن یا شدن",
+        "موافقت کردن",
+        "بخار کردن یا بخارپز کردن"
+      ],
+      "key": 1,
+      "why": "اجتناب کردن؛ avoid doing",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی repute (n) در این کاربرد: She is a scholar of repute.",
+      "opts": [
+        "پاک‌کن",
+        "شهرت یا اعتبار",
+        "کار برجسته یا جسورانه",
+        "سم"
+      ],
+      "key": 2,
+      "why": "شهرت یا اعتبار؛ by repute",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی reputed (adj) در این کاربرد: The text is reputed to be ancient.",
+      "opts": [
+        "باورنکردنی",
+        "اسیر",
+        "مشهور یا به قول دیگران",
+        "روشن یا شفاف"
+      ],
+      "key": 3,
+      "why": "مشهور یا به قول دیگران؛ reputed to be",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی fun (n) در این کاربرد: Learning can be fun.",
+      "opts": [
+        "بهره‌برداری یا استثمار",
+        "فاصله یا مسافت",
+        "نامه یا حرف",
+        "سرگرمی"
+      ],
+      "key": 4,
+      "why": "سرگرمی؛ have fun",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی fun (adj) در این کاربرد: It was a fun lesson.",
+      "opts": [
+        "سرگرم‌کننده",
+        "آشکار",
+        "چشمگیر",
+        "طفره‌آمیز"
+      ],
+      "key": 1,
+      "why": "سرگرم‌کننده؛ غیررسمی",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی funny (adj) در این کاربرد: He told a funny story.",
+      "opts": [
+        "غافلگیرکننده",
+        "خنده‌دار یا عجیب",
+        "بی‌حرکت یا ساکن",
+        "جسور یا درشت"
+      ],
+      "key": 2,
+      "why": "خنده‌دار یا عجیب؛ funny vs fun",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی pleasant (adj) در این کاربرد: We had a pleasant discussion.",
+      "opts": [
+        "لجباز یا سرسخت",
+        "بااستعداد",
+        "دلپذیر یا خوش‌برخورد",
+        "عظیم"
+      ],
+      "key": 3,
+      "why": "دلپذیر یا خوش‌برخورد؛ pleasant to",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی latent (adj) در این کاربرد: The test revealed latent abilities.",
+      "opts": [
+        "ابتدایی یا بسیار ساده",
+        "کشنده",
+        "مرطوب یا شرجی",
+        "نهفته"
+      ],
+      "key": 4,
+      "why": "نهفته؛ latent vs patent آشکار",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی tear (v) در این کاربرد: Do not tear the page.",
+      "opts": [
+        "پاره کردن",
+        "گردآوری یا تألیف کردن",
+        "وصیت کردن یا با اراده خواستن",
+        "پرت کردن"
+      ],
+      "key": 1,
+      "why": "پاره کردن؛ tear–tore–torn",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی tear (n) در این کاربرد: There is a tear in the fabric.",
+      "opts": [
+        "عادت",
+        "پارگی",
+        "مقدار یا کمیت",
+        "فرد ترسو"
+      ],
+      "key": 2,
+      "why": "پارگی؛ تلفظ متفاوت از اشک",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی tear (n) در این کاربرد: A tear ran down her cheek.",
+      "opts": [
+        "تردید",
+        "برداشت یا تأثیر",
+        "اشک",
+        "بررسی دقیق"
+      ],
+      "key": 3,
+      "why": "اشک؛ in tears",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی prison (n) در این کاربرد: The novel is set in a prison.",
+      "opts": [
+        "خطر",
+        "معما",
+        "سرب",
+        "زندان"
+      ],
+      "key": 4,
+      "why": "زندان؛ in prison",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی imprison (v) در این کاربرد: The court could imprison him.",
+      "opts": [
+        "زندانی کردن",
+        "آرام یا متوقف کردن",
+        "بهره‌برداری یا استثمار کردن",
+        "عکس گرفتن"
+      ],
+      "key": 1,
+      "why": "زندانی کردن؛ imprisonment",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی through (prep) در این کاربرد: We walked through the hall.",
+      "opts": [
+        "پرتاب",
+        "از میان یا از طریق",
+        "جریمه کردن",
+        "پراکندگی"
+      ],
+      "key": 2,
+      "why": "از میان یا از طریق؛ through vs throughout",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی through (adv) در این کاربرد: Read the passage through.",
+      "opts": [
+        "به‌طرز باورنکردنی یا بسیار",
+        "به‌شدت",
+        "تا انتها یا از ابتدا تا آخر",
+        "خارج از کشور"
+      ],
+      "key": 3,
+      "why": "تا انتها یا از ابتدا تا آخر؛ read through",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی province (n) در این کاربرد: The archive serves the province.",
+      "opts": [
+        "نقطه بسیار کوچک",
+        "کارگاه یا کوره آهنگری",
+        "ماده شیمیایی",
+        "استان یا حوزه"
+      ],
+      "key": 4,
+      "why": "استان یا حوزه؛ province of knowledge",
+      "source": "تمرین تألیفی PDF 92"
+    },
+    {
+      "stem": "معنی implicit (adj) در این کاربرد: The passage contains an implicit assumption.",
+      "opts": [
+        "ضمنی یا کامل",
+        "بی‌حرکت یا ساکن",
+        "جسور یا درشت",
+        "تکان‌دهنده"
+      ],
+      "key": 1,
+      "why": "ضمنی یا کامل؛ explicit متضاد؛ implicit trust اعتماد کامل",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی jeopardize (v) در این کاربرد: Errors jeopardize the project.",
+      "opts": [
+        "از سر گرفتن",
+        "به خطر انداختن",
+        "پیروز شدن",
+        "کوشیدن"
+      ],
+      "key": 2,
+      "why": "به خطر انداختن؛ jeopardise بریتانیایی",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی jeopardy (n) در این کاربرد: The plan is in jeopardy.",
+      "opts": [
+        "سبزی یا سبزیجات",
+        "اسیر",
+        "خطر",
+        "امر یا رابطه عاشقانه"
+      ],
+      "key": 3,
+      "why": "خطر؛ put in jeopardy",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی petrol (n) در این کاربرد: The car needs petrol.",
+      "opts": [
+        "کابوس یا وضع دشوار",
+        "پیروزی",
+        "پارگی",
+        "بنزین"
+      ],
+      "key": 4,
+      "why": "بنزین؛ gasoline آمریکایی",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی expedition (n) در این کاربرد: The team planned an expedition.",
+      "opts": [
+        "سفر اکتشافی یا هیئت اعزامی",
+        "پیشنهاد یا نشانه",
+        "مرد مجرد یا دارنده مدرک کارشناسی",
+        "معما"
+      ],
+      "key": 1,
+      "why": "سفر اکتشافی یا هیئت اعزامی؛ expedition to",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی refuge (n) در این کاربرد: They took refuge in a barn.",
+      "opts": [
+        "اراده یا وصیت‌نامه",
+        "پناه یا پناهگاه",
+        "اشک",
+        "پاک‌کن"
+      ],
+      "key": 2,
+      "why": "پناه یا پناهگاه؛ take refuge from",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی refugee (n) در این کاربرد: The charity assists refugees.",
+      "opts": [
+        "مقدار یا کمیت",
+        "زحمت یا دردسر",
+        "پناهنده",
+        "چادر"
+      ],
+      "key": 3,
+      "why": "پناهنده؛ مهاجر و پناهنده یکسان نیستند",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی lucidity (n) در این کاربرد: The essay is remarkable for its lucidity.",
+      "opts": [
+        "زندان",
+        "سرعت",
+        "بهره‌برداری یا استثمار",
+        "وضوح"
+      ],
+      "key": 4,
+      "why": "وضوح؛ lucid صفت",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی lucid (adj) در این کاربرد: She gave a lucid explanation.",
+      "opts": [
+        "روشن یا شفاف",
+        "نیکوکارانه",
+        "جسورانه",
+        "گاه‌به‌گاه یا پراکنده"
+      ],
+      "key": 1,
+      "why": "روشن یا شفاف؛ lucid argument",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی impress (v) در این کاربرد: Her accuracy impressed us.",
+      "opts": [
+        "برداشت کردن یا کنار کشیدن",
+        "تحت تأثیر قرار دادن",
+        "ساختن یا جعل کردن",
+        "به خاطر آوردن"
+      ],
+      "key": 2,
+      "why": "تحت تأثیر قرار دادن؛ impressed by/with",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی impression (n) در این کاربرد: The lecture made a good impression.",
+      "opts": [
+        "قصد یا نیت",
+        "استعداد",
+        "برداشت یا تأثیر",
+        "کارکنان"
+      ],
+      "key": 3,
+      "why": "برداشت یا تأثیر؛ impression of",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی impressive (adj) در این کاربرد: The results were impressive.",
+      "opts": [
+        "بزدلانه",
+        "دور یا غیرصمیمی",
+        "باورپذیر",
+        "چشمگیر"
+      ],
+      "key": 4,
+      "why": "چشمگیر؛ impressively قید",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی postpone (v) در این کاربرد: They postponed the meeting.",
+      "opts": [
+        "به تعویق انداختن",
+        "پیروز شدن",
+        "کوشیدن",
+        "غالب شدن یا رواج داشتن"
+      ],
+      "key": 1,
+      "why": "به تعویق انداختن؛ postpone doing",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی embarrass (v) در این کاربرد: The question embarrassed him.",
+      "opts": [
+        "اجتناب کردن",
+        "خجالت‌زده کردن",
+        "موشکافی کردن",
+        "با زانو ضربه زدن"
+      ],
+      "key": 2,
+      "why": "خجالت‌زده کردن؛ embarrassed حالت فرد",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی embarrassment (n) در این کاربرد: She hid her embarrassment.",
+      "opts": [
+        "بازه یا کشش",
+        "درایت و ملاحظه",
+        "خجالت یا مایه شرمندگی",
+        "تردید"
+      ],
+      "key": 3,
+      "why": "خجالت یا مایه شرمندگی؛ embarrassment at",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی dexterity (n) در این کاربرد: The work requires manual dexterity.",
+      "opts": [
+        "بزرگی یا اهمیت",
+        "لذت",
+        "جسارت",
+        "مهارت یا چابکی"
+      ],
+      "key": 4,
+      "why": "مهارت یا چابکی؛ manual dexterity",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی stubborn (adj) در این کاربرد: He was stubborn about his decision.",
+      "opts": [
+        "لجباز یا سرسخت",
+        "سرگرم‌کننده",
+        "اصلی یا ابتدایی",
+        "آشکار"
+      ],
+      "key": 1,
+      "why": "لجباز یا سرسخت؛ stubborn resistance",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی agree (v) در این کاربرد: We agree with your conclusion.",
+      "opts": [
+        "طفره رفتن یا گریختن",
+        "موافقت کردن",
+        "حروف‌نگاری کردن",
+        "فروکش کردن یا کاهش دادن"
+      ],
+      "key": 2,
+      "why": "موافقت کردن؛ agree with sb؛ agree to proposal؛ agree on topic",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی agreement (n) در این کاربرد: They reached an agreement.",
+      "opts": [
+        "توهم یا خیال باطل",
+        "طعنه یا ریشخند",
+        "توافق یا قرارداد",
+        "پراکندگی"
+      ],
+      "key": 3,
+      "why": "توافق یا قرارداد؛ agreement between",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی gullible (adj) در این کاربرد: The gullible reader believed the rumour.",
+      "opts": [
+        "جسور یا درشت",
+        "تکان‌دهنده",
+        "بی‌اعتنا",
+        "ساده‌لوح یا زودباور"
+      ],
+      "key": 4,
+      "why": "ساده‌لوح یا زودباور؛ متضاد sceptical",
+      "source": "تمرین تألیفی PDF 93"
+    },
+    {
+      "stem": "معنی sarcasm (n) در این کاربرد: His voice contained sarcasm.",
+      "opts": [
+        "طعنه یا ریشخند",
+        "توهم یا خیال باطل",
+        "خطر",
+        "سرعت"
+      ],
+      "key": 1,
+      "why": "طعنه یا ریشخند؛ غیرشمارا",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی sarcastic (adj) در این کاربرد: She made a sarcastic comment.",
+      "opts": [
+        "باورنکردنی",
+        "طعنه‌آمیز",
+        "اسیر",
+        "تند یا زننده"
+      ],
+      "key": 2,
+      "why": "طعنه‌آمیز؛ sarcastic remark",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی disaster (n) در این کاربرد: The failed launch was a disaster.",
+      "opts": [
+        "بنزین",
+        "بخار",
+        "فاجعه",
+        "نگرانی یا دغدغه"
+      ],
+      "key": 3,
+      "why": "فاجعه؛ disastrous صفت",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی coward (n) در این کاربرد: The character was called a coward.",
+      "opts": [
+        "مهارت یا چابکی",
+        "قصد یا نیت",
+        "استعداد",
+        "فرد ترسو"
+      ],
+      "key": 4,
+      "why": "فرد ترسو؛ اسم",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی cowardly (adj) در این کاربرد: It was a cowardly act.",
+      "opts": [
+        "بزدلانه",
+        "غافلگیرکننده",
+        "چشمگیر",
+        "کند یا کسل"
+      ],
+      "key": 1,
+      "why": "بزدلانه؛ با وجود ly صفت است",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی enigma (n) در این کاربرد: The origin remains an enigma.",
+      "opts": [
+        "وسیله خانگی یا دستگاه",
+        "معما",
+        "پاک‌کردن یا دستمال",
+        "ماه عسل"
+      ],
+      "key": 2,
+      "why": "معما؛ enigmatic صفت",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی bother (v) در این کاربرد: Do not bother the reader.",
+      "opts": [
+        "اشاره ضمنی کردن",
+        "کلاهبرداری کردن از",
+        "اذیت کردن یا زحمت کشیدن",
+        "دست تکان دادن"
+      ],
+      "key": 3,
+      "why": "اذیت کردن یا زحمت کشیدن؛ bother to do",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی bother (n) در این کاربرد: It caused considerable bother.",
+      "opts": [
+        "کنگره یا مجلس",
+        "بازه یا کشش",
+        "درایت و ملاحظه",
+        "زحمت یا دردسر"
+      ],
+      "key": 4,
+      "why": "زحمت یا دردسر؛ no bother",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی pour (v) در این کاربرد: Pour water into the glass.",
+      "opts": [
+        "ریختن",
+        "عذرخواهی کردن",
+        "کشیدن یا کش آمدن",
+        "پیشنهاد کردن یا نشان دادن"
+      ],
+      "key": 1,
+      "why": "ریختن؛ pour into/out of",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی chronicle (v) در این کاربرد: The book chronicles the movement.",
+      "opts": [
+        "به دوش گرفتن",
+        "شرح وقایع کردن",
+        "گردآوری یا تألیف کردن",
+        "وصیت کردن یا با اراده خواستن"
+      ],
+      "key": 2,
+      "why": "شرح وقایع کردن؛ chronicle events",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی chronicle (n) در این کاربرد: The text is a chronicle of events.",
+      "opts": [
+        "مجوز عبور یا قبولی یا پاس",
+        "عذر یا بهانه",
+        "شرح وقایع یا تاریخچه",
+        "استقامت"
+      ],
+      "key": 3,
+      "why": "شرح وقایع یا تاریخچه؛ chronicle of",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی strive (v) در این کاربرد: We strive for accuracy.",
+      "opts": [
+        "مستثنا یا محروم کردن",
+        "درنگ یا تردید کردن",
+        "جریمه کردن",
+        "کوشیدن"
+      ],
+      "key": 4,
+      "why": "کوشیدن؛ strive to do؛ strove/strived",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی throw (v) در این کاربرد: She threw the ball.",
+      "opts": [
+        "پرت کردن",
+        "پراکنده کردن یا شدن",
+        "زندانی کردن",
+        "غالب شدن یا رواج داشتن"
+      ],
+      "key": 1,
+      "why": "پرت کردن؛ throw–threw–thrown",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی throw (n) در این کاربرد: It was a long throw.",
+      "opts": [
+        "موج",
+        "پرتاب",
+        "بنزین",
+        "بخار"
+      ],
+      "key": 2,
+      "why": "پرتاب؛ a throw",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی indefatigable (adj) در این کاربرد: He was an indefatigable researcher.",
+      "opts": [
+        "اسیر",
+        "تند یا زننده",
+        "خستگی‌ناپذیر",
+        "باورنکردنی"
+      ],
+      "key": 3,
+      "why": "خستگی‌ناپذیر؛ fatigue ریشه مرتبط",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی confirm (v) در این کاربرد: Confirm the date before departure.",
+      "opts": [
+        "پاک یا محو کردن",
+        "زانو زدن",
+        "مرمت یا نوسازی کردن",
+        "تأیید کردن"
+      ],
+      "key": 4,
+      "why": "تأیید کردن؛ confirm that",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی confirmation (n) در این کاربرد: We await confirmation of the booking.",
+      "opts": [
+        "تأیید یا تأییدیه",
+        "توافق یا قرارداد",
+        "وسیله خانگی یا دستگاه",
+        "پاک‌کردن یا دستمال"
+      ],
+      "key": 1,
+      "why": "تأیید یا تأییدیه؛ confirmation of",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی heedless (adj) در این کاربرد: He was heedless of advice.",
+      "opts": [
+        "چشمگیر",
+        "بی‌اعتنا",
+        "کند یا کسل",
+        "غافلگیرکننده"
+      ],
+      "key": 2,
+      "why": "بی‌اعتنا؛ heedless of",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی still (adv) در این کاربرد: She still studies every evening.",
+      "opts": [
+        "موزه",
+        "مسافر",
+        "هنوز یا با این حال",
+        "اسیر"
+      ],
+      "key": 3,
+      "why": "هنوز یا با این حال؛ جایگاه پیش از فعل اصلی",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی still (adj) در این کاربرد: The lake was still.",
+      "opts": [
+        "جسور یا درشت",
+        "تکان‌دهنده",
+        "لجباز یا سرسخت",
+        "بی‌حرکت یا ساکن"
+      ],
+      "key": 4,
+      "why": "بی‌حرکت یا ساکن؛ stand still",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی still (v) در این کاربرد: The explanation stilled their doubts.",
+      "opts": [
+        "آرام یا متوقف کردن",
+        "ساختن یا جعل کردن",
+        "به خاطر آوردن",
+        "بخار کردن یا بخارپز کردن"
+      ],
+      "key": 1,
+      "why": "آرام یا متوقف کردن؛ رسمی",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی rudimentary (adj) در این کاربرد: He has rudimentary knowledge of grammar.",
+      "opts": [
+        "اجتماعی و معاشرتی",
+        "ابتدایی یا بسیار ساده",
+        "همگن",
+        "نهفته"
+      ],
+      "key": 2,
+      "why": "ابتدایی یا بسیار ساده؛ rudiments اصول اولیه",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی derive (v) در این کاربرد: We derive meaning from context.",
+      "opts": [
+        "مانع پیشرفت شدن",
+        "از سر گرفتن",
+        "مشتق شدن یا به دست آوردن",
+        "پیروز شدن"
+      ],
+      "key": 3,
+      "why": "مشتق شدن یا به دست آوردن؛ derive from",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی exceed (v) در این کاربرد: The cost exceeded the limit.",
+      "opts": [
+        "کشیدن یا کش آمدن",
+        "پیشنهاد کردن یا نشان دادن",
+        "پاره کردن",
+        "فراتر رفتن از"
+      ],
+      "key": 4,
+      "why": "فراتر رفتن از؛ مفعول مستقیم",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی exceedingly (adv) در این کاربرد: The task was exceedingly difficult.",
+      "opts": [
+        "بسیار یا به‌شدت",
+        "درنگ یا تردید کردن",
+        "مقدار یا کمیت",
+        "دلپذیر یا خوش‌برخورد"
+      ],
+      "key": 1,
+      "why": "بسیار یا به‌شدت؛ قید شدت",
+      "source": "تمرین تألیفی PDF 94"
+    },
+    {
+      "stem": "معنی sporadic (adj) در این کاربرد: The archive contains sporadic reports.",
+      "opts": [
+        "روشن یا شفاف",
+        "گاه‌به‌گاه یا پراکنده",
+        "خالی یا بدون متصدی",
+        "مد روز"
+      ],
+      "key": 2,
+      "why": "گاه‌به‌گاه یا پراکنده؛ sporadic vs regular",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی fine (v) در این کاربرد: The council fined the company.",
+      "opts": [
+        "پاره کردن",
+        "آرام یا متوقف کردن",
+        "جریمه کردن",
+        "جعل کردن یا ساختن"
+      ],
+      "key": 3,
+      "why": "جریمه کردن؛ fine sb for",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی fine (n) در این کاربرد: He paid a fine.",
+      "opts": [
+        "بهره‌برداری یا استثمار",
+        "فاصله یا مسافت",
+        "نامه یا حرف",
+        "جریمه"
+      ],
+      "key": 4,
+      "why": "جریمه؛ impose a fine",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی fine (adj) در این کاربرد: The arrangement is fine.",
+      "opts": [
+        "خوب یا ظریف",
+        "نیکوکارانه",
+        "جسورانه",
+        "بزدلانه"
+      ],
+      "key": 1,
+      "why": "خوب یا ظریف؛ fine detail",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی fine (adv) در این کاربرد: The device works fine.",
+      "opts": [
+        "جسارت",
+        "به‌خوبی",
+        "پاره کردن",
+        "پناه یا پناهگاه"
+      ],
+      "key": 2,
+      "why": "به‌خوبی؛ کاربرد غیررسمی",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی scrutinize (v) در این کاربرد: Scrutinize the evidence carefully.",
+      "opts": [
+        "مانع پیشرفت شدن",
+        "از سر گرفتن",
+        "موشکافی کردن",
+        "پیروز شدن"
+      ],
+      "key": 3,
+      "why": "موشکافی کردن؛ scrutinise بریتانیایی",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی scrutiny (n) در این کاربرد: The report came under scrutiny.",
+      "opts": [
+        "گیاه‌خوار",
+        "پیشنهاد یا نشانه",
+        "مرد مجرد یا دارنده مدرک کارشناسی",
+        "بررسی دقیق"
+      ],
+      "key": 4,
+      "why": "بررسی دقیق؛ under scrutiny",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی efface (v) در این کاربرد: Time effaced the inscription.",
+      "opts": [
+        "پاک یا محو کردن",
+        "درنگ یا تردید کردن",
+        "اذیت کردن یا زحمت کشیدن",
+        "نگران کردن یا مربوط بودن"
+      ],
+      "key": 1,
+      "why": "پاک یا محو کردن؛ efface sth from",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی eraser (n) در این کاربرد: Use an eraser for the pencil marks.",
+      "opts": [
+        "عادت",
+        "پاک‌کن",
+        "مقدار یا کمیت",
+        "پناهنده"
+      ],
+      "key": 2,
+      "why": "پاک‌کن؛ rubber بریتانیایی",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی incredible (adj) در این کاربرد: The view was incredible.",
+      "opts": [
+        "نیکوکارانه",
+        "جسورانه",
+        "باورنکردنی",
+        "بزدلانه"
+      ],
+      "key": 3,
+      "why": "باورنکردنی؛ credible متضاد در معنای باورپذیری",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی incredibly (adv) در این کاربرد: The task was incredibly simple.",
+      "opts": [
+        "شرح وقایع کردن",
+        "فراتر رفتن از",
+        "بزرگ‌نمایی کردن",
+        "به‌طرز باورنکردنی یا بسیار"
+      ],
+      "key": 4,
+      "why": "به‌طرز باورنکردنی یا بسیار؛ قید شدت",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی velocity (n) در این کاربرد: The instrument measures velocity.",
+      "opts": [
+        "سرعت",
+        "استان یا حوزه",
+        "فرد ترسو",
+        "عذرخواهی"
+      ],
+      "key": 1,
+      "why": "سرعت؛ در فیزیک سرعت برداری",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی steam (v) در این کاربرد: She steamed the vegetables.",
+      "opts": [
+        "فراتر رفتن از",
+        "بخار کردن یا بخارپز کردن",
+        "مانع پیشرفت شدن",
+        "از سر گرفتن"
+      ],
+      "key": 2,
+      "why": "بخار کردن یا بخارپز کردن؛ steam up",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی steam (n) در این کاربرد: Steam rose from the pot.",
+      "opts": [
+        "معما",
+        "حیوان خانگی یا عزیزدردانه",
+        "بخار",
+        "عکاس"
+      ],
+      "key": 3,
+      "why": "بخار؛ غیرشمارا",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی dispersal (n) در این کاربرد: Wind aids seed dispersal.",
+      "opts": [
+        "شناخت یا به رسمیت شناختن",
+        "کنگره یا مجلس",
+        "بازه یا کشش",
+        "پراکندگی"
+      ],
+      "key": 4,
+      "why": "پراکندگی؛ disperse فعل",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی convey (v) در این کاربرد: Words convey meaning.",
+      "opts": [
+        "انتقال دادن یا بیان کردن",
+        "پرستیدن",
+        "بخشیدن یا معاف کردن",
+        "پاره کردن"
+      ],
+      "key": 1,
+      "why": "انتقال دادن یا بیان کردن؛ convey sth to sb",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی conveyance (n) در این کاربرد: The conveyance of goods takes time.",
+      "opts": [
+        "ماه عسل",
+        "انتقال یا وسیله نقلیه",
+        "رزومه یا خلاصه",
+        "اراده یا وصیت‌نامه"
+      ],
+      "key": 2,
+      "why": "انتقال یا وسیله نقلیه؛ سند انتقال نیز",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی lead (v) در این کاربرد: She led the discussion.",
+      "opts": [
+        "پراکنده کردن یا شدن",
+        "زندانی کردن",
+        "هدایت یا رهبری کردن",
+        "مشتق شدن یا به دست آوردن"
+      ],
+      "key": 3,
+      "why": "هدایت یا رهبری کردن؛ lead–led–led",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی lead (n) در این کاربرد: The team held a narrow lead.",
+      "opts": [
+        "موزه",
+        "رأس یا اوج",
+        "توهم یا خیال باطل",
+        "برتری یا سرنخ یا نقش اصلی"
+      ],
+      "key": 4,
+      "why": "برتری یا سرنخ یا نقش اصلی؛ take the lead",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی lead (n) در این کاربرد: The sample contains lead.",
+      "opts": [
+        "سرب",
+        "رمز عبور",
+        "زشتی عظیم یا عظمت مسئله",
+        "شهرت یا اعتبار"
+      ],
+      "key": 1,
+      "why": "سرب؛ تلفظ متفاوت از رهبری",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی tent (n) در این کاربرد: They slept in a tent.",
+      "opts": [
+        "نیکوکاری",
+        "چادر",
+        "موج",
+        "بنزین"
+      ],
+      "key": 2,
+      "why": "چادر؛ pitch a tent",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی pinpoint (v) در این کاربرد: Pinpoint the source of the error.",
+      "opts": [
+        "غالب شدن یا رواج داشتن",
+        "به دوش گرفتن",
+        "دقیقاً مشخص کردن",
+        "گردآوری یا تألیف کردن"
+      ],
+      "key": 3,
+      "why": "دقیقاً مشخص کردن؛ pinpoint a location",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی pinpoint (n) در این کاربرد: A pinpoint of light appeared.",
+      "opts": [
+        "امر یا رابطه عاشقانه",
+        "سفر اکتشافی یا هیئت اعزامی",
+        "شرح وقایع یا تاریخچه",
+        "نقطه بسیار کوچک"
+      ],
+      "key": 4,
+      "why": "نقطه بسیار کوچک؛ pinpoint of",
+      "source": "تمرین تألیفی PDF 95"
+    },
+    {
+      "stem": "معنی prevail (v) در این کاربرد: Reason eventually prevailed.",
+      "opts": [
+        "غالب شدن یا رواج داشتن",
+        "پرستیدن",
+        "بخشیدن یا معاف کردن",
+        "پاره کردن"
+      ],
+      "key": 1,
+      "why": "غالب شدن یا رواج داشتن؛ prevail over؛ prevail among",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی intend (v) در این کاربرد: We intend to finish the work.",
+      "opts": [
+        "مستثنا یا محروم کردن",
+        "قصد داشتن",
+        "درنگ یا تردید کردن",
+        "اذیت کردن یا زحمت کشیدن"
+      ],
+      "key": 2,
+      "why": "قصد داشتن؛ intend to do",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی intention (n) در این کاربرد: She explained her intention.",
+      "opts": [
+        "بازه یا کشش",
+        "درایت و ملاحظه",
+        "قصد یا نیت",
+        "تردید"
+      ],
+      "key": 3,
+      "why": "قصد یا نیت؛ intention of doing",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی appliance (n) در این کاربرد: The kitchen has modern appliances.",
+      "opts": [
+        "عادت",
+        "مقدار یا کمیت",
+        "پناهنده",
+        "وسیله خانگی یا دستگاه"
+      ],
+      "key": 4,
+      "why": "وسیله خانگی یا دستگاه؛ household appliance",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی recognize (v) در این کاربرد: I recognized the handwriting.",
+      "opts": [
+        "شناختن یا به رسمیت شناختن",
+        "به خطر انداختن",
+        "فراتر رفتن از",
+        "عکس گرفتن"
+      ],
+      "key": 1,
+      "why": "شناختن یا به رسمیت شناختن؛ recognize as؛ recognise بریتانیایی",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی recognition (n) در این کاربرد: The author gained recognition.",
+      "opts": [
+        "عذر یا بهانه",
+        "شناخت یا به رسمیت شناختن",
+        "استقامت",
+        "برداشت یا تأثیر"
+      ],
+      "key": 2,
+      "why": "شناخت یا به رسمیت شناختن؛ recognition of",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی thumb (n) در این کاربرد: She pressed the button with her thumb.",
+      "opts": [
+        "توهم یا خیال باطل",
+        "خطر",
+        "انگشت شست",
+        "معما"
+      ],
+      "key": 3,
+      "why": "انگشت شست؛ b بی‌صدا؛ under one's thumb",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی exploit (v) در این کاربرد: The team exploited the opportunity.",
+      "opts": [
+        "پاک کردن",
+        "عبور کردن یا قبول شدن یا دادن",
+        "شکل دادن یا ساختن",
+        "بهره‌برداری یا استثمار کردن"
+      ],
+      "key": 4,
+      "why": "بهره‌برداری یا استثمار کردن؛ تکیه دوم؛ exploit workers معنای منفی",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی exploit (n) در این کاربرد: The book recounts his exploits.",
+      "opts": [
+        "کار برجسته یا جسورانه",
+        "بنزین",
+        "زحمت یا دردسر",
+        "چادر"
+      ],
+      "key": 1,
+      "why": "کار برجسته یا جسورانه؛ تکیه اول",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی exploitation (n) در این کاربرد: The report examines resource exploitation.",
+      "opts": [
+        "مهارت یا چابکی",
+        "بهره‌برداری یا استثمار",
+        "سرعت",
+        "نیروی دریایی"
+      ],
+      "key": 2,
+      "why": "بهره‌برداری یا استثمار؛ exploitation of",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی concern (v) در این کاربرد: The article concerns translation.",
+      "opts": [
+        "پیشنهاد کردن یا نشان دادن",
+        "اجتناب کردن",
+        "نگران کردن یا مربوط بودن",
+        "تأیید کردن"
+      ],
+      "key": 3,
+      "why": "نگران کردن یا مربوط بودن؛ concern sb؛ be concerned about",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی concern (n) در این کاربرد: Accuracy is our main concern.",
+      "opts": [
+        "بخار",
+        "عکس",
+        "گیاه‌خوار",
+        "نگرانی یا دغدغه"
+      ],
+      "key": 4,
+      "why": "نگرانی یا دغدغه؛ concern about",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی magnify (v) در این کاربرد: The lens magnifies the image.",
+      "opts": [
+        "بزرگ‌نمایی کردن",
+        "پاره کردن",
+        "آرام یا متوقف کردن",
+        "اشاره ضمنی کردن"
+      ],
+      "key": 1,
+      "why": "بزرگ‌نمایی کردن؛ magnification اسم",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی apologize (v) در این کاربرد: She apologized for the delay.",
+      "opts": [
+        "اذیت کردن یا زحمت کشیدن",
+        "عذرخواهی کردن",
+        "انتقال دادن یا بیان کردن",
+        "مرمت یا نوسازی کردن"
+      ],
+      "key": 2,
+      "why": "عذرخواهی کردن؛ apologize to sb for sth",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی apology (n) در این کاربرد: Please accept my apology.",
+      "opts": [
+        "بازه یا کشش",
+        "درایت و ملاحظه",
+        "عذرخواهی",
+        "تردید"
+      ],
+      "key": 3,
+      "why": "عذرخواهی؛ make an apology",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی pet (n) در این کاربرد: The family keeps a pet.",
+      "opts": [
+        "بزرگی یا اهمیت",
+        "لذت",
+        "جسارت",
+        "حیوان خانگی یا عزیزدردانه"
+      ],
+      "key": 4,
+      "why": "حیوان خانگی یا عزیزدردانه؛ teacher's pet",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی knee (v) در این کاربرد: The film shows a character kneeing a door.",
+      "opts": [
+        "با زانو ضربه زدن",
+        "عکس گرفتن",
+        "کلاهبرداری کردن از",
+        "دست تکان دادن"
+      ],
+      "key": 1,
+      "why": "با زانو ضربه زدن؛ k بی‌صدا؛ kneed",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی knee (n) در این کاربرد: She bent her knee.",
+      "opts": [
+        "عذر یا بهانه",
+        "زانو",
+        "استقامت",
+        "برداشت یا تأثیر"
+      ],
+      "key": 2,
+      "why": "زانو؛ k بی‌صدا",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی kneel (v) در این کاربرد: He knelt beside the bed.",
+      "opts": [
+        "ساختن یا جعل کردن",
+        "به خاطر آوردن",
+        "زانو زدن",
+        "کوشیدن"
+      ],
+      "key": 3,
+      "why": "زانو زدن؛ kneel–knelt–knelt؛ kneeled نیز",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی primary (adj) در این کاربرد: Our primary aim is accuracy.",
+      "opts": [
+        "اجتماعی و معاشرتی",
+        "همگن",
+        "نهفته",
+        "اصلی یا ابتدایی"
+      ],
+      "key": 4,
+      "why": "اصلی یا ابتدایی؛ primary source",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی primary (n) در این کاربرد: The candidate won a primary.",
+      "opts": [
+        "انتخابات مقدماتی یا چیز نخستین",
+        "بنزین",
+        "زحمت یا دردسر",
+        "چادر"
+      ],
+      "key": 1,
+      "why": "انتخابات مقدماتی یا چیز نخستین؛ کاربرد اسمی؛ در متن کتاب مثال‌ها وصفی‌اند",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی evade (v) در این کاربرد: He evaded the question.",
+      "opts": [
+        "بخشیدن یا معاف کردن",
+        "طفره رفتن یا گریختن",
+        "زندانی کردن",
+        "مشتق شدن یا به دست آوردن"
+      ],
+      "key": 2,
+      "why": "طفره رفتن یا گریختن؛ evade sth",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی evasion (n) در این کاربرد: The response was an evasion.",
+      "opts": [
+        "شرح وقایع یا تاریخچه",
+        "نقطه بسیار کوچک",
+        "طفره یا فرار",
+        "کارکنان"
+      ],
+      "key": 3,
+      "why": "طفره یا فرار؛ evasion of",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی evasive (adj) در این کاربرد: She gave an evasive answer.",
+      "opts": [
+        "اجتماعی و معاشرتی",
+        "همگن",
+        "نهفته",
+        "طفره‌آمیز"
+      ],
+      "key": 4,
+      "why": "طفره‌آمیز؛ evasive about",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی forge (v) در این کاربرد: The team forged a partnership.",
+      "opts": [
+        "جعل کردن یا ساختن",
+        "کوشیدن",
+        "پاک کردن",
+        "عبور کردن یا قبول شدن یا دادن"
+      ],
+      "key": 1,
+      "why": "جعل کردن یا ساختن؛ forge a signature جعل",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی forge (n) در این کاربرد: The village had a forge.",
+      "opts": [
+        "عکاس",
+        "کارگاه یا کوره آهنگری",
+        "ایستگاه یا محل استقرار",
+        "عادت"
+      ],
+      "key": 2,
+      "why": "کارگاه یا کوره آهنگری؛ شمارا",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی talent (n) در این کاربرد: She has a talent for languages.",
+      "opts": [
+        "بازه یا کشش",
+        "درایت و ملاحظه",
+        "استعداد",
+        "تردید"
+      ],
+      "key": 3,
+      "why": "استعداد؛ talent for",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی talented (adj) در این کاربرد: He is a talented writer.",
+      "opts": [
+        "روشن یا شفاف",
+        "اجتماعی و معاشرتی",
+        "همگن",
+        "بااستعداد"
+      ],
+      "key": 4,
+      "why": "بااستعداد؛ talented at",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی vacant (adj) در این کاربرد: The room is vacant.",
+      "opts": [
+        "خالی یا بدون متصدی",
+        "بی‌اعتنا",
+        "نیکوکارانه",
+        "جسورانه"
+      ],
+      "key": 1,
+      "why": "خالی یا بدون متصدی؛ vacant position",
+      "source": "تمرین تألیفی PDF 96"
+    },
+    {
+      "stem": "معنی downtown (n/adv) در این کاربرد: She works downtown.",
+      "opts": [
+        "اسیر",
+        "مرکز شهر یا در مرکز شهر",
+        "فروکش کردن یا کاهش دادن",
+        "اراده یا وصیت‌نامه"
+      ],
+      "key": 2,
+      "why": "مرکز شهر یا در مرکز شهر؛ کاربرد آمریکایی؛ قید بدون in",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی wipe (v) در این کاربرد: Wipe the table with a cloth.",
+      "opts": [
+        "زانو زدن",
+        "کلاهبرداری کردن از",
+        "پاک کردن",
+        "دست تکان دادن"
+      ],
+      "key": 3,
+      "why": "پاک کردن؛ wipe off",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی wipe (n) در این کاربرد: Use a clean wipe.",
+      "opts": [
+        "بزرگی یا اهمیت",
+        "لذت",
+        "جسارت",
+        "پاک‌کردن یا دستمال"
+      ],
+      "key": 4,
+      "why": "پاک‌کردن یا دستمال؛ give sth a wipe",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی impede (v) در این کاربرد: Noise impedes learning.",
+      "opts": [
+        "مانع پیشرفت شدن",
+        "شناختن یا به رسمیت شناختن",
+        "مستقر کردن",
+        "عقب رفتن یا کاهش یافتن"
+      ],
+      "key": 1,
+      "why": "مانع پیشرفت شدن؛ impede progress",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی congress (n) در این کاربرد: The congress discussed the findings.",
+      "opts": [
+        "عذر یا بهانه",
+        "کنگره یا مجلس",
+        "استقامت",
+        "برداشت یا تأثیر"
+      ],
+      "key": 2,
+      "why": "کنگره یا مجلس؛ Congress نام خاص نهاد آمریکا",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی shoulder (v) در این کاربرد: She shouldered the responsibility.",
+      "opts": [
+        "وانمود کردن",
+        "پرت کردن",
+        "به دوش گرفتن",
+        "قصد داشتن"
+      ],
+      "key": 3,
+      "why": "به دوش گرفتن؛ shoulder a burden",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی shoulder (n) در این کاربرد: He carried a bag on his shoulder.",
+      "opts": [
+        "شهرت یا اعتبار",
+        "خجالت یا مایه شرمندگی",
+        "پاک‌کن",
+        "شانه"
+      ],
+      "key": 4,
+      "why": "شانه؛ on the shoulder",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی allude (v) در این کاربرد: The author alluded to earlier research.",
+      "opts": [
+        "اشاره ضمنی کردن",
+        "پیروز شدن",
+        "خجالت‌زده کردن",
+        "پاک یا محو کردن"
+      ],
+      "key": 1,
+      "why": "اشاره ضمنی کردن؛ allude to؛ elude گریختن",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی poison (v) در این کاربرد: Pollution can poison a river.",
+      "opts": [
+        "اجتناب کردن",
+        "مسموم کردن",
+        "تأیید کردن",
+        "شناختن یا به رسمیت شناختن"
+      ],
+      "key": 2,
+      "why": "مسموم کردن؛ poison sth",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی poison (n) در این کاربرد: The label warns of poison.",
+      "opts": [
+        "شرح وقایع یا تاریخچه",
+        "نقطه بسیار کوچک",
+        "سم",
+        "کارگاه یا کوره آهنگری"
+      ],
+      "key": 3,
+      "why": "سم؛ poisonous صفت",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی gregarious (adj) در این کاربرد: She is a gregarious person.",
+      "opts": [
+        "جسورانه",
+        "بزدلانه",
+        "گیاهی",
+        "اجتماعی و معاشرتی"
+      ],
+      "key": 4,
+      "why": "اجتماعی و معاشرتی؛ gregarious animals",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی distance (n) در این کاربرد: Measure the distance between the points.",
+      "opts": [
+        "فاصله یا مسافت",
+        "قصد یا نیت",
+        "استعداد",
+        "مسافر"
+      ],
+      "key": 1,
+      "why": "فاصله یا مسافت؛ at a distance",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی distant (adj) در این کاربرد: We saw a distant mountain.",
+      "opts": [
+        "خستگی‌ناپذیر",
+        "دور یا غیرصمیمی",
+        "نیکوکارانه",
+        "جسورانه"
+      ],
+      "key": 2,
+      "why": "دور یا غیرصمیمی؛ distant from",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی navy (n) در این کاربرد: He wrote a history of the navy.",
+      "opts": [
+        "کارکنان",
+        "کابوس یا وضع دشوار",
+        "نیروی دریایی",
+        "پیروزی"
+      ],
+      "key": 3,
+      "why": "نیروی دریایی؛ naval صفت",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی photograph (v) در این کاربرد: They photographed the manuscript.",
+      "opts": [
+        "زندانی کردن",
+        "مشتق شدن یا به دست آوردن",
+        "نگران کردن یا مربوط بودن",
+        "عکس گرفتن"
+      ],
+      "key": 4,
+      "why": "عکس گرفتن؛ photograph sth",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی photograph (n) در این کاربرد: The photograph is old.",
+      "opts": [
+        "عکس",
+        "رزومه یا خلاصه",
+        "اراده یا وصیت‌نامه",
+        "اشک"
+      ],
+      "key": 1,
+      "why": "عکس؛ photograph of",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی photographer (n) در این کاربرد: The photographer recorded the event.",
+      "opts": [
+        "عادت",
+        "عکاس",
+        "مقدار یا کمیت",
+        "پناهنده"
+      ],
+      "key": 2,
+      "why": "عکاس؛ تکیه دوم",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی dish (n) در این کاربرد: The restaurant serves a vegetable dish.",
+      "opts": [
+        "تردید",
+        "زندان",
+        "ظرف یا غذا",
+        "فاجعه"
+      ],
+      "key": 3,
+      "why": "ظرف یا غذا؛ a dish of",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی chemistry (n) در این کاربرد: She studies chemistry.",
+      "opts": [
+        "خجالت یا مایه شرمندگی",
+        "پاک‌کن",
+        "کار برجسته یا جسورانه",
+        "شیمی یا کشش متقابل"
+      ],
+      "key": 4,
+      "why": "شیمی یا کشش متقابل؛ chemistry between people",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی chemist (n) در این کاربرد: The chemist studied the compound.",
+      "opts": [
+        "شیمیدان یا داروساز",
+        "استان یا حوزه",
+        "فرد ترسو",
+        "برتری یا سرنخ یا نقش اصلی"
+      ],
+      "key": 1,
+      "why": "شیمیدان یا داروساز؛ chemist's داروخانه بریتانیایی",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی chemical (n) در این کاربرد: The lab stores chemicals safely.",
+      "opts": [
+        "برداشت یا تأثیر",
+        "ماده شیمیایی",
+        "بررسی دقیق",
+        "انگشت شست"
+      ],
+      "key": 2,
+      "why": "ماده شیمیایی؛ شمارا",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی chemical (adj) در این کاربرد: A chemical reaction occurred.",
+      "opts": [
+        "تکان‌دهنده",
+        "لجباز یا سرسخت",
+        "شیمیایی",
+        "بااستعداد"
+      ],
+      "key": 3,
+      "why": "شیمیایی؛ chemical composition",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی withdraw (v) در این کاربرد: He withdrew from the competition.",
+      "opts": [
+        "انتقال دادن یا بیان کردن",
+        "جعل کردن یا ساختن",
+        "پیشنهاد کردن یا نشان دادن",
+        "برداشت کردن یا کنار کشیدن"
+      ],
+      "key": 4,
+      "why": "برداشت کردن یا کنار کشیدن؛ withdraw–withdrew–withdrawn",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی sluggish (adj) در این کاربرد: The system became sluggish.",
+      "opts": [
+        "کند یا کسل",
+        "ساده‌لوح یا زودباور",
+        "خالی یا بدون متصدی",
+        "تکان‌دهنده"
+      ],
+      "key": 1,
+      "why": "کند یا کسل؛ sluggish growth",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی accompany (v) در این کاربرد: A guide accompanied us.",
+      "opts": [
+        "فروکش کردن یا کاهش دادن",
+        "همراهی کردن",
+        "به خطر انداختن",
+        "فراتر رفتن از"
+      ],
+      "key": 2,
+      "why": "همراهی کردن؛ accompany sb؛ accompanied by",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی bold (adj) در این کاربرد: She proposed a bold plan.",
+      "opts": [
+        "کشنده",
+        "مرطوب یا شرجی",
+        "جسور یا درشت",
+        "ساده‌لوح یا زودباور"
+      ],
+      "key": 3,
+      "why": "جسور یا درشت؛ bold type",
+      "source": "تمرین تألیفی PDF 97"
+    },
+    {
+      "stem": "معنی staff (n) در این کاربرد: The library has experienced staff.",
+      "opts": [
+        "سرب",
+        "انتخابات مقدماتی یا چیز نخستین",
+        "شیمی یا کشش متقابل",
+        "کارکنان"
+      ],
+      "key": 4,
+      "why": "کارکنان؛ member of staff",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی deadly (adj) در این کاربرد: The disease can be deadly.",
+      "opts": [
+        "کشنده",
+        "دور یا غیرصمیمی",
+        "غافلگیرکننده",
+        "چشمگیر"
+      ],
+      "key": 1,
+      "why": "کشنده؛ deadly threat",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی deadly (adv) در این کاربرد: She was deadly serious.",
+      "opts": [
+        "ناچیز یا کم‌اهمیت",
+        "به‌شدت",
+        "مایل یا آماده",
+        "مرطوب یا شرجی"
+      ],
+      "key": 2,
+      "why": "به‌شدت؛ deadly serious",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی honeymoon (n) در این کاربرد: They went on their honeymoon.",
+      "opts": [
+        "فاصله یا مسافت",
+        "عادت",
+        "ماه عسل",
+        "مقدار یا کمیت"
+      ],
+      "key": 3,
+      "why": "ماه عسل؛ on honeymoon",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی stretch (v) در این کاربرد: Stretch the fabric gently.",
+      "opts": [
+        "وصیت کردن یا با اراده خواستن",
+        "موافقت کردن",
+        "انتقال دادن یا بیان کردن",
+        "کشیدن یا کش آمدن"
+      ],
+      "key": 4,
+      "why": "کشیدن یا کش آمدن؛ stretch out",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی stretch (n) در این کاربرد: We walked along a quiet stretch of road.",
+      "opts": [
+        "بازه یا کشش",
+        "پارگی",
+        "توافق یا قرارداد",
+        "بخار"
+      ],
+      "key": 1,
+      "why": "بازه یا کشش؛ a stretch of",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی go on (phrasal v) در این کاربرد: She went on reading.",
+      "opts": [
+        "توهم یا خیال باطل",
+        "ادامه دادن یا رخ دادن",
+        "وانمود کردن",
+        "زندانی کردن"
+      ],
+      "key": 2,
+      "why": "ادامه دادن یا رخ دادن؛ go on doing ادامه همان کار؛ go on to do کار بعدی",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی worship (v) در این کاربرد: The text discusses whom people worship.",
+      "opts": [
+        "با زانو ضربه زدن",
+        "مستثنا یا محروم کردن",
+        "پرستیدن",
+        "درنگ یا تردید کردن"
+      ],
+      "key": 3,
+      "why": "پرستیدن؛ worshipped بریتانیایی",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی worship (n) در این کاربرد: The building is a place of worship.",
+      "opts": [
+        "خطر",
+        "معما",
+        "سرب",
+        "عبادت یا پرستش"
+      ],
+      "key": 4,
+      "why": "عبادت یا پرستش؛ غیرشمارا در معنای کلی",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی museum (n) در این کاربرد: The museum preserves manuscripts.",
+      "opts": [
+        "موزه",
+        "خجالت یا مایه شرمندگی",
+        "پاک‌کن",
+        "کار برجسته یا جسورانه"
+      ],
+      "key": 1,
+      "why": "موزه؛ museum of",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی renovate (v) در این کاربرد: They renovated the library.",
+      "opts": [
+        "فروکش کردن یا کاهش دادن",
+        "مرمت یا نوسازی کردن",
+        "به خطر انداختن",
+        "فراتر رفتن از"
+      ],
+      "key": 2,
+      "why": "مرمت یا نوسازی کردن؛ renovation اسم",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی letter (v) در این کاربرد: The sign was lettered in gold.",
+      "opts": [
+        "دست تکان دادن",
+        "شرح وقایع کردن",
+        "حروف‌نگاری کردن",
+        "دقیقاً مشخص کردن"
+      ],
+      "key": 3,
+      "why": "حروف‌نگاری کردن؛ کاربرد تخصصی",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی letter (n) در این کاربرد: She wrote a letter.",
+      "opts": [
+        "نقطه بسیار کوچک",
+        "کارگاه یا کوره آهنگری",
+        "ماده شیمیایی",
+        "نامه یا حرف"
+      ],
+      "key": 4,
+      "why": "نامه یا حرف؛ capital letter",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی vegetable (n) در این کاربرد: We bought fresh vegetables.",
+      "opts": [
+        "سبزی یا سبزیجات",
+        "نگرانی یا دغدغه",
+        "نیروی دریایی",
+        "لذت"
+      ],
+      "key": 1,
+      "why": "سبزی یا سبزیجات؛ تلفظ سه هجایی رایج",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی vegetarian (n) در این کاربرد: He is a vegetarian.",
+      "opts": [
+        "استعداد",
+        "گیاه‌خوار",
+        "مجموعه گردآوری‌شده یا گردآوری",
+        "شوک یا تکان"
+      ],
+      "key": 2,
+      "why": "گیاه‌خوار؛ vegan مفهوم متمایز",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی vegetarian (adj) در این کاربرد: We chose a vegetarian meal.",
+      "opts": [
+        "مایل یا آماده",
+        "روشن یا شفاف",
+        "گیاهی",
+        "اصلی یا ابتدایی"
+      ],
+      "key": 3,
+      "why": "گیاهی؛ vegetarian diet",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی station (v) در این کاربرد: Staff were stationed at the entrance.",
+      "opts": [
+        "زانو زدن",
+        "مجذوب کردن",
+        "شوکه کردن",
+        "مستقر کردن"
+      ],
+      "key": 4,
+      "why": "مستقر کردن؛ be stationed at",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی station (n) در این کاربرد: Meet me at the station.",
+      "opts": [
+        "ایستگاه یا محل استقرار",
+        "زشتی عظیم یا عظمت مسئله",
+        "شهرت یا اعتبار",
+        "خجالت یا مایه شرمندگی"
+      ],
+      "key": 1,
+      "why": "ایستگاه یا محل استقرار؛ railway station",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی magnitude (n) در این کاربرد: They underestimated the magnitude of the task.",
+      "opts": [
+        "موج",
+        "بزرگی یا اهمیت",
+        "بنزین",
+        "زحمت یا دردسر"
+      ],
+      "key": 2,
+      "why": "بزرگی یا اهمیت؛ magnitude of",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی pass (v) در این کاربرد: She passed the exam.",
+      "opts": [
+        "عقب رفتن یا کاهش یافتن",
+        "تحت تأثیر قرار دادن",
+        "عبور کردن یا قبول شدن یا دادن",
+        "جریمه کردن"
+      ],
+      "key": 3,
+      "why": "عبور کردن یا قبول شدن یا دادن؛ pass sth to sb",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی pass (n) در این کاربرد: Show your visitor pass.",
+      "opts": [
+        "سفر اکتشافی یا هیئت اعزامی",
+        "شرح وقایع یا تاریخچه",
+        "نقطه بسیار کوچک",
+        "مجوز عبور یا قبولی یا پاس"
+      ],
+      "key": 4,
+      "why": "مجوز عبور یا قبولی یا پاس؛ a pass in English",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی password (n) در این کاربرد: Choose a strong password.",
+      "opts": [
+        "رمز عبور",
+        "توافق یا قرارداد",
+        "بخار",
+        "نگرانی یا دغدغه"
+      ],
+      "key": 1,
+      "why": "رمز عبور؛ password for",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی passenger (n) در این کاربرد: The train carries passengers.",
+      "opts": [
+        "پرتاب",
+        "مسافر",
+        "قصد یا نیت",
+        "استعداد"
+      ],
+      "key": 2,
+      "why": "مسافر؛ passenger seat",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی nightmare (n) در این کاربرد: The delay became a nightmare.",
+      "opts": [
+        "پراکندگی",
+        "عذرخواهی",
+        "کابوس یا وضع دشوار",
+        "عکس"
+      ],
+      "key": 3,
+      "why": "کابوس یا وضع دشوار؛ have a nightmare",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی resume (v) در این کاربرد: Classes resume next week.",
+      "opts": [
+        "آرام یا متوقف کردن",
+        "بهره‌برداری یا استثمار کردن",
+        "همراهی کردن",
+        "از سر گرفتن"
+      ],
+      "key": 4,
+      "why": "از سر گرفتن؛ resume doing",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی résumé (n) در این کاربرد: Send a résumé with the application.",
+      "opts": [
+        "رزومه یا خلاصه",
+        "حیوان خانگی یا عزیزدردانه",
+        "عکاس",
+        "زشتی عظیم یا عظمت مسئله"
+      ],
+      "key": 1,
+      "why": "رزومه یا خلاصه؛ تلفظ متفاوت از resume فعل",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "معنی tact (n) در این کاربرد: She handled the matter with tact.",
+      "opts": [
+        "کنگره یا مجلس",
+        "درایت و ملاحظه",
+        "نیکوکاری",
+        "موج"
+      ],
+      "key": 2,
+      "why": "درایت و ملاحظه؛ tactful صفت",
+      "source": "تمرین تألیفی PDF 98"
+    },
+    {
+      "stem": "Please ___ the original source in your essay.",
+      "opts": [
+        "cite",
+        "site",
+        "sight",
+        "scatter"
+      ],
+      "key": 1,
+      "why": "cite یعنی استناد؛ site مکان، sight دید.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The committee excluded irrelevant data ___ the report.",
+      "opts": [
+        "at",
+        "from",
+        "of",
+        "on"
+      ],
+      "key": 2,
+      "why": "exclude A from B.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "She suggested ___ the draft.",
+      "opts": [
+        "revise",
+        "to revise",
+        "revising",
+        "revised"
+      ],
+      "key": 3,
+      "why": "suggest + ing.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "Which pronunciation belongs to the noun excuse?",
+      "opts": [
+        "ɪkˈskjuːz",
+        "ɪkˈskjuːs",
+        "ɪkˈskluːd",
+        "ɪkˈspəʊz"
+      ],
+      "key": 2,
+      "why": "اسم excuse با /s/ و فعل با /z/ پایان می‌یابد.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The explanation sounds ___, but further evidence is needed.",
+      "opts": [
+        "plausible",
+        "homogeneous",
+        "humid",
+        "trivial"
+      ],
+      "key": 1,
+      "why": "plausible باورپذیر، نه لزوماً اثبات‌شده.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "She recollects ___ the manuscript years ago.",
+      "opts": [
+        "see",
+        "to see",
+        "seeing",
+        "seen"
+      ],
+      "key": 3,
+      "why": "recollect doing.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "Which IPA represents tear meaning a drop from the eye?",
+      "opts": [
+        "teə",
+        "tɪə",
+        "tɔː",
+        "tʌɡ"
+      ],
+      "key": 2,
+      "why": "tear اشک /tɪə/ و پارگی /teə/.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The text contains an ___ assumption, not one stated directly.",
+      "opts": [
+        "implicit",
+        "explicit",
+        "impressive",
+        "audacious"
+      ],
+      "key": 1,
+      "why": "implicit ضمنی؛ explicit صریح.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The delay put the project ___ jeopardy.",
+      "opts": [
+        "at",
+        "by",
+        "in",
+        "of"
+      ],
+      "key": 3,
+      "why": "in jeopardy در خطر.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "They postponed ___ the results.",
+      "opts": [
+        "announce",
+        "to announce",
+        "announced",
+        "announcing"
+      ],
+      "key": 4,
+      "why": "postpone + ing.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "We agree ___ your interpretation.",
+      "opts": [
+        "with",
+        "at",
+        "by",
+        "into"
+      ],
+      "key": 1,
+      "why": "agree with نظر یا شخص.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The researcher strives ___ greater precision.",
+      "opts": [
+        "at",
+        "for",
+        "of",
+        "on"
+      ],
+      "key": 2,
+      "why": "strive for هدف.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "She was heedless ___ the warning.",
+      "opts": [
+        "to",
+        "on",
+        "of",
+        "at"
+      ],
+      "key": 3,
+      "why": "heedless of.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The word derives ___ Latin.",
+      "opts": [
+        "by",
+        "of",
+        "at",
+        "from"
+      ],
+      "key": 4,
+      "why": "derive from.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The report came under ___.",
+      "opts": [
+        "scrutiny",
+        "stamina",
+        "appliance",
+        "sarcasm"
+      ],
+      "key": 1,
+      "why": "under scrutiny زیر بررسی دقیق.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "Which IPA is for lead meaning the metal?",
+      "opts": [
+        "liːd",
+        "led",
+        "leɪd",
+        "lɪd"
+      ],
+      "key": 2,
+      "why": "سرب /led/ و رهبری /liːd/.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "She apologized ___ the delay.",
+      "opts": [
+        "at",
+        "with",
+        "for",
+        "of"
+      ],
+      "key": 3,
+      "why": "apologize for sth; to sb.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The author alluded ___ an earlier study.",
+      "opts": [
+        "at",
+        "of",
+        "with",
+        "to"
+      ],
+      "key": 4,
+      "why": "allude to اشاره ضمنی.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "After the interruption, we resumed ___ the article.",
+      "opts": [
+        "reading",
+        "read",
+        "to reading",
+        "reads"
+      ],
+      "key": 1,
+      "why": "resume doing.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The reviewer handled the disagreement with ___.",
+      "opts": [
+        "velocity",
+        "tact",
+        "petrol",
+        "quantity"
+      ],
+      "key": 2,
+      "why": "with tact با درایت و ملاحظه.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The team ___ from the competition yesterday.",
+      "opts": [
+        "withdraw",
+        "withdrawn",
+        "withdrew",
+        "withdrawing"
+      ],
+      "key": 3,
+      "why": "withdraw–withdrew–withdrawn.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "Which word is a noun meaning a notable achievement?",
+      "opts": [
+        "exploitation",
+        "exploit /ɪkˈsplɔɪt/",
+        "exploit /ˈeksplɔɪt/",
+        "exploitative"
+      ],
+      "key": 3,
+      "why": "اسم exploit تکیه اول و معنای کار برجسته دارد.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The tutor went on ___ the same paragraph after the break.",
+      "opts": [
+        "reading",
+        "read",
+        "reads",
+        "to reading"
+      ],
+      "key": 1,
+      "why": "go on doing ادامه همان فعالیت.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "Which word means easily deceived?",
+      "opts": [
+        "stubborn",
+        "gullible",
+        "lucid",
+        "latent"
+      ],
+      "key": 2,
+      "why": "gullible زودباور.",
+      "source": "تمرین کاربردی تألیفی"
+    },
+    {
+      "stem": "The speaker conveyed her message ___ the audience.",
+      "opts": [
+        "at",
+        "of",
+        "to",
+        "by"
+      ],
+      "key": 3,
+      "why": "convey sth to sb.",
+      "source": "تمرین کاربردی تألیفی"
+    }
+  ]
+}
