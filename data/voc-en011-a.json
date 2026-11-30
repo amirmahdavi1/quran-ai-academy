@@ -1,0 +1,744 @@
+{
+  "data": [
+    [
+      109,
+      "assemble",
+      "v",
+      "əˈsembəl",
+      "گرد آوردن یا مونتاژ کردن",
+      "gather",
+      "Assemble the parts carefully.",
+      "assemble a team"
+    ],
+    [
+      109,
+      "bend",
+      "v",
+      "bend",
+      "خم کردن یا شدن",
+      "curve",
+      "Bend the wire gently.",
+      "bend–bent–bent"
+    ],
+    [
+      109,
+      "bend",
+      "n",
+      "bend",
+      "پیچ یا خمیدگی",
+      "curve",
+      "There is a bend in the road.",
+      "a sharp bend"
+    ],
+    [
+      109,
+      "gate",
+      "n",
+      "ɡeɪt",
+      "دروازه",
+      "entrance",
+      "Close the gate.",
+      "gate to"
+    ],
+    [
+      109,
+      "fugitive",
+      "n",
+      "ˈfjuːdʒətɪv",
+      "فرد فراری",
+      "runaway",
+      "The novel follows a fugitive.",
+      "fugitive from justice"
+    ],
+    [
+      109,
+      "fugitive",
+      "adj",
+      "ˈfjuːdʒətɪv",
+      "فراری یا گذرا",
+      "fleeting",
+      "He recalled a fugitive impression.",
+      "رسمی در معنای گذرا"
+    ],
+    [
+      109,
+      "sibling",
+      "n",
+      "ˈsɪblɪŋ",
+      "خواهر یا برادر",
+      "brother or sister",
+      "She has two siblings.",
+      "مستقل از جنسیت"
+    ],
+    [
+      109,
+      "employ",
+      "v",
+      "ɪmˈplɔɪ",
+      "استخدام یا به کار گرفتن",
+      "use",
+      "We employ several methods.",
+      "employ sb as"
+    ],
+    [
+      109,
+      "employee",
+      "n",
+      "ɪmˈplɔɪiː",
+      "کارمند",
+      "worker",
+      "Each employee received training.",
+      "employer کارفرما"
+    ],
+    [
+      109,
+      "greet",
+      "v",
+      "ɡriːt",
+      "خوشامد گفتن یا استقبال کردن",
+      "welcome",
+      "She greeted the visitors.",
+      "be greeted with"
+    ],
+    [
+      109,
+      "mention",
+      "v",
+      "ˈmenʃən",
+      "اشاره کردن",
+      "refer to",
+      "He mentioned the article.",
+      "mention doing"
+    ],
+    [
+      109,
+      "mention",
+      "n",
+      "ˈmenʃən",
+      "ذکر یا اشاره",
+      "reference",
+      "There was no mention of cost.",
+      "mention of"
+    ],
+    [
+      109,
+      "debt",
+      "n",
+      "det",
+      "بدهی",
+      "amount owed",
+      "The firm is in debt.",
+      "b بی‌صدا"
+    ],
+    [
+      109,
+      "debtor",
+      "n",
+      "ˈdetə",
+      "بدهکار",
+      "borrower",
+      "The debtor repaid the loan.",
+      "creditor طلبکار"
+    ],
+    [
+      109,
+      "solitary",
+      "n",
+      "ˈsɒlətəri",
+      "فرد گوشه‌نشین",
+      "recluse",
+      "The story describes a solitary.",
+      "کاربرد اسمی کم‌رواج"
+    ],
+    [
+      109,
+      "solitary",
+      "adj",
+      "ˈsɒlətəri",
+      "تنها یا منفرد",
+      "isolated",
+      "She enjoys solitary walks.",
+      "solitary confinement"
+    ],
+    [
+      109,
+      "abnormal",
+      "adj",
+      "æbˈnɔːməl",
+      "غیرعادی",
+      "unusual",
+      "The reading was abnormal.",
+      "abnormality"
+    ],
+    [
+      109,
+      "weigh",
+      "v",
+      "weɪ",
+      "وزن کردن یا سنجیدن",
+      "assess",
+      "Weigh the evidence carefully.",
+      "weigh up"
+    ],
+    [
+      109,
+      "weight",
+      "n",
+      "weɪt",
+      "وزن",
+      "heaviness",
+      "Check the weight of the parcel.",
+      "lose weight"
+    ],
+    [
+      109,
+      "density",
+      "n",
+      "ˈdensəti",
+      "چگالی یا تراکم",
+      "concentration",
+      "The city has high population density.",
+      "density of"
+    ],
+    [
+      109,
+      "dense",
+      "adj",
+      "dens",
+      "متراکم یا انبوه",
+      "thick",
+      "A dense forest surrounds the village.",
+      "dense fog"
+    ],
+    [
+      109,
+      "rule",
+      "v",
+      "ruːl",
+      "حکمرانی یا حکم کردن",
+      "govern",
+      "The court ruled against the claim.",
+      "rule that"
+    ],
+    [
+      109,
+      "rule",
+      "n",
+      "ruːl",
+      "قاعده یا فرمانروایی",
+      "regulation",
+      "Follow the rules.",
+      "rule of law"
+    ],
+    [
+      109,
+      "ruler",
+      "n",
+      "ˈruːlə",
+      "فرمانروا یا خط‌کش",
+      "measuring stick",
+      "Use a ruler to draw a line.",
+      "دو معنای مستقل"
+    ],
+    [
+      109,
+      "adopt",
+      "v",
+      "əˈdɒpt",
+      "پذیرفتن یا به فرزندی گرفتن",
+      "accept",
+      "Adopt a new approach.",
+      "adopt ≠ adapt"
+    ],
+    [
+      109,
+      "target",
+      "v",
+      "ˈtɑːɡɪt",
+      "هدف قرار دادن",
+      "aim at",
+      "The course targets beginners.",
+      "target an audience"
+    ],
+    [
+      109,
+      "target",
+      "n",
+      "ˈtɑːɡɪt",
+      "هدف",
+      "goal",
+      "We reached our target.",
+      "meet a target"
+    ],
+    [
+      110,
+      "optimist",
+      "n",
+      "ˈɒptɪmɪst",
+      "فرد خوش‌بین",
+      "hopeful person",
+      "An optimist expects improvement.",
+      "pessimist متضاد"
+    ],
+    [
+      110,
+      "optimistic",
+      "adj",
+      "ˌɒptɪˈmɪstɪk",
+      "خوش‌بین",
+      "hopeful",
+      "She is optimistic about the result.",
+      "optimistic about"
+    ],
+    [
+      110,
+      "gather",
+      "v",
+      "ˈɡæðə",
+      "جمع کردن یا دریافتن",
+      "collect",
+      "Gather the relevant documents.",
+      "I gather that"
+    ],
+    [
+      110,
+      "queue",
+      "v",
+      "kjuː",
+      "در صف ایستادن",
+      "line up",
+      "We queued for tickets.",
+      "queue up"
+    ],
+    [
+      110,
+      "queue",
+      "n",
+      "kjuː",
+      "صف",
+      "line",
+      "A long queue formed.",
+      "cue علامت هم‌آوا"
+    ],
+    [
+      110,
+      "malediction",
+      "n",
+      "ˌmælɪˈdɪkʃən",
+      "نفرین",
+      "curse",
+      "The poem contains a malediction.",
+      "رسمی؛ benediction دعای خیر"
+    ],
+    [
+      110,
+      "giggle",
+      "v",
+      "ˈɡɪɡəl",
+      "ریز خندیدن",
+      "chuckle",
+      "They giggled at the joke.",
+      "giggle at"
+    ],
+    [
+      110,
+      "giggle",
+      "n",
+      "ˈɡɪɡəl",
+      "خنده ریز",
+      "chuckle",
+      "She gave a giggle.",
+      "a giggle"
+    ],
+    [
+      110,
+      "sediment",
+      "n",
+      "ˈsedɪmənt",
+      "رسوب",
+      "deposit",
+      "Sediment collected at the bottom.",
+      "sedimentary"
+    ],
+    [
+      110,
+      "correspond",
+      "v",
+      "ˌkɒrɪˈspɒnd",
+      "مطابقت یا مکاتبه کردن",
+      "match",
+      "The data correspond to the records.",
+      "correspond to/with؛ with sb مکاتبه"
+    ],
+    [
+      110,
+      "corresponding",
+      "adj",
+      "ˌkɒrɪˈspɒndɪŋ",
+      "متناظر",
+      "equivalent",
+      "Compare the corresponding figures.",
+      "corresponding to"
+    ],
+    [
+      110,
+      "statute",
+      "n",
+      "ˈstætʃuːt",
+      "قانون مصوب یا اساسنامه",
+      "law",
+      "The statute defines the procedure.",
+      "statue مجسمه"
+    ],
+    [
+      110,
+      "rob",
+      "v",
+      "rɒb",
+      "از کسی یا جایی سرقت کردن",
+      "steal from",
+      "The character robbed a bank.",
+      "rob sb of sth؛ steal sth"
+    ],
+    [
+      110,
+      "robbery",
+      "n",
+      "ˈrɒbəri",
+      "سرقت",
+      "theft",
+      "The story centres on a robbery.",
+      "robbery لزوماً burglary نیست"
+    ],
+    [
+      110,
+      "in spite of",
+      "prep",
+      "ɪn spaɪt əv",
+      "با وجود",
+      "despite",
+      "We continued in spite of the rain.",
+      "پس از آن اسم یا ing"
+    ],
+    [
+      110,
+      "principal",
+      "adj",
+      "ˈprɪnsəpəl",
+      "اصلی",
+      "main",
+      "Our principal aim is accuracy.",
+      "principle اصل"
+    ],
+    [
+      110,
+      "principal",
+      "n",
+      "ˈprɪnsəpəl",
+      "مدیر یا رئیس",
+      "head",
+      "The principal welcomed students.",
+      "principal مبلغ اصل سرمایه نیز"
+    ],
+    [
+      110,
+      "raw",
+      "adj",
+      "rɔː",
+      "خام یا نپخته",
+      "unprocessed",
+      "The factory uses raw materials.",
+      "raw data"
+    ],
+    [
+      110,
+      "fragile",
+      "adj",
+      "ˈfrædʒaɪl",
+      "شکننده یا ظریف",
+      "delicate",
+      "Handle the fragile vase carefully.",
+      "fragility"
+    ],
+    [
+      110,
+      "remark",
+      "v",
+      "rɪˈmɑːk",
+      "اظهار کردن",
+      "comment",
+      "She remarked that it was late.",
+      "remark on"
+    ],
+    [
+      110,
+      "remark",
+      "n",
+      "rɪˈmɑːk",
+      "اظهارنظر",
+      "comment",
+      "His remark was brief.",
+      "make a remark"
+    ],
+    [
+      110,
+      "remarkable",
+      "adj",
+      "rɪˈmɑːkəbəl",
+      "چشمگیر",
+      "notable",
+      "The team made remarkable progress.",
+      "remarkably"
+    ],
+    [
+      110,
+      "avenue",
+      "n",
+      "ˈævənjuː",
+      "خیابان یا راه و امکان",
+      "route",
+      "Explore every avenue of research.",
+      "avenue for"
+    ],
+    [
+      110,
+      "hall",
+      "n",
+      "hɔːl",
+      "تالار یا راهرو",
+      "large room",
+      "The lecture took place in a hall.",
+      "hall of residence خوابگاه"
+    ],
+    [
+      111,
+      "deposit",
+      "v",
+      "dɪˈpɒzɪt",
+      "سپردن یا رسوب دادن",
+      "place",
+      "She deposited money in the account.",
+      "deposit sth into"
+    ],
+    [
+      111,
+      "deposit",
+      "n",
+      "dɪˈpɒzɪt",
+      "سپرده یا بیعانه یا رسوب",
+      "down payment",
+      "We paid a deposit.",
+      "deposit on"
+    ],
+    [
+      111,
+      "passage",
+      "n",
+      "ˈpæsɪdʒ",
+      "گذرگاه یا قطعه متن یا عبور",
+      "excerpt",
+      "Read the passage carefully.",
+      "passage from"
+    ],
+    [
+      111,
+      "market",
+      "v",
+      "ˈmɑːkɪt",
+      "عرضه و بازاریابی کردن",
+      "promote",
+      "They market the product online.",
+      "market sth to"
+    ],
+    [
+      111,
+      "market",
+      "n",
+      "ˈmɑːkɪt",
+      "بازار",
+      "marketplace",
+      "The firm entered a new market.",
+      "market for"
+    ],
+    [
+      111,
+      "triangle",
+      "n",
+      "ˈtraɪæŋɡəl",
+      "مثلث",
+      "three-sided figure",
+      "Draw a triangle.",
+      "triangular"
+    ],
+    [
+      111,
+      "debate",
+      "v",
+      "dɪˈbeɪt",
+      "بحث یا مناظره کردن",
+      "discuss",
+      "They debated the proposal.",
+      "debate whether"
+    ],
+    [
+      111,
+      "debate",
+      "n",
+      "dɪˈbeɪt",
+      "بحث یا مناظره",
+      "discussion",
+      "The issue sparked debate.",
+      "debate on/over"
+    ],
+    [
+      111,
+      "wise",
+      "adj",
+      "waɪz",
+      "خردمندانه یا عاقل",
+      "sensible",
+      "It was a wise decision.",
+      "wisdom"
+    ],
+    [
+      111,
+      "neutral",
+      "n",
+      "ˈnjuːtrəl",
+      "حالت خلاص دنده",
+      "disengaged gear",
+      "Put the car in neutral.",
+      "in neutral"
+    ],
+    [
+      111,
+      "neutral",
+      "adj",
+      "ˈnjuːtrəl",
+      "بی‌طرف یا خنثی",
+      "impartial",
+      "Remain neutral during the debate.",
+      "neutral towards"
+    ],
+    [
+      111,
+      "neutralize",
+      "v",
+      "ˈnjuːtrəlaɪz",
+      "خنثی کردن",
+      "counteract",
+      "The measures neutralized the effect.",
+      "neutralise"
+    ],
+    [
+      111,
+      "convenience",
+      "n",
+      "kənˈviːniəns",
+      "راحتی یا تسهیلات",
+      "ease",
+      "Choose a time at your convenience.",
+      "for convenience"
+    ],
+    [
+      111,
+      "convenient",
+      "adj",
+      "kənˈviːniənt",
+      "مناسب یا در دسترس",
+      "handy",
+      "Is this time convenient for you?",
+      "convenient for"
+    ],
+    [
+      111,
+      "defect",
+      "v",
+      "dɪˈfekt",
+      "ترک گروه یا تغییر جبهه دادن",
+      "desert",
+      "The character defected from the group.",
+      "تکیه دوم؛ defect from/to"
+    ],
+    [
+      111,
+      "defect",
+      "n",
+      "ˈdiːfekt",
+      "عیب یا نقص",
+      "flaw",
+      "The device has a minor defect.",
+      "تکیه اول"
+    ],
+    [
+      111,
+      "undermine",
+      "v",
+      "ˌʌndəˈmaɪn",
+      "تضعیف کردن",
+      "weaken",
+      "Errors undermine confidence.",
+      "undermine credibility"
+    ],
+    [
+      111,
+      "breathe",
+      "v",
+      "briːð",
+      "نفس کشیدن",
+      "respire",
+      "Breathe slowly.",
+      "پایان ذ؛ breath اسم"
+    ],
+    [
+      111,
+      "breath",
+      "n",
+      "breθ",
+      "نفس",
+      "air exhaled",
+      "Take a deep breath.",
+      "پایان ث؛ out of breath"
+    ],
+    [
+      111,
+      "magnificent",
+      "adj",
+      "mæɡˈnɪfɪsənt",
+      "باشکوه",
+      "splendid",
+      "The hall looked magnificent.",
+      "magnificence"
+    ],
+    [
+      111,
+      "rip",
+      "v",
+      "rɪp",
+      "پاره کردن",
+      "tear",
+      "Do not rip the page.",
+      "rip–ripped–ripped"
+    ],
+    [
+      111,
+      "rip",
+      "n",
+      "rɪp",
+      "پارگی",
+      "tear",
+      "There is a rip in the cloth.",
+      "a rip in"
+    ],
+    [
+      111,
+      "fox",
+      "n",
+      "fɒks",
+      "روباه",
+      "wild canid",
+      "A fox crossed the field.",
+      "جمع foxes"
+    ]
+  ]
+}

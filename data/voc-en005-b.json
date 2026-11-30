@@ -1,0 +1,697 @@
+{
+  "data": [
+    [
+      52,
+      "possibility",
+      "n",
+      "ˌpɒsəˈbɪləti",
+      "امکان یا احتمال",
+      "chance",
+      "Consider every possibility.",
+      "possibility of doing"
+    ],
+    [
+      52,
+      "possible",
+      "adj",
+      "ˈpɒsəbəl",
+      "ممکن یا محتمل",
+      "feasible",
+      "Is it possible to finish today?",
+      "it is possible to do"
+    ],
+    [
+      52,
+      "interest",
+      "v",
+      "ˈɪntrəst",
+      "علاقه‌مند کردن",
+      "engage",
+      "History interests me.",
+      "interest sb in"
+    ],
+    [
+      52,
+      "interest",
+      "n",
+      "ˈɪntrəst",
+      "علاقه یا منفعت یا بهره",
+      "concern",
+      "She has an interest in history.",
+      "interest in؛ interest rate نرخ بهره"
+    ],
+    [
+      52,
+      "guide",
+      "v",
+      "ɡaɪd",
+      "راهنمایی کردن",
+      "direct",
+      "The tutor guided us.",
+      "guide sb through"
+    ],
+    [
+      52,
+      "guide",
+      "n",
+      "ɡaɪd",
+      "راهنما",
+      "instructor",
+      "The guide explained the map.",
+      "a guide to"
+    ],
+    [
+      52,
+      "guidance",
+      "n",
+      "ˈɡaɪdəns",
+      "هدایت یا راهنمایی",
+      "direction",
+      "We need guidance.",
+      "غیرشمارا؛ under the guidance of"
+    ],
+    [
+      52,
+      "mental",
+      "adj",
+      "ˈmentəl",
+      "ذهنی یا روانی",
+      "psychological",
+      "Reading requires mental effort.",
+      "mental process"
+    ],
+    [
+      52,
+      "yet",
+      "adv",
+      "jet",
+      "هنوز یا تا کنون",
+      "so far",
+      "I have not finished yet.",
+      "در پرسشی و منفی رایج"
+    ],
+    [
+      52,
+      "yet",
+      "conj",
+      "jet",
+      "با این حال",
+      "but",
+      "It was difficult yet rewarding.",
+      "رابط تضاد"
+    ],
+    [
+      52,
+      "general",
+      "adj",
+      "ˈdʒenərəl",
+      "کلی یا عمومی",
+      "overall",
+      "We need a general overview.",
+      "in general"
+    ],
+    [
+      52,
+      "general",
+      "n",
+      "ˈdʒenərəl",
+      "ژنرال",
+      "military officer",
+      "The general wrote a memoir.",
+      "رتبه نظامی"
+    ],
+    [
+      52,
+      "generally",
+      "adv",
+      "ˈdʒenərəli",
+      "عموماً",
+      "usually",
+      "The results are generally good.",
+      "قید؛ generally speaking"
+    ],
+    [
+      52,
+      "severity",
+      "n",
+      "sɪˈverəti",
+      "شدت",
+      "seriousness",
+      "They assessed the severity of the problem.",
+      "severity of"
+    ],
+    [
+      52,
+      "severe",
+      "adj",
+      "sɪˈvɪə",
+      "شدید",
+      "serious",
+      "The storm caused severe damage.",
+      "severely قید"
+    ],
+    [
+      52,
+      "view",
+      "v",
+      "vjuː",
+      "دیدن یا تلقی کردن",
+      "regard",
+      "They view the issue differently.",
+      "view A as B"
+    ],
+    [
+      52,
+      "view",
+      "n",
+      "vjuː",
+      "نظر یا منظره",
+      "opinion",
+      "What is your view on this?",
+      "view on؛ view of منظره"
+    ],
+    [
+      52,
+      "viewer",
+      "n",
+      "ˈvjuːə",
+      "بیننده",
+      "spectator",
+      "The programme attracts viewers.",
+      "viewer تلویزیون یا تصویر"
+    ],
+    [
+      52,
+      "educated",
+      "adj",
+      "ˈedʒukeɪtɪd",
+      "تحصیل‌کرده",
+      "learned",
+      "She is a well-educated reader.",
+      "educated guess حدس آگاهانه"
+    ],
+    [
+      52,
+      "maximum",
+      "adj/n",
+      "ˈmæksɪməm",
+      "حداکثر",
+      "upper limit",
+      "The maximum score is ten.",
+      "a maximum of"
+    ],
+    [
+      52,
+      "minimum",
+      "adj/n",
+      "ˈmɪnɪməm",
+      "حداقل",
+      "lower limit",
+      "The minimum age is eighteen.",
+      "a minimum of"
+    ],
+    [
+      52,
+      "law",
+      "n",
+      "lɔː",
+      "قانون یا قاعده",
+      "rule",
+      "The law applies to everyone.",
+      "by law؛ law of nature"
+    ],
+    [
+      52,
+      "memory",
+      "n",
+      "ˈmeməri",
+      "حافظه یا خاطره",
+      "recollection",
+      "She has a good memory.",
+      "memory for؛ memories خاطرات"
+    ],
+    [
+      52,
+      "memorable",
+      "adj",
+      "ˈmemərəbəl",
+      "به‌یادماندنی",
+      "unforgettable",
+      "It was a memorable lecture.",
+      "memory اسم"
+    ],
+    [
+      53,
+      "job",
+      "n",
+      "dʒɒb",
+      "شغل یا کار",
+      "occupation",
+      "She found a new job.",
+      "شمارا؛ work غالباً غیرشمارا"
+    ],
+    [
+      53,
+      "discover",
+      "v",
+      "dɪˈskʌvə",
+      "کشف کردن",
+      "find out",
+      "They discovered an old manuscript.",
+      "discover that"
+    ],
+    [
+      53,
+      "discovery",
+      "n",
+      "dɪˈskʌvəri",
+      "کشف",
+      "finding",
+      "The discovery was important.",
+      "make a discovery"
+    ],
+    [
+      53,
+      "grow",
+      "v",
+      "ɡrəʊ",
+      "رشد کردن یا افزایش یافتن",
+      "increase",
+      "The interest grew slowly.",
+      "grow–grew–grown؛ grow + adj"
+    ],
+    [
+      53,
+      "growth",
+      "n",
+      "ɡrəʊθ",
+      "رشد یا افزایش",
+      "expansion",
+      "The growth was gradual.",
+      "growth in"
+    ],
+    [
+      53,
+      "active",
+      "adj",
+      "ˈæktɪv",
+      "فعال",
+      "energetic",
+      "She is an active participant.",
+      "active in"
+    ],
+    [
+      53,
+      "activity",
+      "n",
+      "ækˈtɪvəti",
+      "فعالیت",
+      "action",
+      "The class includes several activities.",
+      "physical activity"
+    ],
+    [
+      53,
+      "hospital",
+      "n",
+      "ˈhɒspɪtəl",
+      "بیمارستان",
+      "medical centre",
+      "He is in hospital.",
+      "in hospital بریتانیایی برای بیمار؛ in the hospital آمریکایی"
+    ],
+    [
+      53,
+      "countryman",
+      "n",
+      "ˈkʌntrimən",
+      "هم‌وطن یا روستانشین",
+      "compatriot",
+      "He met a fellow countryman.",
+      "compatriot برای هم‌وطن"
+    ],
+    [
+      53,
+      "reply",
+      "v",
+      "rɪˈplaɪ",
+      "پاسخ دادن",
+      "respond",
+      "Please reply to the email.",
+      "reply to"
+    ],
+    [
+      53,
+      "reply",
+      "n",
+      "rɪˈplaɪ",
+      "پاسخ",
+      "response",
+      "We received a reply.",
+      "a reply to"
+    ],
+    [
+      53,
+      "rich",
+      "adj",
+      "rɪtʃ",
+      "ثروتمند یا غنی",
+      "wealthy",
+      "The text is rich in examples.",
+      "rich in"
+    ],
+    [
+      53,
+      "build",
+      "v",
+      "bɪld",
+      "ساختن",
+      "construct",
+      "They built a school.",
+      "build–built–built"
+    ],
+    [
+      53,
+      "build",
+      "n",
+      "bɪld",
+      "جثه یا ساخت بدنی",
+      "physique",
+      "He has a slim build.",
+      "معنای متفاوت از building"
+    ],
+    [
+      53,
+      "building",
+      "n",
+      "ˈbɪldɪŋ",
+      "ساختمان یا ساخت‌وساز",
+      "structure",
+      "The building is old.",
+      "building قابل شمارش برای بنا"
+    ],
+    [
+      53,
+      "metal",
+      "n",
+      "ˈmetəl",
+      "فلز",
+      "metallic substance",
+      "The gate is made of metal.",
+      "metallic صفت"
+    ],
+    [
+      53,
+      "vacation",
+      "v",
+      "vəˈkeɪʃən",
+      "تعطیلات گذراندن",
+      "holiday",
+      "They vacationed by the sea.",
+      "کاربرد آمریکایی"
+    ],
+    [
+      53,
+      "vacation",
+      "n",
+      "vəˈkeɪʃən",
+      "تعطیلات یا مرخصی",
+      "holiday",
+      "We took a short vacation.",
+      "on vacation آمریکایی"
+    ],
+    [
+      53,
+      "mirror",
+      "n",
+      "ˈmɪrə",
+      "آینه",
+      "reflector",
+      "Look in the mirror.",
+      "in the mirror"
+    ],
+    [
+      53,
+      "extreme",
+      "n",
+      "ɪkˈstriːm",
+      "حد نهایی",
+      "limit",
+      "Avoid extremes of temperature.",
+      "at the extremes"
+    ],
+    [
+      53,
+      "extreme",
+      "adj",
+      "ɪkˈstriːm",
+      "شدید یا افراطی",
+      "intense",
+      "The region faces extreme heat.",
+      "extremely قید"
+    ],
+    [
+      54,
+      "difficulty",
+      "n",
+      "ˈdɪfɪkəlti",
+      "دشواری یا مشکل",
+      "hardship",
+      "I had difficulty reading the text.",
+      "have difficulty (in) doing"
+    ],
+    [
+      54,
+      "difficult",
+      "adj",
+      "ˈdɪfɪkəlt",
+      "دشوار",
+      "hard",
+      "The question is difficult.",
+      "difficult to do"
+    ],
+    [
+      54,
+      "correct",
+      "v",
+      "kəˈrekt",
+      "تصحیح کردن",
+      "rectify",
+      "Correct the spelling.",
+      "correct a mistake"
+    ],
+    [
+      54,
+      "correct",
+      "adj",
+      "kəˈrekt",
+      "درست",
+      "accurate",
+      "The answer is correct.",
+      "correctly قید"
+    ],
+    [
+      54,
+      "sea",
+      "n",
+      "siː",
+      "دریا",
+      "ocean",
+      "We sailed across the sea.",
+      "at sea"
+    ],
+    [
+      54,
+      "extra",
+      "adj",
+      "ˈekstrə",
+      "اضافی",
+      "additional",
+      "We need extra time.",
+      "extra + اسم"
+    ],
+    [
+      54,
+      "extra",
+      "adv",
+      "ˈekstrə",
+      "بیشتر یا به‌ویژه",
+      "especially",
+      "Be extra careful.",
+      "extra careful"
+    ],
+    [
+      54,
+      "extra",
+      "n",
+      "ˈekstrə",
+      "چیز اضافی",
+      "addition",
+      "The hotel charges for extras.",
+      "extras شمارا"
+    ],
+    [
+      54,
+      "extra",
+      "pron",
+      "ˈekstrə",
+      "مقدار بیشتر",
+      "more",
+      "I paid extra for delivery.",
+      "کاربرد مستقل؛ در فرهنگ‌ها گاه قید تحلیل می‌شود"
+    ],
+    [
+      54,
+      "technology",
+      "n",
+      "tekˈnɒlədʒi",
+      "فناوری",
+      "technical knowledge",
+      "Technology changes rapidly.",
+      "technologies انواع فناوری"
+    ],
+    [
+      54,
+      "shop",
+      "v",
+      "ʃɒp",
+      "خرید کردن یا لو دادن",
+      "buy",
+      "We shop for groceries.",
+      "shop for؛ shop sb لو دادن بریتانیایی غیررسمی"
+    ],
+    [
+      54,
+      "shop",
+      "n",
+      "ʃɒp",
+      "فروشگاه یا کارگاه",
+      "store",
+      "The shop opens early.",
+      "machine shop کارگاه"
+    ],
+    [
+      54,
+      "shopper",
+      "n",
+      "ˈʃɒpə",
+      "خریدار",
+      "customer",
+      "Shoppers waited outside.",
+      "shopper لزوماً خرید نهایی نکرده"
+    ],
+    [
+      54,
+      "film",
+      "v",
+      "fɪlm",
+      "فیلم‌برداری کردن",
+      "record",
+      "They filmed the interview.",
+      "film a scene"
+    ],
+    [
+      54,
+      "film",
+      "n",
+      "fɪlm",
+      "فیلم",
+      "movie",
+      "We watched a short film.",
+      "film بریتانیایی رایج"
+    ],
+    [
+      54,
+      "cinema",
+      "n",
+      "ˈsɪnəmə",
+      "سینما",
+      "movie theatre",
+      "We went to the cinema.",
+      "go to the cinema"
+    ],
+    [
+      54,
+      "capital",
+      "n",
+      "ˈkæpɪtəl",
+      "پایتخت یا سرمایه یا حرف بزرگ",
+      "funds",
+      "The company needs capital.",
+      "capital city؛ capital letter"
+    ],
+    [
+      54,
+      "document",
+      "n",
+      "ˈdɒkjəmənt",
+      "سند یا مدرک",
+      "record",
+      "Read the document carefully.",
+      "document فعل مستند کردن هم هست"
+    ],
+    [
+      54,
+      "typical",
+      "adj",
+      "ˈtɪpɪkəl",
+      "معمول یا نمونه‌وار",
+      "characteristic",
+      "This is a typical example.",
+      "typical of"
+    ],
+    [
+      54,
+      "earn",
+      "v",
+      "ɜːn",
+      "کسب کردن یا درآمد داشتن",
+      "gain",
+      "She earned their respect.",
+      "earn money؛ earn respect"
+    ],
+    [
+      54,
+      "core",
+      "n",
+      "kɔː",
+      "هسته یا مرکز",
+      "centre",
+      "This is the core of the argument.",
+      "at the core of"
+    ],
+    [
+      54,
+      "core",
+      "adj",
+      "kɔː",
+      "اصلی یا محوری",
+      "central",
+      "Review the core concepts.",
+      "core issues"
+    ]
+  ],
+  "grammar": [
+    [
+      "فعل + مفعول + ing",
+      "see, hear, listen to, smell, watch, find, catch, imagine, leave, prevent, stop. I heard her singing. در افعال ادراک bare infinitive نیز ممکن است: I saw her cross the road (کل رویداد) در برابر crossing (در جریان). prevent/stop sb (from) doing؛ from در بسیاری از کاربردها رایج است.",
+      "I caught him ___ the notes.",
+      "copying",
+      "to copying|copied|copies"
+    ],
+    [
+      "گذشته کامل",
+      "had + past participle؛ مثبت I had studied؛ منفی I had not studied؛ پرسشی Had you studied? برای رویداد پیش از نقطه مرجع گذشته؛ اگر ترتیب روشن است همیشه اجباری نیست.",
+      "By the time I arrived, he had ___.",
+      "left",
+      "leave|leaving|leaves"
+    ],
+    [
+      "افعال عبارتی",
+      "put on پوشیدن؛ put off به تعویق انداختن؛ turn on روشن کردن؛ turn down کم کردن یا رد کردن؛ bring up بزرگ کردن یا مطرح کردن؛ bring back برگرداندن؛ get away گریختن یا دور شدن؛ get along کنار آمدن؛ look around گشتن؛ look up جستجوی اطلاعات؛ take apart جدا کردن اجزا؛ take out بیرون بردن. در فعل جداشدنی ضمیر وسط: turn it on. بعضی افعال غیرجداشدنی‌اند.",
+      "Please turn ___ on.",
+      "it",
+      "its|itself|they"
+    ]
+  ]
+}

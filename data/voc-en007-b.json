@@ -1,0 +1,644 @@
+{
+  "data": [
+    [
+      72,
+      "principle",
+      "n",
+      "ˈprɪnsəpəl",
+      "اصل یا قاعده",
+      "rule",
+      "The decision follows a basic principle.",
+      "principal یعنی اصلی یا مدیر"
+    ],
+    [
+      72,
+      "urge",
+      "v",
+      "ɜːdʒ",
+      "با اصرار خواستن",
+      "press",
+      "They urged us to reconsider.",
+      "urge sb to do"
+    ],
+    [
+      72,
+      "urge",
+      "n",
+      "ɜːdʒ",
+      "میل شدید",
+      "impulse",
+      "She felt an urge to laugh.",
+      "urge to do"
+    ],
+    [
+      72,
+      "nominal",
+      "adj",
+      "ˈnɒmɪnəl",
+      "اسمی یا صوری یا ناچیز",
+      "token",
+      "The library charges a nominal fee.",
+      "nominal vs real"
+    ],
+    [
+      72,
+      "devour",
+      "v",
+      "dɪˈvaʊə",
+      "بلعیدن یا با ولع مصرف کردن",
+      "consume",
+      "She devoured the novel.",
+      "استعاره برای خواندن مشتاقانه"
+    ],
+    [
+      72,
+      "inhabit",
+      "v",
+      "ɪnˈhæbɪt",
+      "ساکن بودن",
+      "occupy",
+      "Rare birds inhabit the island.",
+      "مفعول مستقیم"
+    ],
+    [
+      72,
+      "inhabitant",
+      "n",
+      "ɪnˈhæbɪtənt",
+      "ساکن",
+      "resident",
+      "The island has few inhabitants.",
+      "ساکن لزوماً شهروند نیست"
+    ],
+    [
+      72,
+      "vacillate",
+      "v",
+      "ˈvæsɪleɪt",
+      "مردد بودن یا نوسان داشتن",
+      "waver",
+      "He vacillated between two options.",
+      "vacillate between"
+    ],
+    [
+      72,
+      "stigma",
+      "n",
+      "ˈstɪɡmə",
+      "ننگ یا انگ اجتماعی",
+      "disgrace",
+      "Education can reduce stigma.",
+      "stigma attached to"
+    ],
+    [
+      72,
+      "taciturn",
+      "adj",
+      "ˈtæsɪtɜːn",
+      "کم‌حرف",
+      "reticent",
+      "The normally taciturn guest spoke briefly.",
+      "نه لزوماً خجالتی"
+    ],
+    [
+      72,
+      "speculate",
+      "v",
+      "ˈspekjəleɪt",
+      "گمانه‌زنی کردن",
+      "conjecture",
+      "Readers speculated about the ending.",
+      "speculate about/on"
+    ],
+    [
+      72,
+      "speculation",
+      "n",
+      "ˌspekjəˈleɪʃən",
+      "حدس و گمان",
+      "conjecture",
+      "The report led to speculation.",
+      "speculation about"
+    ],
+    [
+      72,
+      "perplex",
+      "v",
+      "pəˈpleks",
+      "گیج کردن",
+      "puzzle",
+      "The inconsistency perplexed me.",
+      "perplexed حالت فرد"
+    ],
+    [
+      72,
+      "optimize",
+      "v",
+      "ˈɒptɪmaɪz",
+      "بهینه کردن",
+      "improve efficiency",
+      "Optimize the search process.",
+      "optimise بریتانیایی"
+    ],
+    [
+      72,
+      "optimized",
+      "adj",
+      "ˈɒptɪmaɪzd",
+      "بهینه‌شده",
+      "improved for efficiency",
+      "The app uses an optimized algorithm.",
+      "optimal بهترین حالت؛ optimized حاصل بهینه‌سازی"
+    ],
+    [
+      72,
+      "inventory",
+      "n",
+      "ˈɪnvəntəri",
+      "موجودی یا فهرست موجودی",
+      "stock list",
+      "Make an inventory of the books.",
+      "inventory of"
+    ],
+    [
+      72,
+      "furtive",
+      "adj",
+      "ˈfɜːtɪv",
+      "دزدکی یا پنهانی",
+      "secretive",
+      "He cast a furtive glance.",
+      "furtive glance"
+    ],
+    [
+      72,
+      "oversee",
+      "v",
+      "ˌəʊvəˈsiː",
+      "نظارت کردن",
+      "supervise",
+      "She oversees the project.",
+      "oversee–oversaw–overseen"
+    ],
+    [
+      72,
+      "supervisor",
+      "n",
+      "ˈsuːpəvaɪzə",
+      "ناظر یا سرپرست",
+      "overseer",
+      "Ask your supervisor for guidance.",
+      "supervision اسم عمل"
+    ],
+    [
+      72,
+      "doubt",
+      "v",
+      "daʊt",
+      "شک داشتن",
+      "question",
+      "I doubt the claim.",
+      "doubt that؛ b بی‌صدا"
+    ],
+    [
+      72,
+      "doubt",
+      "n",
+      "daʊt",
+      "شک یا تردید",
+      "uncertainty",
+      "There is no doubt about it.",
+      "in doubt"
+    ],
+    [
+      72,
+      "undoubtedly",
+      "adv",
+      "ʌnˈdaʊtɪdli",
+      "بی‌تردید",
+      "certainly",
+      "This is undoubtedly useful.",
+      "قید تأکید"
+    ],
+    [
+      73,
+      "mediate",
+      "v",
+      "ˈmiːdieɪt",
+      "میانجیگری یا واسطه شدن",
+      "intercede",
+      "She mediated between the two groups.",
+      "mediate between؛ mediate effects واسطه اثر"
+    ],
+    [
+      73,
+      "mediation",
+      "n",
+      "ˌmiːdiˈeɪʃən",
+      "میانجیگری",
+      "intervention",
+      "The dispute ended through mediation.",
+      "mediation between"
+    ],
+    [
+      73,
+      "mediator",
+      "n",
+      "ˈmiːdieɪtə",
+      "میانجی",
+      "intermediary",
+      "A neutral mediator helped them.",
+      "mediator between"
+    ],
+    [
+      73,
+      "indifferent",
+      "adj",
+      "ɪnˈdɪfərənt",
+      "بی‌تفاوت یا متوسط",
+      "unconcerned",
+      "He was indifferent to criticism.",
+      "indifferent to"
+    ],
+    [
+      73,
+      "encompass",
+      "v",
+      "ɪnˈkʌmpəs",
+      "دربرگرفتن",
+      "include",
+      "The course encompasses several disciplines.",
+      "مفعول مستقیم"
+    ],
+    [
+      73,
+      "merit",
+      "n",
+      "ˈmerɪt",
+      "مزیت یا شایستگی",
+      "virtue",
+      "The proposal has considerable merit.",
+      "on its merits"
+    ],
+    [
+      73,
+      "varnish",
+      "v",
+      "ˈvɑːnɪʃ",
+      "جلا دادن",
+      "coat",
+      "They varnished the wooden table.",
+      "varnish over پنهان کردن عیب"
+    ],
+    [
+      73,
+      "varnish",
+      "n",
+      "ˈvɑːnɪʃ",
+      "لاک یا پوشش جلا",
+      "protective coating",
+      "The varnish dried overnight.",
+      "a coat of varnish"
+    ],
+    [
+      73,
+      "ruthless",
+      "adj",
+      "ˈruːθləs",
+      "بی‌رحم",
+      "merciless",
+      "The character was ruthless.",
+      "ruthlessly قید"
+    ],
+    [
+      73,
+      "prosecute",
+      "v",
+      "ˈprɒsɪkjuːt",
+      "تحت پیگرد قرار دادن",
+      "bring legal proceedings against",
+      "The authority decided to prosecute.",
+      "prosecute sb for sth؛ ادامه دادن رسمی نیز"
+    ],
+    [
+      73,
+      "prosecution",
+      "n",
+      "ˌprɒsɪˈkjuːʃən",
+      "پیگرد قانونی یا طرف دادستانی",
+      "legal proceedings",
+      "The prosecution presented evidence.",
+      "prosecution of"
+    ],
+    [
+      73,
+      "toxic",
+      "adj",
+      "ˈtɒksɪk",
+      "سمی",
+      "poisonous",
+      "The label warns of toxic waste.",
+      "toxicity اسم"
+    ],
+    [
+      73,
+      "advent",
+      "n",
+      "ˈædvent",
+      "ظهور یا آمدن",
+      "arrival",
+      "The advent of printing changed education.",
+      "the advent of"
+    ],
+    [
+      73,
+      "convict",
+      "v",
+      "kənˈvɪkt",
+      "مجرم شناختن",
+      "find guilty",
+      "The court convicted him of fraud.",
+      "convict sb of؛ تکیه دوم"
+    ],
+    [
+      73,
+      "convict",
+      "n",
+      "ˈkɒnvɪkt",
+      "فرد محکوم‌شده",
+      "convicted person",
+      "The novel follows a former convict.",
+      "تکیه اول"
+    ],
+    [
+      73,
+      "evolve",
+      "v",
+      "ɪˈvɒlv",
+      "تکامل یافتن یا توسعه دادن",
+      "develop",
+      "Languages evolve over time.",
+      "evolve from/into"
+    ],
+    [
+      73,
+      "rough",
+      "adj",
+      "rʌf",
+      "زبر یا تقریبی یا سخت",
+      "uneven",
+      "This is a rough estimate.",
+      "rough estimate؛ gh صدای f"
+    ],
+    [
+      73,
+      "specialist",
+      "n",
+      "ˈspeʃəlɪst",
+      "متخصص",
+      "expert",
+      "Consult a specialist in manuscripts.",
+      "specialist in"
+    ],
+    [
+      73,
+      "championship",
+      "n",
+      "ˈtʃæmpiənʃɪp",
+      "قهرمانی یا مسابقات قهرمانی",
+      "title contest",
+      "The team won the championship.",
+      "win a championship"
+    ],
+    [
+      73,
+      "champion",
+      "v",
+      "ˈtʃæmpiən",
+      "دفاع یا حمایت کردن",
+      "advocate",
+      "She champions literacy.",
+      "champion a cause"
+    ],
+    [
+      73,
+      "champion",
+      "n",
+      "ˈtʃæmpiən",
+      "قهرمان یا حامی",
+      "winner",
+      "He became the champion.",
+      "champion of a cause"
+    ],
+    [
+      74,
+      "specious",
+      "adj",
+      "ˈspiːʃəs",
+      "ظاهراً درست اما گمراه‌کننده",
+      "misleading",
+      "The essay contains a specious argument.",
+      "با spacious جادار فرق دارد"
+    ],
+    [
+      74,
+      "discreet",
+      "adj",
+      "dɪˈskriːt",
+      "محتاط یا رازدار",
+      "tactful",
+      "Be discreet about private matters.",
+      "discrete مجزا"
+    ],
+    [
+      74,
+      "objective",
+      "n",
+      "əbˈdʒektɪv",
+      "هدف",
+      "aim",
+      "Our objective is to improve accuracy.",
+      "achieve an objective"
+    ],
+    [
+      74,
+      "objective",
+      "adj",
+      "əbˈdʒektɪv",
+      "بی‌طرف یا عینی",
+      "impartial",
+      "Use objective criteria.",
+      "subjective متضاد"
+    ],
+    [
+      74,
+      "property",
+      "n",
+      "ˈprɒpəti",
+      "دارایی یا ویژگی",
+      "asset",
+      "The building is private property.",
+      "properties خواص یا املاک"
+    ],
+    [
+      74,
+      "detach",
+      "v",
+      "dɪˈtætʃ",
+      "جدا کردن یا شدن",
+      "separate",
+      "Detach the label carefully.",
+      "detach from"
+    ],
+    [
+      74,
+      "legacy",
+      "n",
+      "ˈleɡəsi",
+      "میراث",
+      "heritage",
+      "The scholar left a rich legacy.",
+      "میراث مالی یا فکری"
+    ],
+    [
+      74,
+      "remiss",
+      "adj",
+      "rɪˈmɪs",
+      "کوتاهی‌کننده یا سهل‌انگار",
+      "negligent",
+      "He was remiss in his duties.",
+      "remiss in"
+    ],
+    [
+      74,
+      "subside",
+      "v",
+      "səbˈsaɪd",
+      "فروکش کردن",
+      "abate",
+      "The noise gradually subsided.",
+      "فعل لازم"
+    ],
+    [
+      74,
+      "revive",
+      "v",
+      "rɪˈvaɪv",
+      "احیا کردن یا شدن",
+      "restore",
+      "The project revived interest in poetry.",
+      "revive interest"
+    ],
+    [
+      74,
+      "revival",
+      "n",
+      "rɪˈvaɪvəl",
+      "احیا یا رونق دوباره",
+      "resurgence",
+      "The town saw a cultural revival.",
+      "revival of"
+    ],
+    [
+      74,
+      "expound",
+      "v",
+      "ɪkˈspaʊnd",
+      "شرح دادن مفصل",
+      "explain",
+      "The lecturer expounded his theory.",
+      "expound on"
+    ],
+    [
+      74,
+      "interval",
+      "n",
+      "ˈɪntəvəl",
+      "فاصله یا وقفه",
+      "gap",
+      "Take notes at regular intervals.",
+      "interval between"
+    ],
+    [
+      74,
+      "systematic",
+      "adj",
+      "ˌsɪstəˈmætɪk",
+      "منظم یا نظام‌مند",
+      "methodical",
+      "Use a systematic approach.",
+      "systemic مربوط به کل سیستم"
+    ],
+    [
+      74,
+      "worsen",
+      "v",
+      "ˈwɜːsən",
+      "بدتر کردن یا شدن",
+      "deteriorate",
+      "The delays worsened the situation.",
+      "لازم و متعدی"
+    ],
+    [
+      74,
+      "enforce",
+      "v",
+      "ɪnˈfɔːs",
+      "اجرا یا اعمال کردن",
+      "implement",
+      "The school enforces its rules.",
+      "enforce a law؛ force sb to do"
+    ],
+    [
+      74,
+      "facilitate",
+      "v",
+      "fəˈsɪlɪteɪt",
+      "تسهیل کردن",
+      "ease",
+      "Examples facilitate learning.",
+      "facilitate sth"
+    ],
+    [
+      74,
+      "facility",
+      "n",
+      "fəˈsɪləti",
+      "امکان یا تأسیسات",
+      "amenity",
+      "The campus has excellent facilities.",
+      "facilities for؛ facility with مهارت"
+    ],
+    [
+      74,
+      "annoy",
+      "v",
+      "əˈnɔɪ",
+      "رنجاندن یا آزردن",
+      "irritate",
+      "The noise annoyed me.",
+      "annoyed حالت فرد"
+    ],
+    [
+      74,
+      "annoying",
+      "adj",
+      "əˈnɔɪɪŋ",
+      "آزاردهنده",
+      "irritating",
+      "The delay was annoying.",
+      "عامل آزردگی"
+    ],
+    [
+      74,
+      "signature",
+      "n",
+      "ˈsɪɡnətʃə",
+      "امضا",
+      "signed name",
+      "The form needs your signature.",
+      "sign فعل"
+    ]
+  ]
+}

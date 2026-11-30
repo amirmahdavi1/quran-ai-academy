@@ -1,0 +1,514 @@
+{
+  "data": [
+    [
+      75,
+      "terminate",
+      "v",
+      "ˈtɜːmɪneɪt",
+      "پایان دادن یا یافتن",
+      "end",
+      "Either party may terminate the agreement.",
+      "termination اسم"
+    ],
+    [
+      75,
+      "discord",
+      "n",
+      "ˈdɪskɔːd",
+      "اختلاف یا ناسازگاری",
+      "disagreement",
+      "The decision caused discord.",
+      "discord among"
+    ],
+    [
+      75,
+      "endow",
+      "v",
+      "ɪnˈdaʊ",
+      "وقف کردن یا موهبت بخشیدن",
+      "grant",
+      "They endowed a research fund.",
+      "endow sb with sth"
+    ],
+    [
+      75,
+      "endowment",
+      "n",
+      "ɪnˈdaʊmənt",
+      "موقوفه یا موهبت",
+      "fund",
+      "The library received an endowment.",
+      "natural endowment"
+    ],
+    [
+      75,
+      "criterion",
+      "n",
+      "kraɪˈtɪəriən",
+      "معیار",
+      "standard",
+      "Accuracy is a key criterion.",
+      "جمع criteria"
+    ],
+    [
+      75,
+      "frontier",
+      "n",
+      "ˈfrʌntɪə",
+      "مرز یا عرصه پیشرو",
+      "border",
+      "The town lies near the frontier.",
+      "frontiers of knowledge"
+    ],
+    [
+      75,
+      "vice versa",
+      "adv",
+      "ˌvaɪs ˈvɜːsə",
+      "برعکس",
+      "the other way round",
+      "Teachers learn from students and vice versa.",
+      "رابط وارونگی"
+    ],
+    [
+      75,
+      "access",
+      "v",
+      "ˈækses",
+      "دسترسی یافتن",
+      "retrieve",
+      "Students can access the database.",
+      "مفعول مستقیم"
+    ],
+    [
+      75,
+      "access",
+      "n",
+      "ˈækses",
+      "دسترسی",
+      "entry",
+      "We have access to the archive.",
+      "access to"
+    ],
+    [
+      75,
+      "temporary",
+      "adj",
+      "ˈtempərəri",
+      "موقت",
+      "short-term",
+      "This is a temporary solution.",
+      "permanent متضاد"
+    ],
+    [
+      75,
+      "interpret",
+      "v",
+      "ɪnˈtɜːprɪt",
+      "تفسیر کردن یا ترجمه شفاهی",
+      "explain",
+      "Scholars interpret the verse differently.",
+      "interpret A as B"
+    ],
+    [
+      75,
+      "seldom",
+      "adv",
+      "ˈseldəm",
+      "به ندرت",
+      "rarely",
+      "She seldom misses class.",
+      "Seldom does she ... وارونگی در آغاز"
+    ],
+    [
+      75,
+      "peel",
+      "v",
+      "piːl",
+      "پوست کندن یا جدا شدن",
+      "strip",
+      "Peel the apple carefully.",
+      "peel off"
+    ],
+    [
+      75,
+      "peel",
+      "n",
+      "piːl",
+      "پوست میوه",
+      "rind",
+      "Add a little lemon peel.",
+      "orange peel"
+    ],
+    [
+      75,
+      "misfortune",
+      "n",
+      "ˌmɪsˈfɔːtʃuːn",
+      "بدشانسی یا مصیبت",
+      "adversity",
+      "The family faced misfortune.",
+      "have the misfortune to"
+    ],
+    [
+      75,
+      "hierarchy",
+      "n",
+      "ˈhaɪərɑːki",
+      "سلسله‌مراتب",
+      "ranking system",
+      "The organization has a clear hierarchy.",
+      "hierarchical صفت"
+    ],
+    [
+      75,
+      "prestigious",
+      "adj",
+      "preˈstɪdʒəs",
+      "معتبر یا پرافتخار",
+      "esteemed",
+      "She received a prestigious award.",
+      "prestige اسم"
+    ],
+    [
+      75,
+      "dishonest",
+      "adj",
+      "dɪsˈɒnɪst",
+      "نادرستکار یا غیرصادق",
+      "deceitful",
+      "It is dishonest to falsify data.",
+      "h بی‌صدا"
+    ],
+    [
+      75,
+      "state",
+      "v",
+      "steɪt",
+      "بیان کردن",
+      "declare",
+      "State your reasons clearly.",
+      "state that"
+    ],
+    [
+      75,
+      "state",
+      "n",
+      "steɪt",
+      "وضعیت یا دولت یا ایالت",
+      "condition",
+      "The manuscript is in poor condition; its state concerns us.",
+      "state of؛ the state دولت"
+    ],
+    [
+      75,
+      "fiancé",
+      "n",
+      "fiˈɒnseɪ",
+      "نامزد مرد",
+      "engaged man",
+      "Her fiancé works nearby.",
+      "fiancée نامزد زن؛ تلفظ مشابه"
+    ],
+    [
+      75,
+      "fiancée",
+      "n",
+      "fiˈɒnseɪ",
+      "نامزد زن",
+      "engaged woman",
+      "His fiancée is a student.",
+      "املای متمایز"
+    ],
+    [
+      75,
+      "accede",
+      "v",
+      "əkˈsiːd",
+      "موافقت کردن یا به مقام رسیدن",
+      "assent",
+      "They acceded to the request.",
+      "accede to؛ access متفاوت"
+    ],
+    [
+      75,
+      "accession",
+      "n",
+      "əkˈseʃən",
+      "دستیابی به مقام یا الحاق",
+      "attainment",
+      "The accession marked a new era.",
+      "accession to office؛ لزوماً تاج‌گذاری نیست"
+    ],
+    [
+      75,
+      "fund",
+      "v",
+      "fʌnd",
+      "تأمین مالی کردن",
+      "finance",
+      "A grant funded the research.",
+      "fund a project"
+    ],
+    [
+      75,
+      "fund",
+      "n",
+      "fʌnd",
+      "صندوق یا بودجه",
+      "reserve",
+      "The fund supports education.",
+      "funds منابع مالی"
+    ],
+    [
+      78,
+      "convene",
+      "v",
+      "kənˈviːn",
+      "گرد هم آمدن یا آوردن",
+      "assemble",
+      "The committee convened at noon.",
+      "convene a meeting"
+    ],
+    [
+      78,
+      "shame",
+      "v",
+      "ʃeɪm",
+      "شرمنده کردن",
+      "humiliate",
+      "Do not shame learners for mistakes.",
+      "shame sb into doing"
+    ],
+    [
+      78,
+      "shame",
+      "n",
+      "ʃeɪm",
+      "شرم یا ننگ",
+      "disgrace",
+      "He felt shame about his conduct.",
+      "it is a shame افسوس"
+    ],
+    [
+      78,
+      "shameful",
+      "adj",
+      "ˈʃeɪmfəl",
+      "شرم‌آور",
+      "disgraceful",
+      "The treatment was shameful.",
+      "ashamed حالت فرد"
+    ],
+    [
+      78,
+      "vulnerable",
+      "adj",
+      "ˈvʌlnərəbəl",
+      "آسیب‌پذیر",
+      "susceptible",
+      "Old records are vulnerable to moisture.",
+      "vulnerable to"
+    ],
+    [
+      78,
+      "highlight",
+      "v",
+      "ˈhaɪlaɪt",
+      "برجسته کردن",
+      "emphasize",
+      "Highlight the key passage.",
+      "highlight a problem"
+    ],
+    [
+      78,
+      "highlight",
+      "n",
+      "ˈhaɪlaɪt",
+      "نکته برجسته",
+      "main attraction",
+      "The lecture was the highlight of the day.",
+      "highlight of"
+    ],
+    [
+      78,
+      "reveal",
+      "v",
+      "rɪˈviːl",
+      "آشکار کردن",
+      "disclose",
+      "The findings reveal a pattern.",
+      "reveal that"
+    ],
+    [
+      78,
+      "ultimate",
+      "n",
+      "ˈʌltɪmət",
+      "نهایت یا بهترین نمونه",
+      "pinnacle",
+      "They regard it as the ultimate in comfort.",
+      "the ultimate in"
+    ],
+    [
+      78,
+      "ultimate",
+      "adj",
+      "ˈʌltɪmət",
+      "نهایی",
+      "final",
+      "Our ultimate goal is accuracy.",
+      "ultimately قید"
+    ],
+    [
+      78,
+      "arbitrary",
+      "adj",
+      "ˈɑːbɪtrəri",
+      "دلبخواهی یا بی‌ضابطه",
+      "capricious",
+      "The selection seemed arbitrary.",
+      "arbitrary decision"
+    ],
+    [
+      78,
+      "emerge",
+      "v",
+      "ɪˈmɜːdʒ",
+      "پدیدار شدن",
+      "appear",
+      "New evidence emerged.",
+      "emerge from"
+    ],
+    [
+      78,
+      "emergence",
+      "n",
+      "ɪˈmɜːdʒəns",
+      "ظهور یا خروج",
+      "appearance",
+      "The emergence of printing changed society.",
+      "emergence of/from"
+    ],
+    [
+      78,
+      "emergent",
+      "adj",
+      "ɪˈmɜːdʒənt",
+      "نوظهور",
+      "emerging",
+      "The study examines emergent trends.",
+      "emergency وضعیت اضطراری"
+    ],
+    [
+      78,
+      "treat",
+      "v",
+      "triːt",
+      "درمان کردن یا رفتار کردن",
+      "deal with",
+      "Treat every reader with respect.",
+      "treat sb as؛ treat بیماری"
+    ],
+    [
+      78,
+      "treat",
+      "n",
+      "triːt",
+      "چیز لذت‌بخش",
+      "pleasure",
+      "The trip was a special treat.",
+      "a treat"
+    ],
+    [
+      78,
+      "treatment",
+      "n",
+      "ˈtriːtmənt",
+      "درمان یا رفتار",
+      "care",
+      "The book discusses fair treatment.",
+      "treatment of/for"
+    ],
+    [
+      78,
+      "vanquish",
+      "v",
+      "ˈvæŋkwɪʃ",
+      "شکست دادن",
+      "defeat",
+      "The hero vanquished his fears.",
+      "رسمی یا ادبی"
+    ],
+    [
+      78,
+      "praise",
+      "v",
+      "preɪz",
+      "ستایش کردن",
+      "commend",
+      "The tutor praised her effort.",
+      "praise sb for"
+    ],
+    [
+      78,
+      "praise",
+      "n",
+      "preɪz",
+      "ستایش یا تمجید",
+      "approval",
+      "The article received praise.",
+      "غیرشمارا؛ high praise"
+    ],
+    [
+      78,
+      "ceiling",
+      "n",
+      "ˈsiːlɪŋ",
+      "سقف یا حد بالا",
+      "upper limit",
+      "They imposed a ceiling on costs.",
+      "ceiling on؛ متضاد floor"
+    ],
+    [
+      78,
+      "boon",
+      "n",
+      "buːn",
+      "نعمت یا مزیت بزرگ",
+      "benefit",
+      "The digital archive is a boon to scholars.",
+      "boon to/for"
+    ],
+    [
+      78,
+      "workforce",
+      "n",
+      "ˈwɜːkfɔːs",
+      "نیروی کار",
+      "labour force",
+      "The company trains its workforce.",
+      "اسم جمعی"
+    ],
+    [
+      78,
+      "cook",
+      "v",
+      "kʊk",
+      "پختن",
+      "prepare food",
+      "She cooks dinner every day.",
+      "cook sth"
+    ],
+    [
+      78,
+      "cook",
+      "n",
+      "kʊk",
+      "آشپز",
+      "food preparer",
+      "The cook prepared lunch.",
+      "chef آشپز حرفه‌ای"
+    ]
+  ]
+}

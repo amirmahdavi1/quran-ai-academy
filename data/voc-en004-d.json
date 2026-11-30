@@ -1,0 +1,400 @@
+{
+  "data": [
+    [
+      47,
+      "boil",
+      "v",
+      "bɔɪl",
+      "جوشاندن یا جوشیدن",
+      "heat to boiling",
+      "Boil the water before use.",
+      "لازم و متعدی"
+    ],
+    [
+      47,
+      "boil",
+      "n",
+      "bɔɪl",
+      "جوش پوستی یا حالت جوشیدن",
+      "skin abscess",
+      "Bring the water to a boil.",
+      "come to a boil"
+    ],
+    [
+      47,
+      "replace",
+      "v",
+      "rɪˈpleɪs",
+      "جایگزین یا تعویض کردن",
+      "substitute",
+      "Replace the broken part.",
+      "replace A with B"
+    ],
+    [
+      47,
+      "replacement",
+      "n",
+      "rɪˈpleɪsmənt",
+      "جایگزین یا تعویض",
+      "substitute",
+      "We found a replacement.",
+      "replacement for"
+    ],
+    [
+      47,
+      "daughter",
+      "n",
+      "ˈdɔːtə",
+      "دختر فرزند",
+      "female child",
+      "Their daughter studies history.",
+      "daughter نسبت خانوادگی"
+    ],
+    [
+      47,
+      "punish",
+      "v",
+      "ˈpʌnɪʃ",
+      "مجازات یا تنبیه کردن",
+      "penalize",
+      "The rule punishes cheating.",
+      "punish sb for sth"
+    ],
+    [
+      47,
+      "punishment",
+      "n",
+      "ˈpʌnɪʃmənt",
+      "مجازات",
+      "penalty",
+      "The punishment was unfair.",
+      "severe punishment"
+    ],
+    [
+      47,
+      "son",
+      "n",
+      "sʌn",
+      "پسر فرزند",
+      "male child",
+      "Her son is at school.",
+      "هم‌آوا با sun"
+    ],
+    [
+      47,
+      "kiss",
+      "v",
+      "kɪs",
+      "بوسیدن",
+      "give a kiss",
+      "She kissed her child goodbye.",
+      "kiss sb"
+    ],
+    [
+      47,
+      "kiss",
+      "n",
+      "kɪs",
+      "بوسه",
+      "peck",
+      "He gave his child a kiss.",
+      "give a kiss"
+    ],
+    [
+      47,
+      "sudden",
+      "adj",
+      "ˈsʌdən",
+      "ناگهانی",
+      "abrupt",
+      "There was a sudden change.",
+      "sudden + اسم"
+    ],
+    [
+      47,
+      "suddenly",
+      "adv",
+      "ˈsʌdənli",
+      "ناگهان",
+      "abruptly",
+      "The lights suddenly went out.",
+      "قید"
+    ],
+    [
+      47,
+      "airplane",
+      "n",
+      "ˈeəpleɪn",
+      "هواپیما",
+      "plane",
+      "The airplane landed safely.",
+      "aeroplane بریتانیایی"
+    ],
+    [
+      47,
+      "review",
+      "v",
+      "rɪˈvjuː",
+      "مرور یا بررسی کردن",
+      "reconsider",
+      "Review your notes tonight.",
+      "review a case"
+    ],
+    [
+      47,
+      "review",
+      "n",
+      "rɪˈvjuː",
+      "مرور یا بررسی یا نقد",
+      "assessment",
+      "The report is under review.",
+      "book review نقد کتاب"
+    ],
+    [
+      47,
+      "action",
+      "v",
+      "ˈækʃən",
+      "به اجرا درآوردن",
+      "implement",
+      "The team actioned the request.",
+      "کاربرد اداری بریتانیایی؛ take action رایج‌تر"
+    ],
+    [
+      47,
+      "action",
+      "n",
+      "ˈækʃən",
+      "عمل یا اقدام",
+      "step",
+      "We need to take action.",
+      "take action"
+    ],
+    [
+      47,
+      "soldier",
+      "n",
+      "ˈsəʊldʒə",
+      "سرباز",
+      "service member",
+      "The soldier returned home.",
+      "soldier عضو نیروی زمینی در کاربرد دقیق"
+    ],
+    [
+      47,
+      "formal",
+      "adj",
+      "ˈfɔːməl",
+      "رسمی",
+      "official",
+      "Use formal language in the letter.",
+      "formal vs informal"
+    ],
+    [
+      48,
+      "never",
+      "adv",
+      "ˈnevə",
+      "هرگز",
+      "at no time",
+      "I never skip breakfast.",
+      "خودش منفی است"
+    ],
+    [
+      48,
+      "year",
+      "n",
+      "jɪə",
+      "سال",
+      "twelve months",
+      "The course lasts a year.",
+      "every year"
+    ],
+    [
+      48,
+      "child",
+      "n",
+      "tʃaɪld",
+      "کودک یا فرزند",
+      "kid",
+      "The child is reading.",
+      "جمع children؛ kid غیررسمی"
+    ],
+    [
+      48,
+      "special",
+      "adj",
+      "ˈspeʃəl",
+      "ویژه یا خاص",
+      "particular",
+      "This is a special occasion.",
+      "special treatment"
+    ],
+    [
+      48,
+      "special",
+      "n",
+      "ˈspeʃəl",
+      "پیشنهاد ویژه یا برنامه خاص",
+      "special offer",
+      "The shop has a weekly special.",
+      "TV special برنامه ویژه"
+    ],
+    [
+      48,
+      "especially",
+      "adv",
+      "ɪˈspeʃəli",
+      "به‌خصوص",
+      "particularly",
+      "I like languages, especially Arabic.",
+      "especially تأکید؛ specially برای هدف خاص نیز"
+    ],
+    [
+      48,
+      "cousin",
+      "n",
+      "ˈkʌzən",
+      "فرزند عمو یا عمه یا خاله یا دایی",
+      "relative",
+      "My cousin lives nearby.",
+      "جنسیت و شاخه خویشاوندی مشخص نیست"
+    ],
+    [
+      48,
+      "Britain",
+      "proper n",
+      "ˈbrɪtən",
+      "بریتانیا",
+      "Great Britain",
+      "She studied in Britain.",
+      "Great Britain جزیره؛ UK شامل ایرلند شمالی هم هست"
+    ],
+    [
+      48,
+      "British",
+      "adj",
+      "ˈbrɪtɪʃ",
+      "بریتانیایی",
+      "of Britain",
+      "He reads British newspapers.",
+      "the British اسم جمع مردم"
+    ],
+    [
+      48,
+      "food",
+      "n",
+      "fuːd",
+      "غذا",
+      "nourishment",
+      "We bought some food.",
+      "غیرشمارا در معنای کلی؛ foods انواع"
+    ],
+    [
+      48,
+      "house",
+      "n",
+      "haʊs",
+      "خانه یا ساختمان مسکونی",
+      "dwelling",
+      "The house has a garden.",
+      "home محل زندگی با بار عاطفی"
+    ],
+    [
+      48,
+      "camera",
+      "n",
+      "ˈkæmərə",
+      "دوربین",
+      "photographic device",
+      "Bring your camera.",
+      "camera قابل شمارش"
+    ],
+    [
+      48,
+      "birthday",
+      "n",
+      "ˈbɜːθdeɪ",
+      "روز تولد",
+      "birth anniversary",
+      "Her birthday is in May.",
+      "on my birthday"
+    ],
+    [
+      48,
+      "hardware",
+      "n",
+      "ˈhɑːdweə",
+      "سخت‌افزار یا ابزارآلات",
+      "equipment",
+      "The computer needs new hardware.",
+      "معمولاً غیرشمارا"
+    ],
+    [
+      48,
+      "false",
+      "adj",
+      "fɔːls",
+      "نادرست یا جعلی",
+      "incorrect",
+      "The statement is false.",
+      "false information"
+    ],
+    [
+      48,
+      "think",
+      "v",
+      "θɪŋk",
+      "فکر کردن",
+      "consider",
+      "Think before answering.",
+      "think–thought–thought"
+    ],
+    [
+      48,
+      "think",
+      "n",
+      "θɪŋk",
+      "فکر کردن کوتاه",
+      "consideration",
+      "I will have a think.",
+      "have a think کاربرد غیررسمی بریتانیایی"
+    ],
+    [
+      48,
+      "thought",
+      "n",
+      "θɔːt",
+      "فکر یا اندیشه",
+      "idea",
+      "She shared her thoughts.",
+      "thought شکل گذشته think هم هست"
+    ],
+    [
+      48,
+      "thoughtful",
+      "adj",
+      "ˈθɔːtfəl",
+      "متفکر یا باملاحظه",
+      "considerate",
+      "It was a thoughtful gift.",
+      "thoughtless متضاد"
+    ]
+  ],
+  "grammar": [
+    [
+      "افعال بی‌قاعده ۳",
+      "send/sent/sent; set/set/set; shake/shook/shaken; steal/stole/stolen; shine/shone/shone (shined نیز در برخی کاربردها)؛ shoot/shot/shot; show/showed/shown; shut/shut/shut; tell/told/told; sing/sang/sung; sink/sank/sunk; sit/sat/sat; sleep/slept/slept; slide/slid/slid; speak/spoke/spoken; spend/spent/spent; stand/stood/stood; think/thought/thought; stick/stuck/stuck; swear/swore/sworn; sweep/swept/swept; swim/swam/swum; swing/swung/swung; take/took/taken; teach/taught/taught; tear/tore/torn; throw/threw/thrown.",
+      "She has ___ to the teacher.",
+      "spoken",
+      "spoke|speak|speaking"
+    ],
+    [
+      "اسم غیرشمارا",
+      "rice, milk, water, information, furniture, advice, hardware در معنای کلی معمولاً غیرشمارا هستند؛ فعل مفرد، بدون a/an مستقیم؛ some rice, a bottle of water, two pieces of advice. در برخی کاربردها اسم ماده برای نوع یا واحد سرو شمارا می‌شود.",
+      "Choose the correct phrase.",
+      "a piece of advice",
+      "an advice|two advices|a few advice"
+    ]
+  ]
+}

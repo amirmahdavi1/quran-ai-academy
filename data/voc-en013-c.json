@@ -1,0 +1,564 @@
+{
+  "data": [
+    [
+      135,
+      "substitute",
+      "v",
+      "ˈsʌbstɪtjuːt",
+      "جایگزین کردن یا شدن",
+      "replace",
+      "Substitute a simpler word for the technical term.",
+      "substitute A for B"
+    ],
+    [
+      135,
+      "substitute",
+      "n",
+      "ˈsʌbstɪtjuːt",
+      "جانشین یا جایگزین",
+      "replacement",
+      "There is no substitute for practice.",
+      "substitute for"
+    ],
+    [
+      135,
+      "substitution",
+      "n",
+      "ˌsʌbstɪˈtjuːʃən",
+      "جایگزینی یا تعویض",
+      "replacement",
+      "The substitution changed the meaning.",
+      "substitution of A for B"
+    ],
+    [
+      135,
+      "impatient",
+      "adj",
+      "ɪmˈpeɪʃənt",
+      "بی‌تاب یا کم‌حوصله",
+      "restless",
+      "He grew impatient with the delay.",
+      "impatient with"
+    ],
+    [
+      135,
+      "analyse",
+      "v",
+      "ˈænəlaɪz",
+      "تحلیل کردن",
+      "examine",
+      "Analyse the structure of the argument.",
+      "analyze آمریکایی"
+    ],
+    [
+      135,
+      "analysis",
+      "n",
+      "əˈnæləsɪs",
+      "تحلیل",
+      "examination",
+      "The analysis revealed a pattern.",
+      "جمع analyses"
+    ],
+    [
+      135,
+      "bullet",
+      "n",
+      "ˈbʊlɪt",
+      "گلوله یا نشانه فهرست",
+      "projectile",
+      "Use a bullet point for each idea.",
+      "bullet point"
+    ],
+    [
+      135,
+      "claim",
+      "v",
+      "kleɪm",
+      "ادعا یا مطالبه کردن",
+      "assert",
+      "The author claims that the text is authentic.",
+      "claim that؛ claim sth"
+    ],
+    [
+      135,
+      "claim",
+      "n",
+      "kleɪm",
+      "ادعا یا مطالبه",
+      "assertion",
+      "The claim needs supporting evidence.",
+      "claim to"
+    ],
+    [
+      135,
+      "asset",
+      "n",
+      "ˈæset",
+      "دارایی یا مزیت",
+      "valuable resource",
+      "Knowledge is a valuable asset.",
+      "asset to"
+    ],
+    [
+      135,
+      "query",
+      "v",
+      "ˈkwɪəri",
+      "پرسیدن یا زیر سؤال بردن",
+      "question",
+      "She queried the figure in the report.",
+      "query sth"
+    ],
+    [
+      135,
+      "query",
+      "n",
+      "ˈkwɪəri",
+      "پرسش",
+      "question",
+      "Send any queries to the tutor.",
+      "query about"
+    ],
+    [
+      135,
+      "magazine",
+      "n",
+      "ˌmæɡəˈziːn",
+      "مجله یا مخزن",
+      "periodical",
+      "The magazine publishes short articles.",
+      "magazine article"
+    ],
+    [
+      135,
+      "explode",
+      "v",
+      "ɪkˈspləʊd",
+      "منفجر شدن یا افزایش ناگهانی یافتن",
+      "burst",
+      "Demand exploded after the release.",
+      "explode with laughter"
+    ],
+    [
+      135,
+      "explosion",
+      "n",
+      "ɪkˈspləʊʒən",
+      "انفجار یا افزایش ناگهانی",
+      "burst",
+      "The city saw an explosion in demand.",
+      "explosion in"
+    ],
+    [
+      135,
+      "designate",
+      "v",
+      "ˈdezɪɡneɪt",
+      "تعیین یا منصوب کردن",
+      "assign",
+      "The room was designated as a study area.",
+      "designate A as B"
+    ],
+    [
+      135,
+      "venture",
+      "v",
+      "ˈventʃə",
+      "با جسارت اقدام کردن یا پیش رفتن",
+      "dare",
+      "She ventured to offer a suggestion.",
+      "venture to do"
+    ],
+    [
+      135,
+      "venture",
+      "n",
+      "ˈventʃə",
+      "فعالیت مخاطره‌آمیز یا سرمایه‌گذاری",
+      "enterprise",
+      "They launched a joint venture.",
+      "joint venture"
+    ],
+    [
+      135,
+      "adventure",
+      "n",
+      "ədˈventʃə",
+      "ماجراجویی",
+      "exciting experience",
+      "The journey was an adventure.",
+      "adventurous"
+    ],
+    [
+      135,
+      "procedure",
+      "n",
+      "prəˈsiːdʒə",
+      "رویه یا فرایند",
+      "process",
+      "Follow the correct procedure.",
+      "procedure for"
+    ],
+    [
+      135,
+      "second",
+      "n",
+      "ˈsekənd",
+      "ثانیه یا لحظه",
+      "unit of time",
+      "Wait a second.",
+      "a second"
+    ],
+    [
+      135,
+      "second",
+      "num",
+      "ˈsekənd",
+      "دوم",
+      "ordinal after first",
+      "Read the second chapter.",
+      "the second"
+    ],
+    [
+      135,
+      "second",
+      "adv",
+      "ˈsekənd",
+      "در رتبه دوم",
+      "in second place",
+      "She finished second.",
+      "come second"
+    ],
+    [
+      135,
+      "pivotal",
+      "adj",
+      "ˈpɪvətəl",
+      "محوری یا کلیدی",
+      "crucial",
+      "This concept plays a pivotal role.",
+      "pivotal to"
+    ],
+    [
+      135,
+      "erection",
+      "n",
+      "ɪˈrekʃən",
+      "برپایی یا ساخت",
+      "construction",
+      "The erection of the shelter took a day.",
+      "erection of؛ معنای جسمانی نیز دارد"
+    ],
+    [
+      135,
+      "consider",
+      "v",
+      "kənˈsɪdə",
+      "بررسی یا در نظر گرفتن",
+      "contemplate",
+      "Consider changing the approach.",
+      "consider doing"
+    ],
+    [
+      135,
+      "considerable",
+      "adj",
+      "kənˈsɪdərəbəl",
+      "قابل توجه",
+      "substantial",
+      "The project requires considerable effort.",
+      "considerably قید"
+    ],
+    [
+      135,
+      "paradigm",
+      "n",
+      "ˈpærədaɪm",
+      "الگو یا چارچوب مفهومی",
+      "model",
+      "The discovery changed the prevailing paradigm.",
+      "g بی‌صدا؛ paradigm shift"
+    ],
+    [
+      138,
+      "hypothesis",
+      "n",
+      "haɪˈpɒθəsɪs",
+      "فرضیه",
+      "testable supposition",
+      "The experiment tests a hypothesis.",
+      "جمع hypotheses؛ فرضیه با نظریه یکسان نیست"
+    ],
+    [
+      138,
+      "hypothetical",
+      "adj",
+      "ˌhaɪpəˈθetɪkəl",
+      "فرضی",
+      "imagined",
+      "Consider a hypothetical example.",
+      "hypothetically"
+    ],
+    [
+      138,
+      "call out",
+      "phrasal v",
+      "kɔːl aʊt",
+      "صدا زدن یا فراخواندن",
+      "summon",
+      "She called out his name.",
+      "call sb out"
+    ],
+    [
+      138,
+      "call-out",
+      "n",
+      "ˈkɔːl aʊt",
+      "فراخوان یا مراجعه خدماتی",
+      "service call",
+      "The repair service charges for a call-out.",
+      "call-out charge"
+    ],
+    [
+      138,
+      "ritual",
+      "n",
+      "ˈrɪtʃuəl",
+      "آیین یا رسم",
+      "ceremony",
+      "The text describes an ancient ritual.",
+      "ritual practice"
+    ],
+    [
+      138,
+      "segment",
+      "v",
+      "seɡˈment",
+      "تقسیم کردن به بخش‌ها",
+      "divide",
+      "Segment the text into paragraphs.",
+      "segment A into B"
+    ],
+    [
+      138,
+      "segment",
+      "n",
+      "ˈseɡmənt",
+      "بخش یا قطعه",
+      "section",
+      "We watched a short segment.",
+      "تکیه اول"
+    ],
+    [
+      138,
+      "extent",
+      "n",
+      "ɪkˈstent",
+      "وسعت یا میزان",
+      "degree",
+      "We assessed the extent of the damage.",
+      "to some extent"
+    ],
+    [
+      138,
+      "narrow",
+      "v",
+      "ˈnærəʊ",
+      "باریک یا محدود کردن یا شدن",
+      "reduce in width",
+      "Narrow the search to two topics.",
+      "narrow down"
+    ],
+    [
+      138,
+      "narrow",
+      "adj",
+      "ˈnærəʊ",
+      "باریک یا محدود",
+      "restricted",
+      "The passage is narrow.",
+      "narrow view"
+    ],
+    [
+      138,
+      "female",
+      "n",
+      "ˈfiːmeɪl",
+      "فرد یا جانور مؤنث",
+      "female individual",
+      "The female of the species lays eggs.",
+      "کاربرد انسانی در بافت علمی"
+    ],
+    [
+      138,
+      "female",
+      "adj",
+      "ˈfiːmeɪl",
+      "مؤنث یا زنانه",
+      "of female sex",
+      "The survey included female participants.",
+      "male مقابل"
+    ],
+    [
+      138,
+      "admit",
+      "v",
+      "ədˈmɪt",
+      "پذیرفتن یا اقرار کردن یا بستری کردن",
+      "acknowledge",
+      "He admitted making a mistake.",
+      "admit doing؛ admit to doing"
+    ],
+    [
+      138,
+      "admission",
+      "n",
+      "ədˈmɪʃən",
+      "پذیرش یا اقرار یا ورود",
+      "entry",
+      "Admission to the museum is free.",
+      "admission to"
+    ],
+    [
+      138,
+      "admissible",
+      "adj",
+      "ədˈmɪsəbəl",
+      "قابل پذیرش",
+      "acceptable",
+      "The document is admissible as evidence.",
+      "inadmissible"
+    ],
+    [
+      138,
+      "depict",
+      "v",
+      "dɪˈpɪkt",
+      "به تصویر کشیدن یا توصیف کردن",
+      "portray",
+      "The novel depicts village life.",
+      "depict A as B"
+    ],
+    [
+      138,
+      "investigate",
+      "v",
+      "ɪnˈvestɪɡeɪt",
+      "تحقیق یا بررسی کردن",
+      "examine",
+      "The team investigated the discrepancy.",
+      "investigate sth"
+    ],
+    [
+      138,
+      "investigation",
+      "n",
+      "ɪnˌvestɪˈɡeɪʃən",
+      "تحقیق یا بررسی",
+      "inquiry",
+      "The investigation revealed an error.",
+      "investigation into"
+    ],
+    [
+      138,
+      "famine",
+      "n",
+      "ˈfæmɪn",
+      "قحطی",
+      "extreme food shortage",
+      "The region suffered a famine.",
+      "famine relief"
+    ],
+    [
+      138,
+      "labour",
+      "n",
+      "ˈleɪbə",
+      "کار یا نیروی کار",
+      "work",
+      "The cost includes labour and materials.",
+      "labor آمریکایی؛ labour زایمان نیز"
+    ],
+    [
+      138,
+      "please",
+      "v",
+      "pliːz",
+      "خشنود کردن یا میل داشتن",
+      "satisfy",
+      "The result pleased the audience.",
+      "as you please"
+    ],
+    [
+      138,
+      "please",
+      "interj",
+      "pliːz",
+      "لطفاً",
+      "polite request marker",
+      "Please close the door.",
+      "کاربرد نشانگر ادب"
+    ],
+    [
+      138,
+      "overcome",
+      "v",
+      "ˌəʊvəˈkʌm",
+      "غلبه کردن",
+      "surmount",
+      "She overcame her hesitation.",
+      "overcome–overcame–overcome"
+    ],
+    [
+      138,
+      "cross",
+      "v",
+      "krɒs",
+      "عبور کردن یا متقاطع کردن",
+      "traverse",
+      "Cross the bridge carefully.",
+      "cross sth"
+    ],
+    [
+      138,
+      "cross",
+      "n",
+      "krɒs",
+      "صلیب یا علامت ضربدر یا دورگه",
+      "cross-shaped mark",
+      "Mark the box with a cross.",
+      "a cross between"
+    ],
+    [
+      138,
+      "journey",
+      "n",
+      "ˈdʒɜːni",
+      "سفر",
+      "trip",
+      "The journey took several hours.",
+      "journey to"
+    ],
+    [
+      138,
+      "protect",
+      "v",
+      "prəˈtekt",
+      "محافظت کردن",
+      "guard",
+      "The cover protects the book from dust.",
+      "protect A from/against B"
+    ],
+    [
+      138,
+      "quit",
+      "v",
+      "kwɪt",
+      "رها کردن یا دست کشیدن",
+      "stop",
+      "He quit complaining and resumed work.",
+      "quit doing؛ quit–quit–quit"
+    ]
+  ]
+}

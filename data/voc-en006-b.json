@@ -1,0 +1,594 @@
+{
+  "data": [
+    [
+      66,
+      "expertise",
+      "n",
+      "ˌekspɜːˈtiːz",
+      "تخصص یا خبرگی",
+      "specialist knowledge",
+      "The team lacks technical expertise.",
+      "expertise in؛ غیرشمارا"
+    ],
+    [
+      66,
+      "expert",
+      "adj",
+      "ˈekspɜːt",
+      "متخصص یا تخصصی",
+      "skilled",
+      "We need expert advice.",
+      "expert at doing"
+    ],
+    [
+      66,
+      "expert",
+      "n",
+      "ˈekspɜːt",
+      "کارشناس",
+      "specialist",
+      "Consult an expert in linguistics.",
+      "expert in/on"
+    ],
+    [
+      66,
+      "illuminate",
+      "v",
+      "ɪˈluːmɪneɪt",
+      "روشن کردن یا روشنگری کردن",
+      "light up",
+      "The example illuminates the argument.",
+      "معنای حقیقی و استعاری؛ illumine رسمی"
+    ],
+    [
+      66,
+      "heritage",
+      "n",
+      "ˈherɪtɪdʒ",
+      "میراث",
+      "legacy",
+      "The library preserves our cultural heritage.",
+      "cultural heritage"
+    ],
+    [
+      66,
+      "provide",
+      "v",
+      "prəˈvaɪd",
+      "تأمین کردن",
+      "supply",
+      "The course provides students with examples.",
+      "provide sb with sth؛ provide sth for sb"
+    ],
+    [
+      66,
+      "provider",
+      "n",
+      "prəˈvaɪdə",
+      "تأمین‌کننده",
+      "supplier",
+      "Choose a reliable service provider.",
+      "sole provider نان‌آور اصلی"
+    ],
+    [
+      66,
+      "encounter",
+      "v",
+      "ɪnˈkaʊntə",
+      "روبه‌رو شدن یا ملاقات کردن",
+      "come across",
+      "We encountered a difficult passage.",
+      "encounter sth بدون with"
+    ],
+    [
+      66,
+      "encounter",
+      "n",
+      "ɪnˈkaʊntə",
+      "رویارویی یا برخورد",
+      "meeting",
+      "It was an unexpected encounter.",
+      "encounter with"
+    ],
+    [
+      66,
+      "summit",
+      "n",
+      "ˈsʌmɪt",
+      "قله یا اوج یا نشست سران",
+      "peak",
+      "They reached the summit before noon.",
+      "summit meeting"
+    ],
+    [
+      66,
+      "verify",
+      "v",
+      "ˈverɪfaɪ",
+      "راستی‌آزمایی یا تأیید کردن",
+      "confirm",
+      "Verify the quotation before citing it.",
+      "verify that؛ verify a claim"
+    ],
+    [
+      66,
+      "verification",
+      "n",
+      "ˌverɪfɪˈkeɪʃən",
+      "تأیید یا راستی‌آزمایی",
+      "confirmation",
+      "The claim requires verification.",
+      "verification of"
+    ],
+    [
+      66,
+      "discern",
+      "v",
+      "dɪˈsɜːn",
+      "تشخیص دادن یا تمییز دادن",
+      "distinguish",
+      "Readers can discern a subtle difference.",
+      "discern between؛ discernible صفت"
+    ],
+    [
+      66,
+      "accelerate",
+      "v",
+      "əkˈseləreɪt",
+      "شتاب گرفتن یا سرعت بخشیدن",
+      "speed up",
+      "Practice can accelerate learning.",
+      "لازم و متعدی"
+    ],
+    [
+      66,
+      "acceleration",
+      "n",
+      "əkˌseləˈreɪʃən",
+      "شتاب یا افزایش سرعت",
+      "speeding up",
+      "We measured the acceleration.",
+      "accelerator شتاب‌دهنده یا پدال گاز"
+    ],
+    [
+      66,
+      "bloom",
+      "v",
+      "bluːm",
+      "شکوفه دادن یا شکوفا شدن",
+      "flower",
+      "The roses bloom in spring.",
+      "intransitive در این کاربرد"
+    ],
+    [
+      66,
+      "bloom",
+      "n",
+      "bluːm",
+      "شکوفه یا گل",
+      "blossom",
+      "The trees are in full bloom.",
+      "in full bloom"
+    ],
+    [
+      66,
+      "cue",
+      "v",
+      "kjuː",
+      "علامت دادن یا اشاره کردن",
+      "prompt",
+      "The director cued the speaker.",
+      "cued و cueing"
+    ],
+    [
+      66,
+      "cue",
+      "n",
+      "kjuː",
+      "نشانه یا علامت آغاز",
+      "signal",
+      "The bell was our cue to begin.",
+      "cue to do؛ queue صف هم‌آوا"
+    ],
+    [
+      66,
+      "endeavor",
+      "v",
+      "ɪnˈdevə",
+      "تلاش کردن",
+      "strive",
+      "We endeavor to improve the course.",
+      "endeavor to do؛ endeavour بریتانیایی"
+    ],
+    [
+      66,
+      "endeavor",
+      "n",
+      "ɪnˈdevə",
+      "تلاش یا کوشش",
+      "effort",
+      "It was a worthwhile endeavor.",
+      "make an endeavor؛ in an endeavor to"
+    ],
+    [
+      67,
+      "exhibit",
+      "v",
+      "ɪɡˈzɪbɪt",
+      "به نمایش گذاشتن یا بروز دادن",
+      "display",
+      "The museum exhibits manuscripts.",
+      "exhibit a quality"
+    ],
+    [
+      67,
+      "exhibit",
+      "n",
+      "ɪɡˈzɪbɪt",
+      "اثر نمایشی یا نمایشگاه",
+      "display item",
+      "The oldest exhibit is a manuscript.",
+      "exhibit یک شیء؛ در آمریکا نمایشگاه هم"
+    ],
+    [
+      67,
+      "exhibition",
+      "n",
+      "ˌeksɪˈbɪʃən",
+      "نمایشگاه یا نمایش",
+      "display",
+      "We visited an exhibition of manuscripts.",
+      "exhibition of"
+    ],
+    [
+      67,
+      "leave",
+      "v",
+      "liːv",
+      "ترک کردن یا باقی گذاشتن",
+      "depart",
+      "She left the room quietly.",
+      "leave–left–left؛ leave sth undone"
+    ],
+    [
+      67,
+      "leave",
+      "n",
+      "liːv",
+      "مرخصی یا اجازه",
+      "permission",
+      "He applied for annual leave.",
+      "on leave؛ without leave"
+    ],
+    [
+      67,
+      "mediocre",
+      "adj",
+      "ˌmiːdiˈəʊkə",
+      "متوسط رو به ضعیف",
+      "unremarkable",
+      "The essay received mediocre reviews.",
+      "بار منفی؛ average خنثی‌تر"
+    ],
+    [
+      67,
+      "drawback",
+      "n",
+      "ˈdrɔːbæk",
+      "عیب یا نقطه ضعف",
+      "disadvantage",
+      "The main drawback is the cost.",
+      "drawback of/to"
+    ],
+    [
+      67,
+      "challenge",
+      "v",
+      "ˈtʃælɪndʒ",
+      "به چالش کشیدن",
+      "question",
+      "The author challenges that assumption.",
+      "challenge sb to do"
+    ],
+    [
+      67,
+      "challenge",
+      "n",
+      "ˈtʃælɪndʒ",
+      "چالش",
+      "difficulty",
+      "Translation is a real challenge.",
+      "meet a challenge"
+    ],
+    [
+      67,
+      "foster",
+      "v",
+      "ˈfɒstə",
+      "پرورش دادن یا سرپرستی موقت کردن",
+      "encourage",
+      "Reading can foster curiosity.",
+      "foster an interest؛ adoption با foster care یکی نیست"
+    ],
+    [
+      67,
+      "foster",
+      "adj",
+      "ˈfɒstə",
+      "مربوط به سرپرستی جایگزین",
+      "foster-care related",
+      "The child lived with a foster family.",
+      "foster parent لزوماً والدخوانده قانونی یا رضاعی نیست"
+    ],
+    [
+      67,
+      "enhance",
+      "v",
+      "ɪnˈhɑːns",
+      "بهبود بخشیدن یا تقویت کردن",
+      "improve",
+      "Examples enhance understanding.",
+      "enhance quality"
+    ],
+    [
+      67,
+      "chaos",
+      "n",
+      "ˈkeɪɒs",
+      "هرج‌ومرج",
+      "disorder",
+      "The files were in chaos.",
+      "غیرشمارا؛ chaotic صفت"
+    ],
+    [
+      67,
+      "adept",
+      "adj",
+      "əˈdept",
+      "ماهر",
+      "skilled",
+      "She is adept at solving problems.",
+      "adept at + ing؛ adapt یعنی سازگار شدن"
+    ],
+    [
+      67,
+      "bizarre",
+      "adj",
+      "bɪˈzɑː",
+      "عجیب‌وغریب",
+      "strange",
+      "The story had a bizarre ending.",
+      "شدیدتر از unusual"
+    ],
+    [
+      67,
+      "vanish",
+      "v",
+      "ˈvænɪʃ",
+      "ناپدید شدن",
+      "disappear",
+      "The mist vanished.",
+      "فعل لازم"
+    ],
+    [
+      67,
+      "assert",
+      "v",
+      "əˈsɜːt",
+      "اظهار قاطع یا ادعا کردن",
+      "declare",
+      "The author asserts that the text is early.",
+      "assert that؛ assert a right"
+    ],
+    [
+      67,
+      "assertion",
+      "n",
+      "əˈsɜːʃən",
+      "ادعا یا اظهار",
+      "claim",
+      "The assertion lacks evidence.",
+      "make an assertion"
+    ],
+    [
+      67,
+      "sentence",
+      "v",
+      "ˈsentəns",
+      "محکوم کردن به مجازات",
+      "condemn",
+      "The court sentenced him to a fine.",
+      "sentence sb to sth"
+    ],
+    [
+      67,
+      "sentence",
+      "n",
+      "ˈsentəns",
+      "جمله یا حکم مجازات",
+      "grammatical unit",
+      "Write a complete sentence.",
+      "serve a sentence حکم را گذراندن"
+    ],
+    [
+      68,
+      "terrify",
+      "v",
+      "ˈterɪfaɪ",
+      "به وحشت انداختن",
+      "frighten",
+      "The thunder terrified the child.",
+      "شدیدتر از frighten؛ terrified صفت"
+    ],
+    [
+      68,
+      "resign",
+      "v",
+      "rɪˈzaɪn",
+      "استعفا دادن یا کنار آمدن",
+      "step down",
+      "She resigned from the committee.",
+      "resign from؛ resign oneself to sth"
+    ],
+    [
+      68,
+      "resignation",
+      "n",
+      "ˌrezɪɡˈneɪʃən",
+      "استعفا یا تسلیم",
+      "departure from office",
+      "The board accepted his resignation.",
+      "submit one's resignation"
+    ],
+    [
+      68,
+      "lethal",
+      "adj",
+      "ˈliːθəl",
+      "کشنده",
+      "fatal",
+      "The substance can be lethal.",
+      "lethal to؛ fatal در نتیجه مرگبار نیز"
+    ],
+    [
+      68,
+      "devote",
+      "v",
+      "dɪˈvəʊt",
+      "وقف یا اختصاص دادن",
+      "dedicate",
+      "Devote time to reviewing vocabulary.",
+      "devote sth to + اسم/ing"
+    ],
+    [
+      68,
+      "initial",
+      "adj",
+      "ɪˈnɪʃəl",
+      "اولیه",
+      "first",
+      "The initial results were promising.",
+      "initially قید"
+    ],
+    [
+      68,
+      "adverse",
+      "adj",
+      "ˈædvɜːs",
+      "نامطلوب یا زیان‌آور",
+      "unfavourable",
+      "The decision had an adverse effect.",
+      "adverse effect؛ averse to یعنی بیزار"
+    ],
+    [
+      68,
+      "refute",
+      "v",
+      "rɪˈfjuːt",
+      "رد کردن با استدلال یا دلیل",
+      "disprove",
+      "The evidence refutes the claim.",
+      "refute قوی‌تر از deny؛ refuse نپذیرفتن"
+    ],
+    [
+      68,
+      "reckless",
+      "adj",
+      "ˈrekləs",
+      "بی‌ملاحظه یا بی‌پروا",
+      "rash",
+      "It was a reckless decision.",
+      "reckless about consequences"
+    ],
+    [
+      68,
+      "perish",
+      "v",
+      "ˈperɪʃ",
+      "از بین رفتن یا هلاک شدن",
+      "die",
+      "Unprotected records may perish.",
+      "فعل لازم؛ perishable فاسدشدنی"
+    ],
+    [
+      68,
+      "blunder",
+      "n",
+      "ˈblʌndə",
+      "اشتباه بزرگ",
+      "serious mistake",
+      "The typo was an embarrassing blunder.",
+      "make a blunder"
+    ],
+    [
+      68,
+      "legend",
+      "n",
+      "ˈledʒənd",
+      "افسانه یا شخصیت افسانه‌ای",
+      "myth",
+      "The town has an ancient legend.",
+      "legend of؛ راهنمای نقشه نیز"
+    ],
+    [
+      68,
+      "pronounce",
+      "v",
+      "prəˈnaʊns",
+      "تلفظ یا رسماً اعلام کردن",
+      "utter",
+      "How do you pronounce this word?",
+      "pronounce sentence اعلام حکم"
+    ],
+    [
+      68,
+      "pronunciation",
+      "n",
+      "prəˌnʌnsiˈeɪʃən",
+      "تلفظ",
+      "way of speaking",
+      "Practise the pronunciation of new words.",
+      "املای pronunciation نه pronounciation"
+    ],
+    [
+      68,
+      "renown",
+      "n",
+      "rɪˈnaʊn",
+      "شهرت یا آوازه",
+      "fame",
+      "The scholar achieved international renown.",
+      "غیرشمارا؛ renowned صفت"
+    ],
+    [
+      68,
+      "ankle",
+      "n",
+      "ˈæŋkəl",
+      "مچ پا",
+      "ankle joint",
+      "She twisted her ankle.",
+      "متمایز از wrist مچ دست"
+    ],
+    [
+      68,
+      "realm",
+      "n",
+      "relm",
+      "قلمرو یا حوزه",
+      "domain",
+      "The issue belongs to the realm of ethics.",
+      "in the realm of"
+    ],
+    [
+      68,
+      "jury",
+      "n",
+      "ˈdʒʊəri",
+      "هیئت منصفه یا داوران",
+      "panel",
+      "The jury reached a verdict.",
+      "jury با judge فرق دارد"
+    ]
+  ]
+}

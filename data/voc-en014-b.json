@@ -1,0 +1,974 @@
+{
+  "data": [
+    [
+      142,
+      "drought",
+      "n",
+      "draʊt",
+      "خشکسالی",
+      "dry spell",
+      "The drought damaged crops.",
+      "drought ≠ draft"
+    ],
+    [
+      142,
+      "inspect",
+      "v",
+      "ɪnˈspekt",
+      "بازرسی کردن",
+      "examine",
+      "Inspect the equipment before use.",
+      "inspect sth"
+    ],
+    [
+      142,
+      "inspection",
+      "n",
+      "ɪnˈspekʃən",
+      "بازرسی",
+      "examination",
+      "The building passed inspection.",
+      "inspection of"
+    ],
+    [
+      142,
+      "stomach",
+      "n",
+      "ˈstʌmək",
+      "معده یا شکم",
+      "belly",
+      "He felt pain in his stomach.",
+      "on an empty stomach"
+    ],
+    [
+      142,
+      "appoint",
+      "v",
+      "əˈpɔɪnt",
+      "منصوب یا تعیین کردن",
+      "designate",
+      "They appointed a new director.",
+      "appoint sb as"
+    ],
+    [
+      142,
+      "appointment",
+      "n",
+      "əˈpɔɪntmənt",
+      "قرار ملاقات یا انتصاب",
+      "meeting",
+      "She made an appointment.",
+      "appointment with"
+    ],
+    [
+      142,
+      "web",
+      "n",
+      "web",
+      "تار یا وب",
+      "network",
+      "A spider spun a web.",
+      "the Web"
+    ],
+    [
+      142,
+      "stick",
+      "v",
+      "stɪk",
+      "چسبیدن یا چسباندن",
+      "adhere",
+      "Stick the label on the box.",
+      "stick–stuck–stuck"
+    ],
+    [
+      142,
+      "stick",
+      "n",
+      "stɪk",
+      "چوب یا میله",
+      "rod",
+      "He picked up a stick.",
+      "a walking stick"
+    ],
+    [
+      142,
+      "loss",
+      "n",
+      "lɒs",
+      "فقدان یا زیان یا شکست",
+      "deprivation",
+      "The company reported a loss.",
+      "loss of"
+    ],
+    [
+      142,
+      "quarrel",
+      "v",
+      "ˈkwɒrəl",
+      "مشاجره کردن",
+      "argue",
+      "They quarrelled over money.",
+      "quarrel with sb about sth"
+    ],
+    [
+      142,
+      "quarrel",
+      "n",
+      "ˈkwɒrəl",
+      "مشاجره",
+      "dispute",
+      "The quarrel ended peacefully.",
+      "quarrel with"
+    ],
+    [
+      142,
+      "trial",
+      "n",
+      "ˈtraɪəl",
+      "محاکمه یا آزمایش",
+      "test",
+      "The new method is on trial.",
+      "trial period"
+    ],
+    [
+      142,
+      "bare",
+      "adj",
+      "beə",
+      "برهنه یا بدون پوشش",
+      "uncovered",
+      "The room had bare walls.",
+      "bare feet"
+    ],
+    [
+      142,
+      "barely",
+      "adv",
+      "ˈbeəli",
+      "به‌سختی یا تنها",
+      "hardly",
+      "I could barely hear her.",
+      "بار منفی؛ barely enough"
+    ],
+    [
+      142,
+      "proximity",
+      "n",
+      "prɒkˈsɪməti",
+      "نزدیکی یا مجاورت",
+      "nearness",
+      "The library's proximity to campus is useful.",
+      "proximity to"
+    ],
+    [
+      142,
+      "track",
+      "v",
+      "træk",
+      "ردیابی کردن",
+      "follow",
+      "Track your progress weekly.",
+      "track changes"
+    ],
+    [
+      142,
+      "track",
+      "n",
+      "træk",
+      "مسیر یا رد یا قطعه صوتی",
+      "path",
+      "Follow the track through the woods.",
+      "on track"
+    ],
+    [
+      142,
+      "axis",
+      "n",
+      "ˈæksɪs",
+      "محور",
+      "central line",
+      "Label the vertical axis.",
+      "جمع axes /ˈæksiːz/"
+    ],
+    [
+      142,
+      "planet",
+      "n",
+      "ˈplænɪt",
+      "سیاره",
+      "planetary body",
+      "Earth is a planet.",
+      "planetary"
+    ],
+    [
+      142,
+      "efficiency",
+      "n",
+      "ɪˈfɪʃənsi",
+      "کارایی یا بازده",
+      "productivity",
+      "The new system improves efficiency.",
+      "efficacy اثربخشی"
+    ],
+    [
+      142,
+      "efficient",
+      "adj",
+      "ɪˈfɪʃənt",
+      "کارآمد",
+      "productive",
+      "We need an efficient process.",
+      "efficient ≠ effective"
+    ],
+    [
+      142,
+      "junk food",
+      "n",
+      "ˈdʒʌŋk fuːd",
+      "خوراک کم‌ارزش غذایی",
+      "low-nutrient food",
+      "The shop sells junk food.",
+      "غیرشمارا"
+    ],
+    [
+      142,
+      "astronomy",
+      "n",
+      "əˈstrɒnəmi",
+      "ستاره‌شناسی",
+      "study of celestial objects",
+      "She studies astronomy.",
+      "astrology طالع‌بینی"
+    ],
+    [
+      142,
+      "astronomical",
+      "adj",
+      "ˌæstrəˈnɒmɪkəl",
+      "نجومی یا بسیار زیاد",
+      "enormous",
+      "The repair cost was astronomical.",
+      "astronomical figures"
+    ],
+    [
+      142,
+      "successive",
+      "adj",
+      "səkˈsesɪv",
+      "متوالی",
+      "consecutive",
+      "They won three successive matches.",
+      "successive ≠ successful"
+    ],
+    [
+      142,
+      "menace",
+      "v",
+      "ˈmenəs",
+      "تهدید کردن",
+      "threaten",
+      "Flooding menaces the crops.",
+      "menace sth"
+    ],
+    [
+      142,
+      "menace",
+      "n",
+      "ˈmenəs",
+      "تهدید یا مزاحمت",
+      "threat",
+      "Pollution is a menace to wildlife.",
+      "menace to"
+    ],
+    [
+      142,
+      "batch",
+      "n",
+      "bætʃ",
+      "دسته یا سری",
+      "group",
+      "Process the files in batches.",
+      "a batch of"
+    ],
+    [
+      142,
+      "oblivious",
+      "adj",
+      "əˈblɪviəs",
+      "بی‌خبر یا بی‌اعتنا",
+      "unaware",
+      "He was oblivious to the noise.",
+      "oblivious to/of"
+    ],
+    [
+      143,
+      "justify",
+      "v",
+      "ˈdʒʌstɪfaɪ",
+      "توجیه کردن",
+      "defend",
+      "Justify your choice with evidence.",
+      "justify doing"
+    ],
+    [
+      143,
+      "airport",
+      "n",
+      "ˈeəpɔːt",
+      "فرودگاه",
+      "air terminal",
+      "We arrived at the airport.",
+      "at the airport"
+    ],
+    [
+      143,
+      "airline",
+      "n",
+      "ˈeəlaɪn",
+      "شرکت هواپیمایی",
+      "air carrier",
+      "The airline changed its schedule.",
+      "airline industry"
+    ],
+    [
+      143,
+      "airliner",
+      "n",
+      "ˈeəlaɪnə",
+      "هواپیمای مسافربری",
+      "passenger aircraft",
+      "The airliner landed safely.",
+      "airline شرکت؛ airliner هواپیما"
+    ],
+    [
+      143,
+      "malady",
+      "n",
+      "ˈmælədi",
+      "بیماری یا مشکل جدی",
+      "ailment",
+      "The essay examines social maladies.",
+      "رسمی"
+    ],
+    [
+      143,
+      "persuade",
+      "v",
+      "pəˈsweɪd",
+      "متقاعد کردن",
+      "convince",
+      "She persuaded him to apply.",
+      "persuade sb to do"
+    ],
+    [
+      143,
+      "persuasion",
+      "n",
+      "pəˈsweɪʒən",
+      "اقناع یا نوع باور",
+      "influence",
+      "Gentle persuasion worked.",
+      "غیرشمارا در معنای اقناع"
+    ],
+    [
+      143,
+      "impossible",
+      "adj",
+      "ɪmˈpɒsəbəl",
+      "ناممکن",
+      "unachievable",
+      "The task is not impossible.",
+      "im- نفی"
+    ],
+    [
+      143,
+      "horizon",
+      "n",
+      "həˈraɪzən",
+      "افق",
+      "skyline",
+      "Clouds appeared on the horizon.",
+      "on the horizon"
+    ],
+    [
+      143,
+      "horizontal",
+      "adj",
+      "ˌhɒrɪˈzɒntəl",
+      "افقی",
+      "level",
+      "Draw a horizontal line.",
+      "vertical عمودی"
+    ],
+    [
+      143,
+      "summon",
+      "v",
+      "ˈsʌmən",
+      "احضار یا فراخواندن",
+      "call",
+      "She summoned the courage to speak.",
+      "summon courage"
+    ],
+    [
+      143,
+      "proportion",
+      "v",
+      "prəˈpɔːʃən",
+      "متناسب کردن",
+      "adjust proportionally",
+      "The rooms are well proportioned.",
+      "کاربرد کم‌رواج"
+    ],
+    [
+      143,
+      "proportion",
+      "n",
+      "prəˈpɔːʃən",
+      "نسبت یا سهم",
+      "fraction",
+      "A large proportion agreed.",
+      "in proportion to"
+    ],
+    [
+      143,
+      "coerce",
+      "v",
+      "kəʊˈɜːs",
+      "به اجبار واداشتن",
+      "compel",
+      "They coerced him into signing.",
+      "coerce sb into doing"
+    ],
+    [
+      143,
+      "coercion",
+      "n",
+      "kəʊˈɜːʃən",
+      "اجبار",
+      "compulsion",
+      "Consent must be free of coercion.",
+      "under coercion"
+    ],
+    [
+      143,
+      "situate",
+      "v",
+      "ˈsɪtʃueɪt",
+      "قرار دادن",
+      "locate",
+      "The building is situated near campus.",
+      "be situated in"
+    ],
+    [
+      143,
+      "situation",
+      "n",
+      "ˌsɪtʃuˈeɪʃən",
+      "وضعیت یا موقعیت",
+      "circumstances",
+      "Assess the situation carefully.",
+      "deal with a situation"
+    ],
+    [
+      143,
+      "former",
+      "adj",
+      "ˈfɔːmə",
+      "سابق یا نخست از دو مورد",
+      "previous",
+      "She is a former student.",
+      "the former در برابر the latter"
+    ],
+    [
+      143,
+      "import",
+      "v",
+      "ɪmˈpɔːt",
+      "وارد کردن",
+      "bring in",
+      "The country imports grain.",
+      "تکیه دوم"
+    ],
+    [
+      143,
+      "import",
+      "n",
+      "ˈɪmpɔːt",
+      "کالای وارداتی یا واردات",
+      "imported goods",
+      "Imports increased last year.",
+      "تکیه اول؛ export متضاد"
+    ],
+    [
+      143,
+      "crisis",
+      "n",
+      "ˈkraɪsɪs",
+      "بحران",
+      "emergency",
+      "The team managed the crisis.",
+      "جمع crises"
+    ],
+    [
+      143,
+      "amuse",
+      "v",
+      "əˈmjuːz",
+      "سرگرم یا خندان کردن",
+      "entertain",
+      "The story amused us.",
+      "amused by"
+    ],
+    [
+      143,
+      "amusement",
+      "n",
+      "əˈmjuːzmənt",
+      "سرگرمی یا لذت",
+      "entertainment",
+      "She smiled in amusement.",
+      "to one's amusement"
+    ],
+    [
+      143,
+      "amusing",
+      "adj",
+      "əˈmjuːzɪŋ",
+      "سرگرم‌کننده",
+      "funny",
+      "It was an amusing story.",
+      "-ing وصف عامل"
+    ],
+    [
+      143,
+      "amused",
+      "adj",
+      "əˈmjuːzd",
+      "سرگرم یا خندان",
+      "entertained",
+      "The children looked amused.",
+      "-ed وصف احساس"
+    ],
+    [
+      143,
+      "wound",
+      "v",
+      "wuːnd",
+      "زخمی یا آزرده کردن",
+      "injure",
+      "His remark wounded her feelings.",
+      "با wound گذشته wind /waʊnd/ فرق دارد"
+    ],
+    [
+      143,
+      "wound",
+      "n",
+      "wuːnd",
+      "زخم",
+      "injury",
+      "The wound healed slowly.",
+      "شمارا"
+    ],
+    [
+      143,
+      "resemble",
+      "v",
+      "rɪˈzembəl",
+      "شباهت داشتن",
+      "look like",
+      "The copy resembles the original.",
+      "بدون to"
+    ],
+    [
+      143,
+      "resemblance",
+      "n",
+      "rɪˈzembləns",
+      "شباهت",
+      "similarity",
+      "There is a resemblance between them.",
+      "resemblance to/between"
+    ],
+    [
+      143,
+      "integrity",
+      "n",
+      "ɪnˈteɡrəti",
+      "درستکاری یا یکپارچگی",
+      "honesty",
+      "Research requires integrity.",
+      "academic integrity"
+    ],
+    [
+      143,
+      "finance",
+      "n",
+      "ˈfaɪnæns",
+      "امور مالی یا تأمین مالی",
+      "funding",
+      "She studies finance.",
+      "finances منابع مالی"
+    ],
+    [
+      143,
+      "financial",
+      "adj",
+      "faɪˈnænʃəl",
+      "مالی",
+      "monetary",
+      "They faced financial constraints.",
+      "financial aid"
+    ],
+    [
+      143,
+      "command",
+      "v",
+      "kəˈmɑːnd",
+      "فرمان دادن یا تسلط داشتن",
+      "order",
+      "The director commanded respect.",
+      "command sb to do"
+    ],
+    [
+      143,
+      "command",
+      "n",
+      "kəˈmɑːnd",
+      "فرمان یا تسلط",
+      "order",
+      "She has a good command of English.",
+      "command of"
+    ],
+    [
+      143,
+      "commander",
+      "n",
+      "kəˈmɑːndə",
+      "فرمانده",
+      "leader",
+      "The novel features a commander.",
+      "command اسم و فعل"
+    ],
+    [
+      144,
+      "congratulate",
+      "v",
+      "kənˈɡrætʃuleɪt",
+      "تبریک گفتن",
+      "commend",
+      "I congratulated her on her success.",
+      "congratulate sb on"
+    ],
+    [
+      144,
+      "aid",
+      "v",
+      "eɪd",
+      "کمک کردن",
+      "assist",
+      "Diagrams aid understanding.",
+      "aid in"
+    ],
+    [
+      144,
+      "aid",
+      "n",
+      "eɪd",
+      "کمک یا وسیله کمکی",
+      "assistance",
+      "The students received financial aid.",
+      "first aid"
+    ],
+    [
+      144,
+      "downward",
+      "adj",
+      "ˈdaʊnwəd",
+      "نزولی",
+      "descending",
+      "The graph shows a downward trend.",
+      "downwards قید"
+    ],
+    [
+      144,
+      "repair",
+      "v",
+      "rɪˈpeə",
+      "تعمیر کردن",
+      "fix",
+      "They repaired the door.",
+      "repair sth"
+    ],
+    [
+      144,
+      "repair",
+      "n",
+      "rɪˈpeə",
+      "تعمیر یا مرمت",
+      "restoration",
+      "The bridge is under repair.",
+      "under repair"
+    ],
+    [
+      144,
+      "merchant",
+      "n",
+      "ˈmɜːtʃənt",
+      "بازرگان",
+      "trader",
+      "The merchant sold textiles.",
+      "merchant ship"
+    ],
+    [
+      144,
+      "chairman",
+      "n",
+      "ˈtʃeəmən",
+      "رئیس",
+      "chairperson",
+      "The chairman opened the meeting.",
+      "chairperson خنثی"
+    ],
+    [
+      144,
+      "spontaneous",
+      "adj",
+      "spɒnˈteɪniəs",
+      "خودجوش",
+      "unplanned",
+      "The audience gave spontaneous applause.",
+      "spontaneously"
+    ],
+    [
+      144,
+      "reside",
+      "v",
+      "rɪˈzaɪd",
+      "اقامت داشتن",
+      "live",
+      "She resides in the city.",
+      "reside in/at"
+    ],
+    [
+      144,
+      "residence",
+      "n",
+      "ˈrezɪdəns",
+      "اقامت یا محل سکونت",
+      "dwelling",
+      "He applied for permanent residence.",
+      "residence in"
+    ],
+    [
+      144,
+      "resident",
+      "adj",
+      "ˈrezɪdənt",
+      "مقیم",
+      "living in a place",
+      "She is resident in London.",
+      "resident in"
+    ],
+    [
+      144,
+      "resident",
+      "n",
+      "ˈrezɪdənt",
+      "ساکن",
+      "inhabitant",
+      "Residents discussed the proposal.",
+      "resident of"
+    ],
+    [
+      144,
+      "exhilarate",
+      "v",
+      "ɪɡˈzɪləreɪt",
+      "به وجد آوردن",
+      "thrill",
+      "The news exhilarated the team.",
+      "exhilarated حالت شخص"
+    ],
+    [
+      144,
+      "lecture",
+      "v",
+      "ˈlektʃə",
+      "تدریس یا سخنرانی کردن",
+      "teach",
+      "She lectures on literature.",
+      "lecture on"
+    ],
+    [
+      144,
+      "lecture",
+      "n",
+      "ˈlektʃə",
+      "سخنرانی یا درس",
+      "talk",
+      "We attended a lecture.",
+      "lecture on"
+    ],
+    [
+      144,
+      "lecturer",
+      "n",
+      "ˈlektʃərə",
+      "مدرس یا سخنران",
+      "instructor",
+      "The lecturer explained the concept.",
+      "university lecturer"
+    ],
+    [
+      144,
+      "affect",
+      "v",
+      "əˈfekt",
+      "تأثیر گذاشتن",
+      "influence",
+      "Noise affects concentration.",
+      "effect معمولاً اسم"
+    ],
+    [
+      144,
+      "participate",
+      "v",
+      "pɑːˈtɪsɪpeɪt",
+      "مشارکت کردن",
+      "take part",
+      "Everyone participated in the discussion.",
+      "participate in"
+    ],
+    [
+      144,
+      "participation",
+      "n",
+      "pɑːˌtɪsɪˈpeɪʃən",
+      "مشارکت",
+      "involvement",
+      "Participation is voluntary.",
+      "participation in"
+    ],
+    [
+      144,
+      "ancient",
+      "adj",
+      "ˈeɪnʃənt",
+      "باستانی",
+      "very old",
+      "The museum holds ancient manuscripts.",
+      "لزوماً منسوخ نیست"
+    ],
+    [
+      144,
+      "initiate",
+      "v",
+      "ɪˈnɪʃieɪt",
+      "آغاز یا وارد کردن",
+      "begin",
+      "They initiated a review.",
+      "initiate sb into"
+    ],
+    [
+      144,
+      "initiate",
+      "n",
+      "ɪˈnɪʃiət",
+      "تازه‌وارد یا عضو نوآیین",
+      "novice",
+      "The initiates learned the rules.",
+      "پایان /ət/ اسم"
+    ],
+    [
+      144,
+      "strict",
+      "adj",
+      "strɪkt",
+      "سختگیر یا دقیق",
+      "stern",
+      "The library has strict rules.",
+      "strict about"
+    ],
+    [
+      144,
+      "wisdom",
+      "n",
+      "ˈwɪzdəm",
+      "خرد",
+      "good judgement",
+      "She spoke with wisdom.",
+      "wise صفت"
+    ],
+    [
+      144,
+      "inception",
+      "n",
+      "ɪnˈsepʃən",
+      "آغاز",
+      "beginning",
+      "The project grew since its inception.",
+      "since inception"
+    ],
+    [
+      144,
+      "partnership",
+      "n",
+      "ˈpɑːtnəʃɪp",
+      "شراکت",
+      "collaboration",
+      "The schools formed a partnership.",
+      "partnership with"
+    ],
+    [
+      144,
+      "heir",
+      "n",
+      "eə",
+      "وارث",
+      "successor",
+      "She is heir to the estate.",
+      "h بی‌صدا؛ heir to"
+    ],
+    [
+      144,
+      "tacit",
+      "adj",
+      "ˈtæsɪt",
+      "ضمنی یا ناگفته",
+      "implicit",
+      "They reached a tacit agreement.",
+      "tacit consent"
+    ],
+    [
+      144,
+      "means",
+      "n",
+      "miːnz",
+      "وسیله یا روش یا امکانات مالی",
+      "method",
+      "Reading is a means of learning.",
+      "مفرد و جمع هم‌شکل"
+    ],
+    [
+      144,
+      "latter",
+      "adj",
+      "ˈlætə",
+      "دومی یا بخش پایانی",
+      "second of two",
+      "The latter option is cheaper.",
+      "former مقابل"
+    ],
+    [
+      144,
+      "implant",
+      "v",
+      "ɪmˈplɑːnt",
+      "کاشتن یا پیوند زدن",
+      "insert",
+      "The dentist implanted a device.",
+      "implant in"
+    ]
+  ]
+}

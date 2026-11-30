@@ -1,0 +1,604 @@
+{
+  "data": [
+    [
+      122,
+      "axe",
+      "v",
+      "æks",
+      "حذف یا قطع کردن",
+      "cut",
+      "The company axed the project.",
+      "ax آمریکایی"
+    ],
+    [
+      122,
+      "axe",
+      "n",
+      "æks",
+      "تبر",
+      "chopping tool",
+      "The museum displays an old axe.",
+      "شمارا"
+    ],
+    [
+      122,
+      "spouse",
+      "n",
+      "spaʊs",
+      "همسر",
+      "marital partner",
+      "Each applicant may bring a spouse.",
+      "بدون تعیین جنسیت"
+    ],
+    [
+      122,
+      "fry",
+      "v",
+      "fraɪ",
+      "سرخ کردن یا شدن",
+      "cook in oil",
+      "Fry the onions gently.",
+      "fried"
+    ],
+    [
+      122,
+      "French fry",
+      "n",
+      "ˌfrentʃ ˈfraɪ",
+      "سیب‌زمینی سرخ‌کرده",
+      "chip",
+      "She ordered French fries.",
+      "معمولاً جمع؛ chips بریتانیایی"
+    ],
+    [
+      122,
+      "primitive",
+      "adj",
+      "ˈprɪmɪtɪv",
+      "ابتدایی یا نخستین",
+      "early",
+      "The device uses a primitive mechanism.",
+      "در وصف مردم ممکن است تحقیرآمیز باشد"
+    ],
+    [
+      122,
+      "articulate",
+      "v",
+      "ɑːˈtɪkjəleɪt",
+      "روشن بیان کردن",
+      "express",
+      "She articulated her objections.",
+      "پایان /leɪt/"
+    ],
+    [
+      122,
+      "articulate",
+      "adj",
+      "ɑːˈtɪkjələt",
+      "خوش‌بیان",
+      "eloquent",
+      "He is an articulate speaker.",
+      "پایان /lət/"
+    ],
+    [
+      122,
+      "clue",
+      "n",
+      "kluː",
+      "سرنخ",
+      "hint",
+      "The inscription offers a clue.",
+      "clue to/about"
+    ],
+    [
+      122,
+      "vow",
+      "v",
+      "vaʊ",
+      "عهد کردن",
+      "pledge",
+      "They vowed to finish the work.",
+      "vow to do"
+    ],
+    [
+      122,
+      "vow",
+      "n",
+      "vaʊ",
+      "عهد یا سوگند",
+      "promise",
+      "She kept her vow.",
+      "make a vow"
+    ],
+    [
+      122,
+      "misery",
+      "n",
+      "ˈmɪzəri",
+      "رنج و بدبختی",
+      "suffering",
+      "The flood caused misery.",
+      "غیرشمارا"
+    ],
+    [
+      122,
+      "miserable",
+      "adj",
+      "ˈmɪzərəbəl",
+      "بسیار ناراحت یا فلاکت‌بار",
+      "unhappy",
+      "He felt miserable in the cold.",
+      "miserably"
+    ],
+    [
+      122,
+      "overpass",
+      "n",
+      "ˈəʊvəpɑːs",
+      "پل روگذر",
+      "flyover",
+      "The road passes under an overpass.",
+      "flyover بریتانیایی"
+    ],
+    [
+      122,
+      "blood",
+      "n",
+      "blʌd",
+      "خون",
+      "bodily fluid",
+      "The laboratory analysed the blood sample.",
+      "غیرشمارا"
+    ],
+    [
+      122,
+      "bleed",
+      "v",
+      "bliːd",
+      "خونریزی کردن",
+      "lose blood",
+      "The small cut began to bleed.",
+      "bleed–bled–bled"
+    ],
+    [
+      122,
+      "employer",
+      "n",
+      "ɪmˈplɔɪə",
+      "کارفرما",
+      "hiring organization",
+      "Her employer offers training.",
+      "employee کارمند"
+    ],
+    [
+      122,
+      "stone",
+      "v",
+      "stəʊn",
+      "هسته گرفتن یا سنگ زدن",
+      "remove a pit",
+      "Stone the cherries before cooking.",
+      "معنای آشپزی"
+    ],
+    [
+      122,
+      "stone",
+      "n",
+      "stəʊn",
+      "سنگ یا هسته",
+      "rock",
+      "The wall is made of stone.",
+      "a stone شمارا"
+    ],
+    [
+      122,
+      "beyond",
+      "prep",
+      "bɪˈjɒnd",
+      "فراتر از",
+      "past",
+      "The question is beyond the scope of the study.",
+      "beyond repair"
+    ],
+    [
+      122,
+      "beyond",
+      "adv",
+      "bɪˈjɒnd",
+      "دورتر یا پس از آن",
+      "farther away",
+      "We saw hills and forests beyond.",
+      "and beyond"
+    ],
+    [
+      122,
+      "reluctance",
+      "n",
+      "rɪˈlʌktəns",
+      "اکراه یا بی‌میلی",
+      "unwillingness",
+      "She agreed with reluctance.",
+      "reluctance to do"
+    ],
+    [
+      122,
+      "reluctant",
+      "adj",
+      "rɪˈlʌktənt",
+      "بی‌میل",
+      "unwilling",
+      "He was reluctant to speak.",
+      "reluctant to do"
+    ],
+    [
+      122,
+      "audience",
+      "n",
+      "ˈɔːdiəns",
+      "مخاطبان یا تماشاگران",
+      "spectators",
+      "The audience applauded.",
+      "target audience"
+    ],
+    [
+      122,
+      "silk",
+      "n",
+      "sɪlk",
+      "ابریشم",
+      "fine fabric",
+      "The scarf is made of silk.",
+      "غیرشمارا"
+    ],
+    [
+      122,
+      "silky",
+      "adj",
+      "ˈsɪlki",
+      "نرم یا ابریشمی",
+      "smooth",
+      "The fabric feels silky.",
+      "silky texture"
+    ],
+    [
+      122,
+      "client",
+      "n",
+      "ˈklaɪənt",
+      "مشتری یا موکل",
+      "customer",
+      "The lawyer met her client.",
+      "client معمولاً دریافت‌کننده خدمت حرفه‌ای"
+    ],
+    [
+      122,
+      "exonerate",
+      "v",
+      "ɪɡˈzɒnəreɪt",
+      "تبرئه کردن",
+      "absolve",
+      "The evidence exonerated the accused.",
+      "exonerate sb of/from"
+    ],
+    [
+      123,
+      "trouser",
+      "v",
+      "ˈtraʊzə",
+      "به جیب زدن",
+      "pocket",
+      "The report claims he trousered the fee.",
+      "عامیانه بریتانیایی"
+    ],
+    [
+      123,
+      "trousers",
+      "n",
+      "ˈtraʊzəz",
+      "شلوار",
+      "pants",
+      "These trousers are too long.",
+      "a pair of trousers"
+    ],
+    [
+      123,
+      "aspect",
+      "n",
+      "ˈæspekt",
+      "جنبه یا منظر",
+      "facet",
+      "Consider every aspect of the issue.",
+      "aspect of"
+    ],
+    [
+      123,
+      "describe",
+      "v",
+      "dɪˈskraɪb",
+      "توصیف کردن",
+      "depict",
+      "Describe the main finding.",
+      "describe A as B"
+    ],
+    [
+      123,
+      "description",
+      "n",
+      "dɪˈskrɪpʃən",
+      "شرح یا توصیف",
+      "account",
+      "Read the description of the artifact.",
+      "description of"
+    ],
+    [
+      123,
+      "colleague",
+      "n",
+      "ˈkɒliːɡ",
+      "همکار",
+      "co-worker",
+      "She consulted a colleague.",
+      "همکار حرفه‌ای"
+    ],
+    [
+      123,
+      "fan",
+      "v",
+      "fæn",
+      "باد زدن یا تشدید کردن",
+      "intensify",
+      "The rumour fanned their curiosity.",
+      "fan the flames استعاری"
+    ],
+    [
+      123,
+      "fan",
+      "n",
+      "fæn",
+      "پنکه یا طرفدار",
+      "admirer",
+      "He is a fan of classical music.",
+      "fan of"
+    ],
+    [
+      123,
+      "sail",
+      "v",
+      "seɪl",
+      "دریانوردی کردن",
+      "navigate",
+      "They sailed across the lake.",
+      "sail to"
+    ],
+    [
+      123,
+      "sail",
+      "n",
+      "seɪl",
+      "بادبان",
+      "canvas",
+      "The boat has a white sail.",
+      "set sail عازم شدن"
+    ],
+    [
+      123,
+      "sailing",
+      "n",
+      "ˈseɪlɪŋ",
+      "دریانوردی یا نوبت حرکت کشتی",
+      "navigation",
+      "We went sailing on Sunday.",
+      "go sailing"
+    ],
+    [
+      123,
+      "sailor",
+      "n",
+      "ˈseɪlə",
+      "دریانورد",
+      "seafarer",
+      "The sailor knew the route.",
+      "sailor اسم شخص"
+    ],
+    [
+      123,
+      "tremendous",
+      "adj",
+      "trɪˈmendəs",
+      "عظیم یا فوق‌العاده",
+      "enormous",
+      "They made tremendous progress.",
+      "tremendously"
+    ],
+    [
+      123,
+      "wet",
+      "v",
+      "wet",
+      "خیس کردن",
+      "moisten",
+      "Wet the cloth first.",
+      "wet–wet/wetted"
+    ],
+    [
+      123,
+      "wet",
+      "adj",
+      "wet",
+      "خیس یا بارانی",
+      "damp",
+      "The pavement was wet.",
+      "wet weather"
+    ],
+    [
+      123,
+      "delicate",
+      "adj",
+      "ˈdelɪkət",
+      "ظریف یا حساس",
+      "fragile",
+      "The manuscript is delicate.",
+      "delicate matter"
+    ],
+    [
+      123,
+      "eventuate",
+      "v",
+      "ɪˈventʃueɪt",
+      "منتهی شدن",
+      "result",
+      "The dispute eventuated in a compromise.",
+      "eventuate in؛ رسمی و کم‌رواج"
+    ],
+    [
+      123,
+      "eventual",
+      "adj",
+      "ɪˈventʃuəl",
+      "نهایی",
+      "ultimate",
+      "The eventual outcome was favourable.",
+      "eventual ≠ possible"
+    ],
+    [
+      123,
+      "eventually",
+      "adv",
+      "ɪˈventʃuəli",
+      "سرانجام",
+      "finally",
+      "The team eventually succeeded.",
+      "نه به معنی احتمالاً"
+    ],
+    [
+      123,
+      "potato",
+      "n",
+      "pəˈteɪtəʊ",
+      "سیب‌زمینی",
+      "edible tuber",
+      "Boil the potatoes until soft.",
+      "جمع potatoes"
+    ],
+    [
+      123,
+      "budget",
+      "v",
+      "ˈbʌdʒɪt",
+      "بودجه‌بندی کردن",
+      "allocate funds",
+      "We budgeted for repairs.",
+      "budget for"
+    ],
+    [
+      123,
+      "budget",
+      "n",
+      "ˈbʌdʒɪt",
+      "بودجه",
+      "spending plan",
+      "The project stayed within budget.",
+      "on a budget"
+    ],
+    [
+      123,
+      "budget",
+      "adj",
+      "ˈbʌdʒɪt",
+      "ارزان یا اقتصادی",
+      "low-cost",
+      "They booked a budget hotel.",
+      "پیش از اسم"
+    ],
+    [
+      123,
+      "childcare",
+      "n",
+      "ˈtʃaɪldkeə",
+      "مراقبت از کودک",
+      "care of children",
+      "The centre provides childcare.",
+      "غیرشمارا"
+    ],
+    [
+      123,
+      "universe",
+      "n",
+      "ˈjuːnɪvɜːs",
+      "جهان یا عالم",
+      "cosmos",
+      "The universe is vast.",
+      "the universe"
+    ],
+    [
+      123,
+      "universal",
+      "adj",
+      "ˌjuːnɪˈvɜːsəl",
+      "همگانی یا جهانی",
+      "all-encompassing",
+      "The rule is not universal.",
+      "universal access"
+    ],
+    [
+      123,
+      "artificial",
+      "adj",
+      "ˌɑːtɪˈfɪʃəl",
+      "مصنوعی",
+      "synthetic",
+      "The garden has artificial lighting.",
+      "متضاد natural"
+    ],
+    [
+      123,
+      "govern",
+      "v",
+      "ˈɡʌvən",
+      "اداره یا تعیین کردن",
+      "regulate",
+      "Rules govern the process.",
+      "govern a country"
+    ],
+    [
+      123,
+      "governor",
+      "n",
+      "ˈɡʌvənə",
+      "فرماندار یا رئیس",
+      "administrator",
+      "The governor addressed the council.",
+      "governor of"
+    ],
+    [
+      123,
+      "ice",
+      "n",
+      "aɪs",
+      "یخ",
+      "frozen water",
+      "Ice covered the path.",
+      "غیرشمارا"
+    ],
+    [
+      123,
+      "icy",
+      "adj",
+      "ˈaɪsi",
+      "یخی یا بسیار سرد",
+      "freezing",
+      "The road was icy.",
+      "icy stare استعاری"
+    ],
+    [
+      123,
+      "ice cream",
+      "n",
+      "ˈaɪs kriːm",
+      "بستنی",
+      "frozen dessert",
+      "She ordered some ice cream.",
+      "a scoop of"
+    ]
+  ]
+}

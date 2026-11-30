@@ -1,0 +1,298 @@
+{
+  "data": [
+    [
+      31,
+      "compare",
+      "v",
+      "kəmˈpeə",
+      "مقایسه کردن",
+      "contrast",
+      "Compare the two texts.",
+      "compare with/to"
+    ],
+    [
+      31,
+      "comparison",
+      "n",
+      "kəmˈpærɪsən",
+      "مقایسه",
+      "contrast",
+      "The comparison is useful.",
+      "in comparison with"
+    ],
+    [
+      31,
+      "explain",
+      "v",
+      "ɪkˈspleɪn",
+      "توضیح دادن",
+      "clarify",
+      "Explain the rule to me.",
+      "explain sth to sb"
+    ],
+    [
+      31,
+      "explanation",
+      "n",
+      "ˌekspləˈneɪʃən",
+      "توضیح",
+      "account",
+      "The explanation was clear.",
+      "explanation for/of"
+    ],
+    [
+      31,
+      "single",
+      "adj",
+      "ˈsɪŋɡəl",
+      "مجرد یا تک",
+      "unmarried",
+      "He is still single.",
+      "a single example فقط یک"
+    ],
+    [
+      31,
+      "arrive",
+      "v",
+      "əˈraɪv",
+      "رسیدن",
+      "reach",
+      "We arrived at the station.",
+      "arrive at/in؛ arrive home"
+    ],
+    [
+      31,
+      "arrival",
+      "n",
+      "əˈraɪvəl",
+      "ورود",
+      "coming",
+      "Call us on arrival.",
+      "on arrival"
+    ],
+    [
+      31,
+      "effect",
+      "n",
+      "ɪˈfekt",
+      "اثر",
+      "impact",
+      "The change had a positive effect.",
+      "effect on؛ affect معمولاً فعل"
+    ],
+    [
+      31,
+      "effective",
+      "adj",
+      "ɪˈfektɪv",
+      "مؤثر",
+      "successful",
+      "This method is effective.",
+      "efficient کارآمد"
+    ],
+    [
+      31,
+      "depressed",
+      "adj",
+      "dɪˈprest",
+      "غمگین یا افسرده",
+      "downcast",
+      "He felt depressed after the setback.",
+      "معنای بالینی وابسته به بافت"
+    ],
+    [
+      31,
+      "recently",
+      "adv",
+      "ˈriːsəntli",
+      "اخیراً",
+      "lately",
+      "I recently read the article.",
+      "گذشته ساده یا حال کامل"
+    ],
+    [
+      31,
+      "hate",
+      "v",
+      "heɪt",
+      "متنفر بودن",
+      "detest",
+      "I hate wasting time.",
+      "hate doing/to do"
+    ],
+    [
+      31,
+      "hate",
+      "n",
+      "heɪt",
+      "نفرت",
+      "hatred",
+      "The story explores hate.",
+      "hatred اسم انتزاعی رایج"
+    ],
+    [
+      32,
+      "hurry",
+      "v",
+      "ˈhʌri",
+      "عجله کردن",
+      "rush",
+      "We must hurry.",
+      "hurry up"
+    ],
+    [
+      32,
+      "hurry",
+      "n",
+      "ˈhʌri",
+      "عجله",
+      "haste",
+      "She left in a hurry.",
+      "in a hurry"
+    ],
+    [
+      32,
+      "mean",
+      "v",
+      "miːn",
+      "معنی دادن یا قصد داشتن",
+      "signify",
+      "What does this word mean?",
+      "mean–meant–meant؛ mean to do قصد"
+    ],
+    [
+      32,
+      "meaning",
+      "n",
+      "ˈmiːnɪŋ",
+      "معنی",
+      "sense",
+      "Context determines meaning.",
+      "meaningful"
+    ],
+    [
+      32,
+      "except",
+      "prep/conj",
+      "ɪkˈsept",
+      "به‌جز",
+      "apart from",
+      "All came except Ali.",
+      "با accept اشتباه نشود"
+    ],
+    [
+      32,
+      "oral",
+      "adj",
+      "ˈɔːrəl",
+      "شفاهی یا دهانی",
+      "spoken",
+      "The oral exam is tomorrow.",
+      "aural شنیداری"
+    ],
+    [
+      32,
+      "silver",
+      "n",
+      "ˈsɪlvə",
+      "نقره",
+      "Ag",
+      "The ring is made of silver.",
+      "a silver مدال نقره"
+    ],
+    [
+      32,
+      "silver",
+      "adj",
+      "ˈsɪlvə",
+      "نقره‌ای",
+      "silvery",
+      "She wore a silver jacket.",
+      "رنگ یا جنس"
+    ],
+    [
+      32,
+      "realize",
+      "v",
+      "ˈrɪəlaɪz",
+      "متوجه شدن یا محقق کردن",
+      "understand",
+      "I realized my mistake.",
+      "realize a dream"
+    ],
+    [
+      32,
+      "almost",
+      "adv",
+      "ˈɔːlməʊst",
+      "تقریباً",
+      "nearly",
+      "The work is almost done.",
+      "almost never"
+    ],
+    [
+      32,
+      "discuss",
+      "v",
+      "dɪˈskʌs",
+      "بحث کردن",
+      "talk over",
+      "Discuss the issue.",
+      "بدون about پس از فعل"
+    ],
+    [
+      32,
+      "discussion",
+      "n",
+      "dɪˈskʌʃən",
+      "گفت‌وگو",
+      "conversation",
+      "The discussion was useful.",
+      "discussion about/on"
+    ],
+    [
+      32,
+      "season",
+      "n",
+      "ˈsiːzən",
+      "فصل یا دوره",
+      "period",
+      "Spring is my favourite season.",
+      "tourist season"
+    ],
+    [
+      32,
+      "operate",
+      "v",
+      "ˈɒpəreɪt",
+      "کار کردن یا اداره کردن",
+      "run",
+      "The machine operates quietly.",
+      "operate on a patient"
+    ],
+    [
+      32,
+      "operation",
+      "n",
+      "ˌɒpəˈreɪʃən",
+      "عملکرد یا عملیات یا جراحی",
+      "procedure",
+      "The operation of the device is simple.",
+      "in operation"
+    ]
+  ],
+  "grammar": [
+    [
+      "افعال بی‌قاعده ۱: be/was-were/been; become/became/become; begin/began/begun; bring/brought/brought; build/built/built; buy/bought/bought; catch/caught/caught; choose/chose/chosen; come/came/come; cost/cost/cost; cut/cut/cut; do/did/done; drink/drank/drunk; drive/drove/driven; eat/ate/eaten; fall/fell/fallen; feel/felt/felt; fight/fought/fought; fly/flew/flown; forget/forgot/forgotten; get/got/got (US gotten); give/gave/given; go/went/gone; grow/grew/grown.",
+      "She has ___ the answer.",
+      "chosen",
+      "chose|choose|choosing"
+    ],
+    [
+      "افعال بی‌قاعده ۲: have/had/had; hear/heard/heard; hide/hid/hidden; hit/hit/hit; hold/held/held; hurt/hurt/hurt; keep/kept/kept; know/knew/known; lead/led/led; leave/left/left; lend/lent/lent; let/let/let; light/lit/lit (lighted نیز)؛ lose/lost/lost; make/made/made; mean/meant/meant; meet/met/met; pay/paid/paid; put/put/put; read/read/read (گذشته /red/); ride/rode/ridden; ring/rang/rung; rise/rose/risen; run/ran/run; say/said/said; see/saw/seen; sell/sold/sold.",
+      "The sun has ___.",
+      "risen",
+      "rose|rise|rising"
+    ]
+  ]
+}

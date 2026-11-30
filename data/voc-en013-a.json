@@ -1,0 +1,834 @@
+{
+  "data": [
+    [
+      129,
+      "treacherous",
+      "adj",
+      "ˈtretʃərəs",
+      "خیانتکار یا خطرناک",
+      "perilous",
+      "The icy path was treacherous.",
+      "treachery"
+    ],
+    [
+      129,
+      "colonialism",
+      "n",
+      "kəˈləʊniəlɪzəm",
+      "استعمار",
+      "colonial rule",
+      "The course examines colonialism.",
+      "غیرشمارا"
+    ],
+    [
+      129,
+      "colonize",
+      "v",
+      "ˈkɒlənaɪz",
+      "مستعمره کردن یا ساکن شدن",
+      "settle",
+      "Plants colonized the bare ground.",
+      "colonise"
+    ],
+    [
+      129,
+      "colony",
+      "n",
+      "ˈkɒləni",
+      "مستعمره یا اجتماع",
+      "settlement",
+      "A colony of ants lives here.",
+      "a colony of"
+    ],
+    [
+      129,
+      "delight",
+      "v",
+      "dɪˈlaɪt",
+      "شاد کردن یا لذت بردن",
+      "please",
+      "The news delighted her.",
+      "delight in doing"
+    ],
+    [
+      129,
+      "delight",
+      "n",
+      "dɪˈlaɪt",
+      "لذت یا شادی",
+      "joy",
+      "She smiled with delight.",
+      "take delight in"
+    ],
+    [
+      129,
+      "delightful",
+      "adj",
+      "dɪˈlaɪtfəl",
+      "دلپذیر",
+      "pleasant",
+      "It was a delightful evening.",
+      "delighted حالت شخص"
+    ],
+    [
+      129,
+      "cancer",
+      "n",
+      "ˈkænsə",
+      "سرطان",
+      "malignant disease",
+      "The article discusses cancer research.",
+      "cancers انواع سرطان"
+    ],
+    [
+      129,
+      "visit",
+      "v",
+      "ˈvɪzɪt",
+      "دیدار یا بازدید کردن",
+      "call on",
+      "We visited the library.",
+      "visit sth بدون to"
+    ],
+    [
+      129,
+      "visit",
+      "n",
+      "ˈvɪzɪt",
+      "دیدار یا بازدید",
+      "trip",
+      "We arranged a visit to the museum.",
+      "visit to"
+    ],
+    [
+      129,
+      "doll",
+      "n",
+      "dɒl",
+      "عروسک",
+      "toy figure",
+      "The child drew a doll.",
+      "شمارا"
+    ],
+    [
+      129,
+      "transfer",
+      "v",
+      "trænsˈfɜː",
+      "انتقال دادن یا یافتن",
+      "move",
+      "Transfer the file to the folder.",
+      "تکیه دوم؛ transfer to"
+    ],
+    [
+      129,
+      "transfer",
+      "n",
+      "ˈtrænsfɜː",
+      "انتقال یا واگذاری",
+      "movement",
+      "The transfer took an hour.",
+      "تکیه اول"
+    ],
+    [
+      129,
+      "astute",
+      "adj",
+      "əˈstjuːt",
+      "زیرک یا تیزبین",
+      "shrewd",
+      "She made an astute observation.",
+      "astutely"
+    ],
+    [
+      129,
+      "phrase",
+      "v",
+      "freɪz",
+      "صورت‌بندی کردن",
+      "word",
+      "Phrase the question clearly.",
+      "phrase sth as"
+    ],
+    [
+      129,
+      "phrase",
+      "n",
+      "freɪz",
+      "عبارت",
+      "expression",
+      "Underline the key phrase.",
+      "phrase ≠ clause"
+    ],
+    [
+      129,
+      "apprentice",
+      "n",
+      "əˈprentɪs",
+      "کارآموز",
+      "trainee",
+      "He works as an apprentice.",
+      "apprenticeship"
+    ],
+    [
+      129,
+      "leisure",
+      "n",
+      "ˈleʒə",
+      "فراغت",
+      "free time",
+      "She reads at leisure.",
+      "leisure time"
+    ],
+    [
+      129,
+      "define",
+      "v",
+      "dɪˈfaɪn",
+      "تعریف یا تعیین کردن",
+      "specify",
+      "Define the central term.",
+      "define A as B"
+    ],
+    [
+      129,
+      "definition",
+      "n",
+      "ˌdefɪˈnɪʃən",
+      "تعریف",
+      "explanation of meaning",
+      "The definition is precise.",
+      "definition of"
+    ],
+    [
+      129,
+      "empire",
+      "n",
+      "ˈempaɪə",
+      "امپراتوری",
+      "realm",
+      "The book traces an ancient empire.",
+      "imperial"
+    ],
+    [
+      129,
+      "allergy",
+      "n",
+      "ˈælədʒi",
+      "حساسیت",
+      "allergic reaction",
+      "He has an allergy to pollen.",
+      "allergy to"
+    ],
+    [
+      129,
+      "fortify",
+      "v",
+      "ˈfɔːtɪfaɪ",
+      "تقویت یا مستحکم کردن",
+      "strengthen",
+      "The walls were fortified.",
+      "fortify against"
+    ],
+    [
+      129,
+      "hug",
+      "v",
+      "hʌɡ",
+      "در آغوش گرفتن",
+      "embrace",
+      "She hugged her friend.",
+      "hugged"
+    ],
+    [
+      129,
+      "hug",
+      "n",
+      "hʌɡ",
+      "آغوش",
+      "embrace",
+      "He gave her a hug.",
+      "give sb a hug"
+    ],
+    [
+      129,
+      "feather",
+      "n",
+      "ˈfeðə",
+      "پر",
+      "bird plume",
+      "A feather floated down.",
+      "light as a feather"
+    ],
+    [
+      129,
+      "beneficial",
+      "adj",
+      "ˌbenɪˈfɪʃəl",
+      "سودمند",
+      "advantageous",
+      "Revision is beneficial to learners.",
+      "beneficial to"
+    ],
+    [
+      129,
+      "benefactor",
+      "n",
+      "ˈbenɪfæktə",
+      "نیکوکار",
+      "donor",
+      "A benefactor funded the library.",
+      "beneficiary دریافت‌کننده"
+    ],
+    [
+      129,
+      "melt",
+      "v",
+      "melt",
+      "ذوب کردن یا شدن",
+      "liquefy",
+      "The ice melted in the sun.",
+      "melt away"
+    ],
+    [
+      130,
+      "vogue",
+      "n",
+      "vəʊɡ",
+      "مد یا رواج",
+      "fashion",
+      "The style is back in vogue.",
+      "in/out of vogue"
+    ],
+    [
+      130,
+      "fool",
+      "v",
+      "fuːl",
+      "فریب دادن",
+      "deceive",
+      "Do not let appearances fool you.",
+      "fool sb into doing"
+    ],
+    [
+      130,
+      "fool",
+      "n",
+      "fuːl",
+      "فرد نادان",
+      "silly person",
+      "The narrator calls himself a fool.",
+      "make a fool of"
+    ],
+    [
+      130,
+      "fool",
+      "adj",
+      "fuːl",
+      "احمقانه",
+      "foolish",
+      "It was a fool idea.",
+      "عامیانه؛ foolish رایج‌تر"
+    ],
+    [
+      130,
+      "impure",
+      "adj",
+      "ɪmˈpjʊə",
+      "ناخالص یا ناپاک",
+      "contaminated",
+      "The sample was impure.",
+      "pure متضاد"
+    ],
+    [
+      130,
+      "storm",
+      "v",
+      "stɔːm",
+      "یورش بردن یا خشمگین رفتن",
+      "rush",
+      "He stormed out of the room.",
+      "storm out"
+    ],
+    [
+      130,
+      "storm",
+      "n",
+      "stɔːm",
+      "طوفان",
+      "tempest",
+      "A storm interrupted the trip.",
+      "a storm of criticism"
+    ],
+    [
+      130,
+      "annihilate",
+      "v",
+      "əˈnaɪəleɪt",
+      "کاملاً نابود کردن",
+      "destroy",
+      "The team annihilated its opponent in the final.",
+      "شدت بیشتر از damage"
+    ],
+    [
+      130,
+      "extinct",
+      "adj",
+      "ɪkˈstɪŋkt",
+      "منقرض‌شده یا خاموش",
+      "no longer existing",
+      "This species is extinct.",
+      "become extinct"
+    ],
+    [
+      130,
+      "extinction",
+      "n",
+      "ɪkˈstɪŋkʃən",
+      "انقراض",
+      "disappearance",
+      "Habitat loss threatens species with extinction.",
+      "extinction of"
+    ],
+    [
+      130,
+      "prominent",
+      "adj",
+      "ˈprɒmɪnənt",
+      "برجسته یا مهم",
+      "notable",
+      "A prominent scholar spoke.",
+      "prominent role"
+    ],
+    [
+      130,
+      "mere",
+      "adj",
+      "mɪə",
+      "صرف یا محض",
+      "only",
+      "It was a mere suggestion.",
+      "پیش از اسم"
+    ],
+    [
+      130,
+      "mere",
+      "n",
+      "mɪə",
+      "دریاچه کوچک",
+      "lake",
+      "The village overlooks a mere.",
+      "کاربرد ادبی و جغرافیایی"
+    ],
+    [
+      130,
+      "merely",
+      "adv",
+      "ˈmɪəli",
+      "صرفاً",
+      "only",
+      "I merely asked a question.",
+      "قید"
+    ],
+    [
+      130,
+      "congenial",
+      "adj",
+      "kənˈdʒiːniəl",
+      "دلپذیر یا سازگار",
+      "agreeable",
+      "The library offers a congenial atmosphere.",
+      "congenial to"
+    ],
+    [
+      130,
+      "border",
+      "v",
+      "ˈbɔːdə",
+      "هم‌مرز بودن یا حاشیه گذاشتن",
+      "adjoin",
+      "The garden borders a field.",
+      "border on"
+    ],
+    [
+      130,
+      "border",
+      "n",
+      "ˈbɔːdə",
+      "مرز یا حاشیه",
+      "boundary",
+      "Draw a border around the image.",
+      "border between"
+    ],
+    [
+      130,
+      "sector",
+      "n",
+      "ˈsektə",
+      "بخش یا حوزه",
+      "division",
+      "The education sector is changing.",
+      "public sector"
+    ],
+    [
+      130,
+      "tumour",
+      "n",
+      "ˈtjuːmə",
+      "تومور یا توده",
+      "growth",
+      "The scan revealed a tumour.",
+      "tumor آمریکایی؛ لزوماً بدخیم نیست"
+    ],
+    [
+      130,
+      "jerk",
+      "v",
+      "dʒɜːk",
+      "ناگهان تکان دادن یا خوردن",
+      "jolt",
+      "The bus jerked forward.",
+      "jerk away"
+    ],
+    [
+      130,
+      "jerk",
+      "n",
+      "dʒɜːk",
+      "تکان ناگهانی یا فرد آزاردهنده",
+      "jolt",
+      "The machine started with a jerk.",
+      "معنای شخص عامیانه"
+    ],
+    [
+      130,
+      "obligation",
+      "n",
+      "ˌɒblɪˈɡeɪʃən",
+      "تعهد یا تکلیف",
+      "duty",
+      "We have an obligation to respond.",
+      "obligation to do"
+    ],
+    [
+      130,
+      "deplore",
+      "v",
+      "dɪˈplɔː",
+      "به‌شدت نکوهش کردن",
+      "condemn",
+      "The committee deplored the misconduct.",
+      "رسمی"
+    ],
+    [
+      130,
+      "deplorable",
+      "adj",
+      "dɪˈplɔːrəbəl",
+      "اسفبار",
+      "appalling",
+      "The records were in deplorable condition.",
+      "deplorably"
+    ],
+    [
+      130,
+      "husband",
+      "n",
+      "ˈhʌzbənd",
+      "شوهر",
+      "male spouse",
+      "Her husband teaches history.",
+      "spouse عام‌تر"
+    ],
+    [
+      130,
+      "worm",
+      "n",
+      "wɜːm",
+      "کرم",
+      "invertebrate",
+      "A worm moved through the soil.",
+      "earthworm"
+    ],
+    [
+      131,
+      "dissent",
+      "v",
+      "dɪˈsent",
+      "مخالفت کردن",
+      "disagree",
+      "Two members dissented from the ruling.",
+      "dissent from"
+    ],
+    [
+      131,
+      "dissent",
+      "n",
+      "dɪˈsent",
+      "مخالفت",
+      "disagreement",
+      "The decision provoked dissent.",
+      "express dissent"
+    ],
+    [
+      131,
+      "soil",
+      "n",
+      "sɔɪl",
+      "خاک",
+      "earth",
+      "The soil is rich in minerals.",
+      "غیرشمارا"
+    ],
+    [
+      131,
+      "compensate",
+      "v",
+      "ˈkɒmpənseɪt",
+      "جبران یا غرامت دادن",
+      "make up for",
+      "The grant compensates for the loss.",
+      "compensate sb for"
+    ],
+    [
+      131,
+      "compensation",
+      "n",
+      "ˌkɒmpənˈseɪʃən",
+      "جبران یا غرامت",
+      "reimbursement",
+      "They received compensation for damage.",
+      "compensation for"
+    ],
+    [
+      131,
+      "compensatory",
+      "adj",
+      "ˌkɒmpənˈseɪtəri",
+      "جبرانی",
+      "offsetting",
+      "The scheme offers compensatory payments.",
+      "compensatory measures"
+    ],
+    [
+      131,
+      "leading",
+      "adj",
+      "ˈliːdɪŋ",
+      "پیشتاز یا برجسته",
+      "foremost",
+      "She is a leading expert.",
+      "leading role"
+    ],
+    [
+      131,
+      "announce",
+      "v",
+      "əˈnaʊns",
+      "اعلام کردن",
+      "declare",
+      "They announced the results.",
+      "announce that"
+    ],
+    [
+      131,
+      "announcement",
+      "n",
+      "əˈnaʊnsmənt",
+      "اطلاعیه",
+      "notice",
+      "We read the announcement.",
+      "make an announcement"
+    ],
+    [
+      131,
+      "cumulative",
+      "adj",
+      "ˈkjuːmjələtɪv",
+      "تجمعی",
+      "accumulating",
+      "The course has cumulative benefits.",
+      "cumulative effect"
+    ],
+    [
+      131,
+      "horror",
+      "n",
+      "ˈhɒrə",
+      "وحشت",
+      "terror",
+      "He stared in horror.",
+      "in horror"
+    ],
+    [
+      131,
+      "horrify",
+      "v",
+      "ˈhɒrɪfaɪ",
+      "وحشت‌زده کردن",
+      "terrify",
+      "The report horrified readers.",
+      "horrified حالت شخص"
+    ],
+    [
+      131,
+      "horrific",
+      "adj",
+      "hɒˈrɪfɪk",
+      "هولناک",
+      "appalling",
+      "The novel describes a horrific ordeal.",
+      "horrifying"
+    ],
+    [
+      131,
+      "suit",
+      "n",
+      "suːt",
+      "کت‌وشلوار یا دادخواست",
+      "legal action",
+      "The company filed a suit.",
+      "file suit against"
+    ],
+    [
+      131,
+      "overlap",
+      "v",
+      "ˌəʊvəˈlæp",
+      "همپوشانی داشتن",
+      "intersect",
+      "The two courses overlap.",
+      "overlap with"
+    ],
+    [
+      131,
+      "overlap",
+      "n",
+      "ˈəʊvəlæp",
+      "همپوشانی",
+      "intersection",
+      "There is an overlap between the topics.",
+      "تکیه اول"
+    ],
+    [
+      131,
+      "ceasefire",
+      "n",
+      "ˈsiːsfaɪə",
+      "آتش‌بس",
+      "truce",
+      "The parties agreed to a ceasefire.",
+      "ceasefire agreement"
+    ],
+    [
+      131,
+      "insult",
+      "v",
+      "ɪnˈsʌlt",
+      "توهین کردن",
+      "offend",
+      "Do not insult your opponent.",
+      "تکیه دوم"
+    ],
+    [
+      131,
+      "insult",
+      "n",
+      "ˈɪnsʌlt",
+      "توهین",
+      "offensive remark",
+      "She regarded it as an insult.",
+      "تکیه اول"
+    ],
+    [
+      131,
+      "shine",
+      "v",
+      "ʃaɪn",
+      "درخشیدن",
+      "glow",
+      "The stars shone brightly.",
+      "shine–shone؛ shined برای جلا دادن"
+    ],
+    [
+      131,
+      "shine",
+      "n",
+      "ʃaɪn",
+      "درخشش",
+      "gloss",
+      "The surface lost its shine.",
+      "a shine"
+    ],
+    [
+      131,
+      "mayor",
+      "n",
+      "meə",
+      "شهردار",
+      "municipal leader",
+      "The mayor opened the library.",
+      "mayoral"
+    ],
+    [
+      131,
+      "elaborate",
+      "v",
+      "ɪˈlæbəreɪt",
+      "به تفصیل شرح دادن",
+      "expand",
+      "Please elaborate on your point.",
+      "elaborate on"
+    ],
+    [
+      131,
+      "elaborate",
+      "adj",
+      "ɪˈlæbərət",
+      "پرداخته یا پیچیده",
+      "intricate",
+      "The manuscript has elaborate decoration.",
+      "پایان /rət/"
+    ],
+    [
+      131,
+      "scent",
+      "n",
+      "sent",
+      "رایحه یا بو",
+      "fragrance",
+      "The scent of roses filled the room.",
+      "scent of؛ sent هم‌آوا"
+    ],
+    [
+      131,
+      "poetry",
+      "n",
+      "ˈpəʊətri",
+      "شعر یا شاعری",
+      "verse",
+      "She enjoys classical poetry.",
+      "غیرشمارا؛ poem شمارا"
+    ],
+    [
+      131,
+      "poet",
+      "n",
+      "ˈpəʊɪt",
+      "شاعر",
+      "verse writer",
+      "The poet wrote about nature.",
+      "poetic"
+    ],
+    [
+      131,
+      "artefact",
+      "n",
+      "ˈɑːtɪfækt",
+      "اثر ساخته دست انسان",
+      "artifact",
+      "The museum preserves ancient artefacts.",
+      "artifact املای دیگر"
+    ]
+  ]
+}

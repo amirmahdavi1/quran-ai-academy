@@ -1,0 +1,864 @@
+{
+  "data": [
+    [
+      126,
+      "precede",
+      "v",
+      "prɪˈsiːd",
+      "پیش از چیزی آمدن",
+      "come before",
+      "A short introduction precedes the chapter.",
+      "precede sth؛ proceed ادامه دادن"
+    ],
+    [
+      126,
+      "precedent",
+      "n",
+      "ˈpresɪdənt",
+      "سابقه یا نمونه پیشین",
+      "prior example",
+      "The ruling set a precedent.",
+      "precedent for"
+    ],
+    [
+      126,
+      "legal",
+      "adj",
+      "ˈliːɡəl",
+      "قانونی یا حقوقی",
+      "lawful",
+      "Seek legal advice.",
+      "illegal متضاد"
+    ],
+    [
+      126,
+      "wire",
+      "v",
+      "waɪə",
+      "سیم‌کشی یا متصل کردن",
+      "connect electrically",
+      "The technician wired the device.",
+      "wire up"
+    ],
+    [
+      126,
+      "wire",
+      "n",
+      "waɪə",
+      "سیم",
+      "metal strand",
+      "The wire was insulated.",
+      "a wire"
+    ],
+    [
+      126,
+      "session",
+      "n",
+      "ˈseʃən",
+      "جلسه یا نشست",
+      "meeting",
+      "The revision session lasted an hour.",
+      "session on"
+    ],
+    [
+      126,
+      "ruin",
+      "v",
+      "ˈruːɪn",
+      "ویران کردن",
+      "destroy",
+      "Moisture can ruin the paper.",
+      "ruin a chance"
+    ],
+    [
+      126,
+      "ruin",
+      "n",
+      "ˈruːɪn",
+      "ویرانی یا خرابه",
+      "destruction",
+      "The castle lies in ruins.",
+      "in ruins"
+    ],
+    [
+      126,
+      "altruism",
+      "n",
+      "ˈæltruɪzəm",
+      "نوع‌دوستی",
+      "selflessness",
+      "Volunteering can express altruism.",
+      "altruistic"
+    ],
+    [
+      126,
+      "flexibility",
+      "n",
+      "ˌfleksəˈbɪləti",
+      "انعطاف‌پذیری",
+      "adaptability",
+      "The course offers flexibility.",
+      "flexibility in"
+    ],
+    [
+      126,
+      "flexible",
+      "adj",
+      "ˈfleksəbəl",
+      "انعطاف‌پذیر",
+      "adaptable",
+      "We need a flexible plan.",
+      "inflexible"
+    ],
+    [
+      126,
+      "wordy",
+      "adj",
+      "ˈwɜːdi",
+      "پرگویی یا پر از واژگان زائد",
+      "verbose",
+      "The introduction is too wordy.",
+      "wordiness"
+    ],
+    [
+      126,
+      "possess",
+      "v",
+      "pəˈzes",
+      "دارا بودن",
+      "own",
+      "The archive possesses rare documents.",
+      "مفعول مستقیم"
+    ],
+    [
+      126,
+      "possession",
+      "n",
+      "pəˈzeʃən",
+      "مالکیت یا دارایی",
+      "ownership",
+      "The book is in her possession.",
+      "in possession of"
+    ],
+    [
+      126,
+      "surplus",
+      "adj",
+      "ˈsɜːpləs",
+      "مازاد",
+      "excess",
+      "Surplus funds were saved.",
+      "پیش از اسم"
+    ],
+    [
+      126,
+      "surplus",
+      "n",
+      "ˈsɜːpləs",
+      "مازاد",
+      "excess amount",
+      "The budget showed a surplus.",
+      "surplus of"
+    ],
+    [
+      126,
+      "esteem",
+      "v",
+      "ɪˈstiːm",
+      "محترم شمردن",
+      "respect",
+      "She is esteemed for her scholarship.",
+      "esteem sb for"
+    ],
+    [
+      126,
+      "esteem",
+      "n",
+      "ɪˈstiːm",
+      "احترام",
+      "respect",
+      "Her colleagues hold her in high esteem.",
+      "self-esteem"
+    ],
+    [
+      126,
+      "wheat",
+      "n",
+      "wiːt",
+      "گندم",
+      "cereal crop",
+      "The farm grows wheat.",
+      "غیرشمارا"
+    ],
+    [
+      126,
+      "degenerate",
+      "v",
+      "dɪˈdʒenəreɪt",
+      "رو به زوال رفتن",
+      "deteriorate",
+      "The debate degenerated into insults.",
+      "degenerate into"
+    ],
+    [
+      126,
+      "degenerate",
+      "adj",
+      "dɪˈdʒenərət",
+      "منحط",
+      "debased",
+      "The critic condemned the degenerate practices.",
+      "پایان /rət/"
+    ],
+    [
+      126,
+      "degenerate",
+      "n",
+      "dɪˈdʒenərət",
+      "فرد منحط",
+      "depraved person",
+      "The fictional narrator calls him a degenerate.",
+      "توهین‌آمیز"
+    ],
+    [
+      126,
+      "parliament",
+      "n",
+      "ˈpɑːləmənt",
+      "مجلس یا پارلمان",
+      "legislature",
+      "Parliament debated the proposal.",
+      "حرف i بی‌صدا"
+    ],
+    [
+      126,
+      "chop",
+      "v",
+      "tʃɒp",
+      "خرد یا قطع کردن",
+      "cut",
+      "Chop the vegetables finely.",
+      "chop up"
+    ],
+    [
+      126,
+      "chop",
+      "n",
+      "tʃɒp",
+      "ضربه برشی یا تکه گوشت",
+      "cut",
+      "The chef prepared a lamb chop.",
+      "get the chop اخراج شدن"
+    ],
+    [
+      126,
+      "flour",
+      "n",
+      "ˈflaʊə",
+      "آرد",
+      "ground grain",
+      "Mix the flour with water.",
+      "flower هم‌آوا"
+    ],
+    [
+      126,
+      "treasure",
+      "v",
+      "ˈtreʒə",
+      "عزیز داشتن",
+      "cherish",
+      "She treasures the old letters.",
+      "treasure memories"
+    ],
+    [
+      126,
+      "treasure",
+      "n",
+      "ˈtreʒə",
+      "گنج یا گنجینه",
+      "valuables",
+      "The museum holds cultural treasures.",
+      "غیرشمارا برای گنج کلی"
+    ],
+    [
+      126,
+      "carrot",
+      "n",
+      "ˈkærət",
+      "هویج",
+      "root vegetable",
+      "Slice a carrot.",
+      "carrot and stick استعاری"
+    ],
+    [
+      126,
+      "march",
+      "v",
+      "mɑːtʃ",
+      "راهپیمایی کردن",
+      "walk in formation",
+      "The band marched through the square.",
+      "march towards"
+    ],
+    [
+      126,
+      "march",
+      "n",
+      "mɑːtʃ",
+      "راهپیمایی",
+      "procession",
+      "The march ended peacefully.",
+      "a march"
+    ],
+    [
+      126,
+      "March",
+      "proper n",
+      "mɑːtʃ",
+      "ماه مارس",
+      "third month",
+      "The course starts in March.",
+      "حرف اول بزرگ"
+    ],
+    [
+      127,
+      "steel",
+      "v",
+      "stiːl",
+      "آماده کردن ذهن برای دشواری",
+      "brace",
+      "She steeled herself for the interview.",
+      "steel oneself for"
+    ],
+    [
+      127,
+      "steel",
+      "n",
+      "stiːl",
+      "فولاد",
+      "iron alloy",
+      "The bridge is made of steel.",
+      "steal هم‌آوا"
+    ],
+    [
+      127,
+      "long-term",
+      "adj",
+      "ˌlɒŋ ˈtɜːm",
+      "بلندمدت",
+      "lasting",
+      "We need a long-term strategy.",
+      "پیش از اسم خط تیره"
+    ],
+    [
+      127,
+      "resist",
+      "v",
+      "rɪˈzɪst",
+      "مقاومت کردن",
+      "withstand",
+      "The material resists wear.",
+      "resist doing"
+    ],
+    [
+      127,
+      "resistance",
+      "n",
+      "rɪˈzɪstəns",
+      "مقاومت",
+      "opposition",
+      "The proposal met resistance.",
+      "resistance to"
+    ],
+    [
+      127,
+      "resistant",
+      "adj",
+      "rɪˈzɪstənt",
+      "مقاوم",
+      "impervious",
+      "The fabric is resistant to water.",
+      "resistant to"
+    ],
+    [
+      127,
+      "beneath",
+      "prep",
+      "bɪˈniːθ",
+      "در زیر",
+      "under",
+      "The key is beneath the book.",
+      "گروه اسمی پس از حرف اضافه"
+    ],
+    [
+      127,
+      "beneath",
+      "adv",
+      "bɪˈniːθ",
+      "در پایین",
+      "below",
+      "The valley lay beneath.",
+      "بدون متمم"
+    ],
+    [
+      127,
+      "hiccup",
+      "v",
+      "ˈhɪkʌp",
+      "سکسکه کردن",
+      "have hiccups",
+      "He hiccuped briefly.",
+      "hiccuped/hiccupped"
+    ],
+    [
+      127,
+      "hiccup",
+      "n",
+      "ˈhɪkʌp",
+      "سکسکه یا مشکل کوچک",
+      "minor setback",
+      "A technical hiccup delayed the lesson.",
+      "the hiccups"
+    ],
+    [
+      127,
+      "expire",
+      "v",
+      "ɪkˈspaɪə",
+      "منقضی شدن",
+      "run out",
+      "The licence expires tomorrow.",
+      "expiry"
+    ],
+    [
+      127,
+      "patient",
+      "n",
+      "ˈpeɪʃənt",
+      "بیمار",
+      "person receiving care",
+      "The patient asked a question.",
+      "شمارا"
+    ],
+    [
+      127,
+      "patient",
+      "adj",
+      "ˈpeɪʃənt",
+      "صبور",
+      "tolerant",
+      "Be patient with beginners.",
+      "patient with"
+    ],
+    [
+      127,
+      "welfare",
+      "n",
+      "ˈwelfeə",
+      "رفاه یا کمک رفاهی",
+      "well-being",
+      "The policy promotes student welfare.",
+      "on welfare"
+    ],
+    [
+      127,
+      "care",
+      "v",
+      "keə",
+      "اهمیت دادن یا مراقبت کردن",
+      "be concerned",
+      "She cares about accuracy.",
+      "care about؛ care for"
+    ],
+    [
+      127,
+      "care",
+      "n",
+      "keə",
+      "مراقبت یا توجه",
+      "attention",
+      "Handle the manuscript with care.",
+      "with care"
+    ],
+    [
+      127,
+      "careful",
+      "adj",
+      "ˈkeəfəl",
+      "دقیق یا محتاط",
+      "cautious",
+      "Make a careful comparison.",
+      "careful about"
+    ],
+    [
+      127,
+      "careless",
+      "adj",
+      "ˈkeələs",
+      "بی‌دقت",
+      "negligent",
+      "A careless error changed the meaning.",
+      "carelessness"
+    ],
+    [
+      127,
+      "grain",
+      "n",
+      "ɡreɪn",
+      "غله یا دانه یا مقدار اندک",
+      "kernel",
+      "There is a grain of truth in the claim.",
+      "a grain of"
+    ],
+    [
+      127,
+      "salt",
+      "v",
+      "sɔːlt",
+      "نمک زدن",
+      "season with salt",
+      "Salt the vegetables lightly.",
+      "salted"
+    ],
+    [
+      127,
+      "salt",
+      "n",
+      "sɔːlt",
+      "نمک",
+      "sodium chloride",
+      "Add a little salt.",
+      "غیرشمارا"
+    ],
+    [
+      127,
+      "salty",
+      "adj",
+      "ˈsɔːlti",
+      "شور",
+      "salt-flavoured",
+      "The soup tastes salty.",
+      "saltiness"
+    ],
+    [
+      127,
+      "entity",
+      "n",
+      "ˈentəti",
+      "موجودیت یا نهاد",
+      "distinct unit",
+      "The two departments form one entity.",
+      "legal entity"
+    ],
+    [
+      127,
+      "bid",
+      "v",
+      "bɪd",
+      "پیشنهاد قیمت دادن یا تلاش کردن",
+      "offer",
+      "They bid for the painting.",
+      "bid–bid–bid"
+    ],
+    [
+      127,
+      "bid",
+      "n",
+      "bɪd",
+      "پیشنهاد قیمت یا تلاش",
+      "offer",
+      "The highest bid won.",
+      "a bid for/to"
+    ],
+    [
+      127,
+      "squander",
+      "v",
+      "ˈskwɒndə",
+      "هدر دادن",
+      "waste",
+      "Do not squander your time.",
+      "squander sth on"
+    ],
+    [
+      127,
+      "comprehend",
+      "v",
+      "ˌkɒmprɪˈhend",
+      "درک کردن",
+      "understand",
+      "She comprehended the main argument.",
+      "comprehension"
+    ],
+    [
+      127,
+      "stern",
+      "adj",
+      "stɜːn",
+      "سختگیر یا جدی",
+      "strict",
+      "He gave a stern warning.",
+      "sternly"
+    ],
+    [
+      128,
+      "construct",
+      "v",
+      "kənˈstrʌkt",
+      "ساختن یا ایجاد کردن",
+      "build",
+      "Construct a clear argument.",
+      "تکیه دوم"
+    ],
+    [
+      128,
+      "construction",
+      "n",
+      "kənˈstrʌkʃən",
+      "ساخت‌وساز یا سازه",
+      "building",
+      "The library is under construction.",
+      "under construction"
+    ],
+    [
+      128,
+      "lessen",
+      "v",
+      "ˈlesən",
+      "کاهش دادن یا یافتن",
+      "reduce",
+      "Planning lessens uncertainty.",
+      "لازم و متعدی"
+    ],
+    [
+      128,
+      "press",
+      "v",
+      "pres",
+      "فشار دادن یا اتو کردن",
+      "push",
+      "Press the button once.",
+      "press for"
+    ],
+    [
+      128,
+      "press",
+      "n",
+      "pres",
+      "مطبوعات یا انتشارات یا فشار",
+      "media",
+      "The press reported the findings.",
+      "the press"
+    ],
+    [
+      128,
+      "career",
+      "n",
+      "kəˈrɪə",
+      "حرفه یا مسیر شغلی",
+      "profession",
+      "She began a career in teaching.",
+      "career in"
+    ],
+    [
+      128,
+      "autonomy",
+      "n",
+      "ɔːˈtɒnəmi",
+      "خودمختاری یا استقلال",
+      "independence",
+      "The course encourages learner autonomy.",
+      "autonomy of"
+    ],
+    [
+      128,
+      "autonomous",
+      "adj",
+      "ɔːˈtɒnəməs",
+      "مستقل یا خودمختار",
+      "independent",
+      "Students become autonomous learners.",
+      "autonomous region"
+    ],
+    [
+      128,
+      "decisive",
+      "adj",
+      "dɪˈsaɪsɪv",
+      "قاطع یا تعیین‌کننده",
+      "determining",
+      "The evidence played a decisive role.",
+      "decisive factor"
+    ],
+    [
+      128,
+      "peace",
+      "n",
+      "piːs",
+      "صلح یا آرامش",
+      "tranquillity",
+      "The room offers peace and quiet.",
+      "peace with"
+    ],
+    [
+      128,
+      "peaceful",
+      "adj",
+      "ˈpiːsfəl",
+      "آرام یا مسالمت‌آمیز",
+      "calm",
+      "It was a peaceful afternoon.",
+      "peacefully"
+    ],
+    [
+      128,
+      "synchronize",
+      "v",
+      "ˈsɪŋkrənaɪz",
+      "همگام کردن یا شدن",
+      "coordinate",
+      "Synchronize the two files.",
+      "synchronise بریتانیایی"
+    ],
+    [
+      128,
+      "erode",
+      "v",
+      "ɪˈrəʊd",
+      "فرسودن یا کاهش تدریجی دادن",
+      "wear away",
+      "Repeated errors erode confidence.",
+      "erode trust"
+    ],
+    [
+      128,
+      "erosion",
+      "n",
+      "ɪˈrəʊʒən",
+      "فرسایش",
+      "wearing away",
+      "Trees reduce soil erosion.",
+      "erosion of"
+    ],
+    [
+      128,
+      "amenity",
+      "n",
+      "əˈmiːnəti",
+      "امکان رفاهی",
+      "facility",
+      "The hotel offers modern amenities.",
+      "اغلب جمع"
+    ],
+    [
+      128,
+      "drama",
+      "n",
+      "ˈdrɑːmə",
+      "نمایش یا رویداد پرتنش",
+      "play",
+      "She studies modern drama.",
+      "drama غیرشمارا برای ژانر"
+    ],
+    [
+      128,
+      "dramatic",
+      "adj",
+      "drəˈmætɪk",
+      "چشمگیر یا نمایشی",
+      "striking",
+      "The report shows a dramatic change.",
+      "dramatically"
+    ],
+    [
+      128,
+      "dramatically",
+      "adv",
+      "drəˈmætɪkli",
+      "به‌طور چشمگیر",
+      "sharply",
+      "Costs fell dramatically.",
+      "قید"
+    ],
+    [
+      128,
+      "traffic",
+      "n",
+      "ˈtræfɪk",
+      "ترافیک یا عبور و مرور",
+      "vehicle flow",
+      "Traffic was heavy this morning.",
+      "غیرشمارا"
+    ],
+    [
+      128,
+      "aggregate",
+      "v",
+      "ˈæɡrɪɡeɪt",
+      "جمع کردن یا شدن",
+      "combine",
+      "Aggregate the results by category.",
+      "پایان /ɡeɪt/"
+    ],
+    [
+      128,
+      "aggregate",
+      "adj",
+      "ˈæɡrɪɡət",
+      "کلی یا تجمیع‌شده",
+      "total",
+      "Compare the aggregate scores.",
+      "پایان /ɡət/"
+    ],
+    [
+      128,
+      "aggregate",
+      "n",
+      "ˈæɡrɪɡət",
+      "مجموع",
+      "total",
+      "In the aggregate the results improved.",
+      "in the aggregate"
+    ],
+    [
+      128,
+      "fundamental",
+      "adj",
+      "ˌfʌndəˈmentəl",
+      "بنیادی",
+      "basic",
+      "This is a fundamental principle.",
+      "fundamental to"
+    ],
+    [
+      128,
+      "gesture",
+      "v",
+      "ˈdʒestʃə",
+      "با حرکت اشاره کردن",
+      "signal",
+      "She gestured towards the door.",
+      "gesture towards"
+    ],
+    [
+      128,
+      "gesture",
+      "n",
+      "ˈdʒestʃə",
+      "حرکت یا اشاره یا اقدام نمادین",
+      "sign",
+      "The gift was a kind gesture.",
+      "make a gesture"
+    ],
+    [
+      128,
+      "pillow",
+      "n",
+      "ˈpɪləʊ",
+      "بالش",
+      "head cushion",
+      "She placed the pillow on the bed.",
+      "شمارا"
+    ]
+  ]
+}
