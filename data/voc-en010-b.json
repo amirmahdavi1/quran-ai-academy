@@ -1,0 +1,754 @@
+{
+  "data": [
+    [
+      104,
+      "tissue",
+      "n",
+      "ˈtɪʃuː",
+      "دستمال کاغذی یا بافت",
+      "paper handkerchief",
+      "She handed me a tissue.",
+      "body tissue"
+    ],
+    [
+      104,
+      "anticipate",
+      "v",
+      "ænˈtɪsɪpeɪt",
+      "پیش‌بینی یا انتظار داشتن",
+      "expect",
+      "We anticipate further changes.",
+      "anticipate doing"
+    ],
+    [
+      104,
+      "anticipation",
+      "n",
+      "ænˌtɪsɪˈpeɪʃən",
+      "انتظار یا پیش‌بینی",
+      "expectation",
+      "They prepared in anticipation of rain.",
+      "in anticipation of"
+    ],
+    [
+      104,
+      "forego",
+      "v",
+      "fɔːˈɡəʊ",
+      "صرف‌نظر کردن",
+      "go without",
+      "She decided to forgo dessert.",
+      "forgo املای رایج؛ forego همچنین پیش رفتن"
+    ],
+    [
+      104,
+      "point",
+      "v",
+      "pɔɪnt",
+      "اشاره یا نشانه‌گیری کردن",
+      "indicate",
+      "He pointed to the map.",
+      "point at/to"
+    ],
+    [
+      104,
+      "point",
+      "n",
+      "pɔɪnt",
+      "نقطه یا نکته یا هدف",
+      "purpose",
+      "What is the main point?",
+      "point of doing"
+    ],
+    [
+      104,
+      "pointless",
+      "adj",
+      "ˈpɔɪntləs",
+      "بیهوده",
+      "futile",
+      "The argument seemed pointless.",
+      "pointless to do/doing"
+    ],
+    [
+      104,
+      "currency",
+      "n",
+      "ˈkʌrənsi",
+      "ارز یا رواج",
+      "money",
+      "The shop accepts local currency.",
+      "gain currency"
+    ],
+    [
+      104,
+      "wind",
+      "v",
+      "waɪnd",
+      "پیچاندن یا کوک کردن",
+      "twist",
+      "Wind the thread around the spool.",
+      "wind–wound–wound"
+    ],
+    [
+      104,
+      "wind",
+      "n",
+      "wɪnd",
+      "باد",
+      "moving air",
+      "The wind shook the branches.",
+      "تلفظ با فعل متفاوت است"
+    ],
+    [
+      104,
+      "sword",
+      "n",
+      "sɔːd",
+      "شمشیر",
+      "blade",
+      "The museum displays an ancient sword.",
+      "w بی‌صدا"
+    ],
+    [
+      104,
+      "incline",
+      "v",
+      "ɪnˈklaɪn",
+      "متمایل کردن یا شیب دادن",
+      "lean",
+      "I incline to that view.",
+      "incline to/towards"
+    ],
+    [
+      104,
+      "incline",
+      "n",
+      "ˈɪnklaɪn",
+      "شیب",
+      "slope",
+      "We walked up a gentle incline.",
+      "تکیه اول"
+    ],
+    [
+      104,
+      "inclination",
+      "n",
+      "ˌɪnklɪˈneɪʃən",
+      "تمایل یا شیب",
+      "tendency",
+      "She has an inclination to write.",
+      "inclination to do"
+    ],
+    [
+      104,
+      "coal",
+      "n",
+      "kəʊl",
+      "زغال‌سنگ",
+      "solid fossil fuel",
+      "The furnace once used coal.",
+      "غیرشمارا"
+    ],
+    [
+      104,
+      "offend",
+      "v",
+      "əˈfend",
+      "رنجاندن یا مرتکب جرم شدن",
+      "insult",
+      "The remark offended her.",
+      "offended by"
+    ],
+    [
+      104,
+      "offence",
+      "n",
+      "əˈfens",
+      "توهین یا جرم",
+      "violation",
+      "He took offence at the comment.",
+      "take offence؛ offense آمریکایی"
+    ],
+    [
+      104,
+      "bottle",
+      "n",
+      "ˈbɒtəl",
+      "بطری",
+      "container",
+      "Fill the bottle with water.",
+      "a bottle of"
+    ],
+    [
+      104,
+      "handle",
+      "v",
+      "ˈhændəl",
+      "رسیدگی یا مدیریت کردن",
+      "deal with",
+      "She handled the problem calmly.",
+      "handle pressure"
+    ],
+    [
+      104,
+      "handle",
+      "n",
+      "ˈhændəl",
+      "دسته یا دستگیره",
+      "grip",
+      "The door handle is loose.",
+      "handle of"
+    ],
+    [
+      104,
+      "replicate",
+      "v",
+      "ˈreplɪkeɪt",
+      "تکرار یا تکثیر کردن",
+      "reproduce",
+      "Researchers replicated the result.",
+      "replicate an experiment"
+    ],
+    [
+      104,
+      "bury",
+      "v",
+      "ˈberi",
+      "دفن کردن",
+      "inter",
+      "The dog buried its toy.",
+      "تلفظ شبیه berry"
+    ],
+    [
+      104,
+      "rotate",
+      "v",
+      "rəʊˈteɪt",
+      "چرخیدن یا چرخاندن",
+      "turn",
+      "Rotate the image clockwise.",
+      "rotation اسم"
+    ],
+    [
+      105,
+      "aesthetic",
+      "n",
+      "iːsˈθetɪk",
+      "سبک یا اصول زیبایی‌شناختی",
+      "artistic style",
+      "The building has a minimalist aesthetic.",
+      "aesthetics نام حوزه زیبایی‌شناسی"
+    ],
+    [
+      105,
+      "aesthetic",
+      "adj",
+      "iːsˈθetɪk",
+      "زیبایی‌شناختی",
+      "artistic",
+      "The design has aesthetic value.",
+      "esthetic املای آمریکایی"
+    ],
+    [
+      105,
+      "conference",
+      "n",
+      "ˈkɒnfərəns",
+      "همایش یا کنفرانس",
+      "meeting",
+      "She presented at a conference.",
+      "conference on"
+    ],
+    [
+      105,
+      "familiar",
+      "adj",
+      "fəˈmɪliə",
+      "آشنا",
+      "recognizable",
+      "The expression seems familiar.",
+      "familiar with sth؛ familiar to sb"
+    ],
+    [
+      105,
+      "manifest",
+      "v",
+      "ˈmænɪfest",
+      "آشکار کردن یا شدن",
+      "display",
+      "The changes manifest themselves gradually.",
+      "manifest itself"
+    ],
+    [
+      105,
+      "manifest",
+      "adj",
+      "ˈmænɪfest",
+      "آشکار",
+      "evident",
+      "The error was manifest.",
+      "رسمی"
+    ],
+    [
+      105,
+      "manifest",
+      "n",
+      "ˈmænɪfest",
+      "فهرست محموله یا مسافران",
+      "inventory",
+      "Check the passenger manifest.",
+      "manifesto بیانیه سیاسی"
+    ],
+    [
+      105,
+      "manifestation",
+      "n",
+      "ˌmænɪfeˈsteɪʃən",
+      "تجلی یا نمود",
+      "expression",
+      "The artwork is a manifestation of grief.",
+      "manifestation of"
+    ],
+    [
+      105,
+      "tendency",
+      "n",
+      "ˈtendənsi",
+      "گرایش یا تمایل",
+      "inclination",
+      "He has a tendency to overthink.",
+      "tendency to do"
+    ],
+    [
+      105,
+      "carpet",
+      "v",
+      "ˈkɑːpɪt",
+      "فرش کردن یا پوشاندن",
+      "cover",
+      "They carpeted the room.",
+      "carpeted with"
+    ],
+    [
+      105,
+      "carpet",
+      "n",
+      "ˈkɑːpɪt",
+      "فرش",
+      "floor covering",
+      "The carpet needs cleaning.",
+      "a carpet of flowers"
+    ],
+    [
+      105,
+      "moreover",
+      "adv",
+      "mɔːrˈəʊvə",
+      "علاوه بر این",
+      "furthermore",
+      "The method is simple; moreover, it is cheap.",
+      "رابط افزایشی"
+    ],
+    [
+      105,
+      "shoplift",
+      "v",
+      "ˈʃɒplɪft",
+      "دزدی از فروشگاه",
+      "steal from a shop",
+      "The character tried to shoplift.",
+      "shoplifter شخص"
+    ],
+    [
+      105,
+      "shoplifting",
+      "n",
+      "ˈʃɒplɪftɪŋ",
+      "دزدی از فروشگاه",
+      "retail theft",
+      "The store aims to prevent shoplifting.",
+      "غیرشمارا"
+    ],
+    [
+      105,
+      "revenue",
+      "n",
+      "ˈrevənjuː",
+      "درآمد",
+      "income",
+      "The museum earns revenue from tickets.",
+      "revenue ≠ profit"
+    ],
+    [
+      105,
+      "compose",
+      "v",
+      "kəmˈpəʊz",
+      "تشکیل دادن یا آهنگ ساختن",
+      "create",
+      "She composed a short poem.",
+      "be composed of"
+    ],
+    [
+      105,
+      "composition",
+      "n",
+      "ˌkɒmpəˈzɪʃən",
+      "ترکیب یا اثر نوشتاری و هنری",
+      "makeup",
+      "The study examines the composition of soil.",
+      "composition of"
+    ],
+    [
+      105,
+      "prophet",
+      "n",
+      "ˈprɒfɪt",
+      "پیامبر یا پیشگو",
+      "messenger",
+      "The text discusses the role of a prophet.",
+      "prophet و profit هم‌آوا"
+    ],
+    [
+      105,
+      "land",
+      "v",
+      "lænd",
+      "فرود آمدن",
+      "touch down",
+      "The plane landed safely.",
+      "land at/in"
+    ],
+    [
+      105,
+      "land",
+      "n",
+      "lænd",
+      "زمین یا خشکی",
+      "ground",
+      "The family owns some land.",
+      "on land"
+    ],
+    [
+      105,
+      "abolish",
+      "v",
+      "əˈbɒlɪʃ",
+      "لغو یا برچیدن",
+      "eliminate",
+      "The institution abolished the old rule.",
+      "abolish a system"
+    ],
+    [
+      105,
+      "board",
+      "v",
+      "bɔːd",
+      "سوار شدن",
+      "get on",
+      "Passengers boarded the train.",
+      "board sth بدون on"
+    ],
+    [
+      105,
+      "board",
+      "n",
+      "bɔːd",
+      "تخته یا تابلو یا هیئت",
+      "panel",
+      "The board approved the budget.",
+      "board of directors"
+    ],
+    [
+      105,
+      "noticeboard",
+      "n",
+      "ˈnəʊtɪsbɔːd",
+      "تابلوی اعلانات",
+      "bulletin board",
+      "The notice is on the noticeboard.",
+      "bulletin board آمریکایی"
+    ],
+    [
+      105,
+      "scarce",
+      "adj",
+      "skeəs",
+      "کمیاب",
+      "rare",
+      "Water was scarce.",
+      "scarcity اسم"
+    ],
+    [
+      105,
+      "scarce",
+      "adv",
+      "skeəs",
+      "به‌سختی یا به ندرت",
+      "scarcely",
+      "He could scarce believe the news.",
+      "کاربرد ادبی؛ scarcely رایج‌تر"
+    ],
+    [
+      106,
+      "erratic",
+      "adj",
+      "ɪˈrætɪk",
+      "نامنظم یا غیرقابل پیش‌بینی",
+      "irregular",
+      "The signal became erratic.",
+      "erratic behaviour"
+    ],
+    [
+      106,
+      "make up",
+      "phrasal v",
+      "meɪk ʌp",
+      "تشکیل دادن یا از خود ساختن",
+      "constitute",
+      "These chapters make up the course.",
+      "make up a story"
+    ],
+    [
+      106,
+      "make-up",
+      "n",
+      "ˈmeɪkʌp",
+      "آرایش یا ترکیب",
+      "composition",
+      "The team changed its make-up.",
+      "makeup آمریکایی"
+    ],
+    [
+      106,
+      "pepper",
+      "n",
+      "ˈpepə",
+      "فلفل",
+      "spice",
+      "Add a pinch of pepper.",
+      "black pepper غیرشمارا"
+    ],
+    [
+      106,
+      "anxiety",
+      "n",
+      "æŋˈzaɪəti",
+      "اضطراب یا نگرانی",
+      "worry",
+      "Uncertainty caused anxiety.",
+      "anxiety about"
+    ],
+    [
+      106,
+      "anxious",
+      "adj",
+      "ˈæŋkʃəs",
+      "نگران یا مشتاق",
+      "worried",
+      "She was anxious about the exam.",
+      "anxious to do مشتاق"
+    ],
+    [
+      106,
+      "garden",
+      "v",
+      "ˈɡɑːdən",
+      "باغبانی کردن",
+      "cultivate plants",
+      "He likes to garden.",
+      "gardening اسم"
+    ],
+    [
+      106,
+      "garden",
+      "n",
+      "ˈɡɑːdən",
+      "باغ یا باغچه",
+      "plot",
+      "Flowers grew in the garden.",
+      "garden بریتانیایی"
+    ],
+    [
+      106,
+      "prospect",
+      "v",
+      "prəˈspekt",
+      "اکتشاف یا جستجو کردن",
+      "search",
+      "They prospected for minerals.",
+      "prospect for؛ تکیه دوم"
+    ],
+    [
+      106,
+      "prospect",
+      "n",
+      "ˈprɒspekt",
+      "چشم‌انداز یا احتمال",
+      "possibility",
+      "The prospect of success encouraged her.",
+      "prospect of؛ تکیه اول"
+    ],
+    [
+      106,
+      "eminent",
+      "adj",
+      "ˈemɪnənt",
+      "برجسته یا نامدار",
+      "distinguished",
+      "An eminent scholar attended.",
+      "imminent قریب‌الوقوع"
+    ],
+    [
+      106,
+      "ignore",
+      "v",
+      "ɪɡˈnɔː",
+      "نادیده گرفتن",
+      "disregard",
+      "Do not ignore the evidence.",
+      "ignore sth"
+    ],
+    [
+      106,
+      "ignorance",
+      "n",
+      "ˈɪɡnərəns",
+      "جهل یا بی‌اطلاعی",
+      "lack of knowledge",
+      "He admitted his ignorance of the subject.",
+      "ignorance of"
+    ],
+    [
+      106,
+      "component",
+      "n",
+      "kəmˈpəʊnənt",
+      "جزء یا مؤلفه",
+      "element",
+      "Each component has a function.",
+      "component of"
+    ],
+    [
+      106,
+      "component",
+      "adj",
+      "kəmˈpəʊnənt",
+      "تشکیل‌دهنده",
+      "constituent",
+      "Separate the component parts.",
+      "component parts"
+    ],
+    [
+      106,
+      "nurse",
+      "v",
+      "nɜːs",
+      "پرستاری کردن",
+      "care for",
+      "She nursed the injured bird.",
+      "nurse sb"
+    ],
+    [
+      106,
+      "nurse",
+      "n",
+      "nɜːs",
+      "پرستار",
+      "care professional",
+      "A nurse assisted the patient.",
+      "nursing حرفه"
+    ],
+    [
+      106,
+      "distribute",
+      "v",
+      "dɪˈstrɪbjuːt",
+      "توزیع کردن",
+      "allocate",
+      "Distribute the copies among students.",
+      "distribute among/to"
+    ],
+    [
+      106,
+      "environment",
+      "n",
+      "ɪnˈvaɪrənmənt",
+      "محیط",
+      "surroundings",
+      "Create a quiet study environment.",
+      "the environment محیط زیست"
+    ],
+    [
+      106,
+      "environmental",
+      "adj",
+      "ɪnˌvaɪrənˈmentəl",
+      "محیطی یا زیست‌محیطی",
+      "ecological",
+      "The project has environmental benefits.",
+      "environmental impact"
+    ],
+    [
+      106,
+      "justice",
+      "n",
+      "ˈdʒʌstɪs",
+      "عدالت یا دادگستری",
+      "fairness",
+      "The policy aims to promote justice.",
+      "bring to justice"
+    ],
+    [
+      106,
+      "controversy",
+      "n",
+      "ˈkɒntrəvɜːsi",
+      "جنجال یا اختلاف نظر عمومی",
+      "dispute",
+      "The proposal caused controversy.",
+      "controversy over"
+    ],
+    [
+      106,
+      "controversial",
+      "adj",
+      "ˌkɒntrəˈvɜːʃəl",
+      "بحث‌برانگیز",
+      "contentious",
+      "It was a controversial decision.",
+      "controversy اسم"
+    ],
+    [
+      106,
+      "illustrate",
+      "v",
+      "ˈɪləstreɪt",
+      "با مثال روشن کردن یا تصویرسازی کردن",
+      "exemplify",
+      "This example illustrates the rule.",
+      "illustrate with"
+    ],
+    [
+      106,
+      "brilliant",
+      "adj",
+      "ˈbrɪliənt",
+      "درخشان یا عالی",
+      "excellent",
+      "She offered a brilliant idea.",
+      "brilliant light"
+    ],
+    [
+      106,
+      "dictate",
+      "v",
+      "dɪkˈteɪt",
+      "دیکته یا تحمیل و تعیین کردن",
+      "prescribe",
+      "Circumstances dictate the choice.",
+      "dictate terms"
+    ]
+  ]
+}
