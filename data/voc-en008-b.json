@@ -1,0 +1,694 @@
+{
+  "data": [
+    [
+      82,
+      "scrap",
+      "v",
+      "skræp",
+      "کنار گذاشتن یا اوراق کردن",
+      "discard",
+      "They scrapped the old plan.",
+      "scrap a project"
+    ],
+    [
+      82,
+      "scrap",
+      "n",
+      "skræp",
+      "تکه یا ضایعات یا دعوا",
+      "fragment",
+      "Write on a scrap of paper.",
+      "scrap metal"
+    ],
+    [
+      82,
+      "mitigate",
+      "v",
+      "ˈmɪtɪɡeɪt",
+      "کاهش دادن شدت",
+      "alleviate",
+      "Trees mitigate the effects of heat.",
+      "mitigate risk"
+    ],
+    [
+      82,
+      "disperse",
+      "v",
+      "dɪˈspɜːs",
+      "پراکنده کردن یا شدن",
+      "scatter",
+      "The clouds dispersed.",
+      "لازم و متعدی"
+    ],
+    [
+      82,
+      "abide",
+      "v",
+      "əˈbaɪd",
+      "تحمل کردن یا پایبند بودن",
+      "tolerate",
+      "We must abide by the rules.",
+      "abide by؛ cannot abide"
+    ],
+    [
+      82,
+      "gratitude",
+      "n",
+      "ˈɡrætɪtjuːd",
+      "سپاسگزاری",
+      "thankfulness",
+      "She expressed gratitude for the help.",
+      "gratitude to sb for sth"
+    ],
+    [
+      82,
+      "scold",
+      "v",
+      "skəʊld",
+      "سرزنش کردن",
+      "rebuke",
+      "He scolded the child for lying.",
+      "scold sb for doing"
+    ],
+    [
+      82,
+      "defy",
+      "v",
+      "dɪˈfaɪ",
+      "سرپیچی کردن یا به چالش کشیدن",
+      "disobey",
+      "They defied the order.",
+      "defy expectations"
+    ],
+    [
+      82,
+      "superficial",
+      "adj",
+      "ˌsuːpəˈfɪʃəl",
+      "سطحی",
+      "shallow",
+      "The review was superficial.",
+      "متضاد thorough"
+    ],
+    [
+      82,
+      "veracity",
+      "n",
+      "vəˈræsəti",
+      "درستی یا راستگویی",
+      "truthfulness",
+      "Check the veracity of the claim.",
+      "veracity of"
+    ],
+    [
+      82,
+      "bear",
+      "v",
+      "beə",
+      "تحمل کردن یا بر عهده گرفتن",
+      "endure",
+      "The company bears the cost.",
+      "bear–bore–borne؛ bear in mind"
+    ],
+    [
+      82,
+      "bear",
+      "n",
+      "beə",
+      "خرس",
+      "large mammal",
+      "A bear crossed the clearing.",
+      "bear اسم جانور"
+    ],
+    [
+      82,
+      "unbearable",
+      "adj",
+      "ʌnˈbeərəbəl",
+      "تحمل‌ناپذیر",
+      "intolerable",
+      "The noise became unbearable.",
+      "un- نفی"
+    ],
+    [
+      82,
+      "equivalent",
+      "adj",
+      "ɪˈkwɪvələnt",
+      "هم‌ارز",
+      "equal in value",
+      "The two amounts are equivalent.",
+      "equivalent to"
+    ],
+    [
+      82,
+      "equivalent",
+      "n",
+      "ɪˈkwɪvələnt",
+      "معادل",
+      "counterpart",
+      "Find the Arabic equivalent.",
+      "equivalent of"
+    ],
+    [
+      82,
+      "equivalence",
+      "n",
+      "ɪˈkwɪvələns",
+      "هم‌ارزی",
+      "equality",
+      "The study examines semantic equivalence.",
+      "equivalence between"
+    ],
+    [
+      82,
+      "myth",
+      "n",
+      "mɪθ",
+      "اسطوره یا باور نادرست",
+      "legend",
+      "The book examines ancient myths.",
+      "myth that"
+    ],
+    [
+      82,
+      "mythology",
+      "n",
+      "mɪˈθɒlədʒi",
+      "اساطیر یا اسطوره‌شناسی",
+      "body of myths",
+      "She studies Greek mythology.",
+      "mythological صفت"
+    ],
+    [
+      82,
+      "ascribe",
+      "v",
+      "əˈskraɪb",
+      "نسبت دادن",
+      "attribute",
+      "They ascribed the change to practice.",
+      "ascribe A to B"
+    ],
+    [
+      82,
+      "deficient",
+      "adj",
+      "dɪˈfɪʃənt",
+      "ناقص یا دارای کمبود",
+      "lacking",
+      "The report is deficient in detail.",
+      "deficient in"
+    ],
+    [
+      82,
+      "agriculture",
+      "n",
+      "ˈæɡrɪkʌltʃə",
+      "کشاورزی",
+      "farming",
+      "The region depends on agriculture.",
+      "agricultural صفت"
+    ],
+    [
+      82,
+      "essay",
+      "n",
+      "ˈeseɪ",
+      "مقاله یا انشا",
+      "composition",
+      "Write an essay on the topic.",
+      "essay on"
+    ],
+    [
+      83,
+      "capture",
+      "v",
+      "ˈkæptʃə",
+      "گرفتن یا ثبت کردن",
+      "seize",
+      "The camera captured the image.",
+      "capture attention"
+    ],
+    [
+      83,
+      "capture",
+      "n",
+      "ˈkæptʃə",
+      "گرفتن یا دستگیری",
+      "seizure",
+      "The story describes the capture.",
+      "capture of"
+    ],
+    [
+      83,
+      "profound",
+      "adj",
+      "prəˈfaʊnd",
+      "عمیق یا ژرف",
+      "deep",
+      "The book had a profound effect.",
+      "profound impact"
+    ],
+    [
+      83,
+      "vain",
+      "adj",
+      "veɪn",
+      "بیهوده یا خودپسند",
+      "futile",
+      "They made a vain attempt.",
+      "in vain بیهوده"
+    ],
+    [
+      83,
+      "specify",
+      "v",
+      "ˈspesɪfaɪ",
+      "مشخص کردن",
+      "state precisely",
+      "Specify the required format.",
+      "specify that"
+    ],
+    [
+      83,
+      "specification",
+      "n",
+      "ˌspesɪfɪˈkeɪʃən",
+      "مشخصات یا تعیین دقیق",
+      "requirement",
+      "Check the technical specifications.",
+      "to specification"
+    ],
+    [
+      83,
+      "provocative",
+      "adj",
+      "prəˈvɒkətɪv",
+      "تحریک‌کننده یا برانگیزاننده",
+      "inciting",
+      "The essay raises provocative questions.",
+      "provocative remark"
+    ],
+    [
+      83,
+      "meticulous",
+      "adj",
+      "məˈtɪkjələs",
+      "بسیار دقیق",
+      "painstaking",
+      "She kept meticulous records.",
+      "meticulous attention to detail"
+    ],
+    [
+      83,
+      "superstition",
+      "n",
+      "ˌsuːpəˈstɪʃən",
+      "خرافه",
+      "irrational belief",
+      "The custom arose from superstition.",
+      "superstitious صفت"
+    ],
+    [
+      83,
+      "superstitious",
+      "adj",
+      "ˌsuːpəˈstɪʃəs",
+      "خرافاتی",
+      "guided by superstition",
+      "He is superstitious about numbers.",
+      "superstitious about"
+    ],
+    [
+      83,
+      "degrade",
+      "v",
+      "dɪˈɡreɪd",
+      "تنزل دادن یا تخریب کردن",
+      "deteriorate",
+      "Heat can degrade the material.",
+      "degradation اسم"
+    ],
+    [
+      83,
+      "mundane",
+      "adj",
+      "mʌnˈdeɪn",
+      "روزمره یا کسل‌کننده",
+      "ordinary",
+      "She completed mundane tasks.",
+      "معنای دنیوی نیز"
+    ],
+    [
+      83,
+      "pessimist",
+      "n",
+      "ˈpesɪmɪst",
+      "بدبین",
+      "negative thinker",
+      "A pessimist expects setbacks.",
+      "optimist متضاد"
+    ],
+    [
+      83,
+      "pessimistic",
+      "adj",
+      "ˌpesɪˈmɪstɪk",
+      "بدبینانه",
+      "gloomy",
+      "He is pessimistic about the outcome.",
+      "pessimistic about"
+    ],
+    [
+      83,
+      "denote",
+      "v",
+      "dɪˈnəʊt",
+      "دلالت کردن",
+      "signify",
+      "The symbol denotes a pause.",
+      "denote در برابر connote"
+    ],
+    [
+      83,
+      "probe",
+      "v",
+      "prəʊb",
+      "کاوش یا بررسی کردن",
+      "investigate",
+      "They probed the inconsistency.",
+      "probe into"
+    ],
+    [
+      83,
+      "probe",
+      "n",
+      "prəʊb",
+      "کاوش یا ابزار کاوش",
+      "investigation",
+      "The probe found no errors.",
+      "space probe کاوشگر"
+    ],
+    [
+      83,
+      "violate",
+      "v",
+      "ˈvaɪəleɪt",
+      "نقض یا بی‌حرمت کردن",
+      "breach",
+      "Do not violate the rules.",
+      "violation اسم"
+    ],
+    [
+      83,
+      "revise",
+      "v",
+      "rɪˈvaɪz",
+      "بازنگری یا مرور کردن",
+      "amend",
+      "Revise the draft before submission.",
+      "revise for an exam بریتانیایی"
+    ],
+    [
+      83,
+      "revision",
+      "n",
+      "rɪˈvɪʒən",
+      "بازنگری یا مرور",
+      "review",
+      "The chapter needs revision.",
+      "revision of"
+    ],
+    [
+      83,
+      "betray",
+      "v",
+      "bɪˈtreɪ",
+      "خیانت کردن یا فاش کردن",
+      "be disloyal to",
+      "He betrayed their trust.",
+      "betray a secret"
+    ],
+    [
+      83,
+      "betrayal",
+      "n",
+      "bɪˈtreɪəl",
+      "خیانت",
+      "disloyalty",
+      "She felt a sense of betrayal.",
+      "betrayal of"
+    ],
+    [
+      83,
+      "party",
+      "v",
+      "ˈpɑːti",
+      "جشن گرفتن یا خوشگذرانی کردن",
+      "celebrate",
+      "They partied after the exam.",
+      "غیررسمی"
+    ],
+    [
+      83,
+      "party",
+      "n",
+      "ˈpɑːti",
+      "جشن یا حزب یا طرف قرارداد",
+      "group",
+      "Both parties signed the agreement.",
+      "party to an agreement"
+    ],
+    [
+      84,
+      "lie down",
+      "v",
+      "laɪ daʊn",
+      "دراز کشیدن",
+      "recline",
+      "I need to lie down.",
+      "lie–lay–lain"
+    ],
+    [
+      84,
+      "lie-down",
+      "n",
+      "ˈlaɪ daʊn",
+      "استراحت کوتاه",
+      "rest",
+      "She had a lie-down.",
+      "اسم با خط تیره رایج"
+    ],
+    [
+      84,
+      "grumpy",
+      "adj",
+      "ˈɡrʌmpi",
+      "بدخلق",
+      "irritable",
+      "He gets grumpy when tired.",
+      "grumpier"
+    ],
+    [
+      84,
+      "equivocal",
+      "adj",
+      "ɪˈkwɪvəkəl",
+      "مبهم یا دوپهلو",
+      "ambiguous",
+      "The answer was equivocal.",
+      "unequivocal متضاد"
+    ],
+    [
+      84,
+      "forte",
+      "n",
+      "ˈfɔːteɪ",
+      "نقطه قوت یا تخصص",
+      "strength",
+      "Translation is her forte.",
+      "تلفظ /fɔːt/ نیز پذیرفته"
+    ],
+    [
+      84,
+      "sketchy",
+      "adj",
+      "ˈsketʃi",
+      "فاقد جزئیات یا مشکوک",
+      "incomplete",
+      "The details remain sketchy.",
+      "غیررسمی: مشکوک"
+    ],
+    [
+      84,
+      "anonymous",
+      "adj",
+      "əˈnɒnɪməs",
+      "ناشناس",
+      "unnamed",
+      "An anonymous donor helped.",
+      "anonymity اسم"
+    ],
+    [
+      84,
+      "regard",
+      "v",
+      "rɪˈɡɑːd",
+      "تلقی کردن یا نگریستن",
+      "consider",
+      "They regard it as reliable.",
+      "regard A as B"
+    ],
+    [
+      84,
+      "regard",
+      "n",
+      "rɪˈɡɑːd",
+      "احترام یا توجه",
+      "esteem",
+      "She has high regard for him.",
+      "with regard to"
+    ],
+    [
+      84,
+      "regardless",
+      "adv",
+      "rɪˈɡɑːdləs",
+      "صرف‌نظر از",
+      "irrespective",
+      "We continued regardless of the delay.",
+      "regardless of"
+    ],
+    [
+      84,
+      "deflect",
+      "v",
+      "dɪˈflekt",
+      "منحرف کردن یا شدن",
+      "divert",
+      "The shield deflects light.",
+      "deflect attention from"
+    ],
+    [
+      84,
+      "estimate",
+      "v",
+      "ˈestɪmeɪt",
+      "تخمین زدن",
+      "approximate",
+      "Estimate the total cost.",
+      "پایان /meɪt/"
+    ],
+    [
+      84,
+      "estimate",
+      "n",
+      "ˈestɪmət",
+      "تخمین",
+      "approximation",
+      "We received an estimate.",
+      "پایان /mət/"
+    ],
+    [
+      84,
+      "retire",
+      "v",
+      "rɪˈtaɪə",
+      "بازنشسته یا کناره‌گیری کردن",
+      "withdraw",
+      "She retired from teaching.",
+      "retire from"
+    ],
+    [
+      84,
+      "retirement",
+      "n",
+      "rɪˈtaɪəmənt",
+      "بازنشستگی",
+      "withdrawal from work",
+      "He enjoys retirement.",
+      "in retirement"
+    ],
+    [
+      84,
+      "diabetes",
+      "n",
+      "ˌdaɪəˈbiːtiːz",
+      "دیابت",
+      "blood sugar disorder",
+      "The article discusses diabetes.",
+      "اسم مفرد غیرشمارا"
+    ],
+    [
+      84,
+      "ache",
+      "v",
+      "eɪk",
+      "درد کردن یا اشتیاق داشتن",
+      "hurt",
+      "My legs ache after walking.",
+      "ache for"
+    ],
+    [
+      84,
+      "ache",
+      "n",
+      "eɪk",
+      "درد مداوم",
+      "pain",
+      "She felt a dull ache.",
+      "an ache"
+    ],
+    [
+      84,
+      "headache",
+      "n",
+      "ˈhedeɪk",
+      "سردرد یا دردسر",
+      "problem",
+      "The delay was a headache.",
+      "have a headache"
+    ],
+    [
+      84,
+      "flee",
+      "v",
+      "fliː",
+      "گریختن",
+      "escape",
+      "The animals fled the fire.",
+      "flee–fled–fled"
+    ],
+    [
+      84,
+      "wealth",
+      "n",
+      "welθ",
+      "ثروت یا فراوانی",
+      "riches",
+      "The archive contains a wealth of information.",
+      "a wealth of"
+    ],
+    [
+      84,
+      "wealthy",
+      "adj",
+      "ˈwelθi",
+      "ثروتمند",
+      "rich",
+      "A wealthy donor funded the library.",
+      "wealth اسم"
+    ],
+    [
+      84,
+      "obtain",
+      "v",
+      "əbˈteɪn",
+      "به دست آوردن یا برقرار بودن",
+      "acquire",
+      "Obtain permission before using it.",
+      "obtain from؛ رسمی: برقرار بودن"
+    ]
+  ]
+}
