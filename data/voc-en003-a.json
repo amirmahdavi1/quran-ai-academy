@@ -1,0 +1,258 @@
+{
+  "data": [
+    [
+      29,
+      "educate",
+      "v",
+      "ˈedʒukeɪt",
+      "آموزش دادن",
+      "teach",
+      "Schools educate children.",
+      "be educated at"
+    ],
+    [
+      29,
+      "education",
+      "n",
+      "ˌedʒuˈkeɪʃən",
+      "آموزش",
+      "schooling",
+      "Education matters.",
+      "continue education"
+    ],
+    [
+      29,
+      "worried",
+      "adj",
+      "ˈwʌrid",
+      "نگران",
+      "anxious",
+      "She is worried about the test.",
+      "worried about"
+    ],
+    [
+      29,
+      "eyesight",
+      "n",
+      "ˈaɪsaɪt",
+      "بینایی",
+      "vision",
+      "His eyesight is good.",
+      "uncountable"
+    ],
+    [
+      29,
+      "prepare",
+      "v",
+      "prɪˈpeə",
+      "آماده کردن",
+      "get ready",
+      "Prepare for the test.",
+      "prepare for/to do"
+    ],
+    [
+      29,
+      "preparation",
+      "n",
+      "ˌprepəˈreɪʃən",
+      "آماده‌سازی",
+      "readiness",
+      "Preparation takes time.",
+      "in preparation for"
+    ],
+    [
+      29,
+      "instruction",
+      "n",
+      "ɪnˈstrʌkʃən",
+      "دستورالعمل",
+      "direction",
+      "Follow the instructions.",
+      "instructions جمع رایج"
+    ],
+    [
+      29,
+      "mind",
+      "v",
+      "maɪnd",
+      "ناراحت شدن",
+      "object to",
+      "Do you mind waiting?",
+      "mind + ing"
+    ],
+    [
+      29,
+      "include",
+      "v",
+      "ɪnˈkluːd",
+      "شامل بودن",
+      "contain",
+      "The fee includes lunch.",
+      "مفعول مستقیم"
+    ],
+    [
+      29,
+      "athlete",
+      "n",
+      "ˈæθliːt",
+      "ورزشکار",
+      "sportsperson",
+      "The athlete trains daily.",
+      "athletic صفت"
+    ],
+    [
+      29,
+      "previous",
+      "adj",
+      "ˈpriːviəs",
+      "پیشین",
+      "prior",
+      "Read the previous chapter.",
+      "متضاد next"
+    ],
+    [
+      29,
+      "fortune",
+      "n",
+      "ˈfɔːtʃuːn",
+      "ثروت یا بخت",
+      "wealth",
+      "It cost a fortune.",
+      "cost a fortune بسیار گران"
+    ],
+    [
+      30,
+      "channel",
+      "n",
+      "ˈtʃænəl",
+      "کانال",
+      "medium",
+      "Choose a news channel.",
+      "channel of communication"
+    ],
+    [
+      30,
+      "structure",
+      "n",
+      "ˈstrʌktʃə",
+      "ساختار",
+      "framework",
+      "Analyze the sentence structure.",
+      "structural صفت"
+    ],
+    [
+      30,
+      "sweet",
+      "adj",
+      "swiːt",
+      "شیرین",
+      "pleasant",
+      "The fruit tastes sweet.",
+      "sweet smell بوی خوش"
+    ],
+    [
+      30,
+      "choice",
+      "n",
+      "tʃɔɪs",
+      "انتخاب یا گزینه",
+      "option",
+      "Make a careful choice.",
+      "make a choice"
+    ],
+    [
+      30,
+      "choose",
+      "v",
+      "tʃuːz",
+      "انتخاب کردن",
+      "select",
+      "Choose the best answer.",
+      "choose–chose–chosen"
+    ],
+    [
+      30,
+      "happen",
+      "v",
+      "ˈhæpən",
+      "رخ دادن",
+      "occur",
+      "Mistakes happen.",
+      "فعل لازم"
+    ],
+    [
+      30,
+      "present",
+      "adj",
+      "ˈprezənt",
+      "حاضر یا فعلی",
+      "current",
+      "The present situation is different.",
+      "present at"
+    ],
+    [
+      30,
+      "present",
+      "n",
+      "ˈprezənt",
+      "هدیه یا زمان حال",
+      "gift",
+      "She received a present.",
+      "at present اکنون"
+    ],
+    [
+      30,
+      "wide",
+      "adj",
+      "waɪd",
+      "عریض",
+      "broad",
+      "The road is wide.",
+      "width اسم"
+    ],
+    [
+      30,
+      "statement",
+      "n",
+      "ˈsteɪtmənt",
+      "اظهار یا بیانیه",
+      "declaration",
+      "He made a statement.",
+      "make a statement"
+    ],
+    [
+      30,
+      "same",
+      "adj",
+      "seɪm",
+      "یکسان",
+      "identical",
+      "We use the same book.",
+      "the same as"
+    ],
+    [
+      30,
+      "midnight",
+      "n",
+      "ˈmɪdnaɪt",
+      "نیمه‌شب",
+      "twelve at night",
+      "The train leaves at midnight.",
+      "at midnight"
+    ]
+  ],
+  "grammar": [
+    [
+      "must/have to الزام؛ mustn't منع؛ don't have to نبود الزام. تمایز درونی/بیرونی مطلق نیست.",
+      "Attendance is optional. You ___ attend.",
+      "don't have to",
+      "mustn't|must|have to"
+    ],
+    [
+      "go–went–gone؛ he goes؛ he went؛ he has gone؛ he doesn't go؛ he didn't go؛ he hasn't gone. بعد از did فعل پایه.",
+      "He didn't ___ yesterday.",
+      "go",
+      "went|gone|goes"
+    ]
+  ]
+}
