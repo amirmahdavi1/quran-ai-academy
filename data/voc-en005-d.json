@@ -1,0 +1,620 @@
+{
+  "data": [
+    [
+      57,
+      "arrange",
+      "v",
+      "əˈreɪndʒ",
+      "ترتیب دادن یا مرتب کردن",
+      "organize",
+      "Arrange the books alphabetically.",
+      "arrange to do"
+    ],
+    [
+      57,
+      "arrangement",
+      "n",
+      "əˈreɪndʒmənt",
+      "ترتیب یا تمهید یا توافق",
+      "agreement",
+      "We made an arrangement.",
+      "make arrangements"
+    ],
+    [
+      57,
+      "cause",
+      "v",
+      "kɔːz",
+      "موجب شدن",
+      "lead to",
+      "The delay caused confusion.",
+      "cause sb to do"
+    ],
+    [
+      57,
+      "cause",
+      "n",
+      "kɔːz",
+      "علت یا هدف",
+      "reason",
+      "What is the cause of the error?",
+      "cause of؛ a worthy cause"
+    ],
+    [
+      57,
+      "kindergarten",
+      "n",
+      "ˈkɪndəɡɑːtən",
+      "مهد کودک یا پیش‌دبستانی",
+      "preschool",
+      "She teaches at a kindergarten.",
+      "کاربرد نظام آموزشی کشورها متفاوت"
+    ],
+    [
+      57,
+      "show",
+      "v",
+      "ʃəʊ",
+      "نشان دادن",
+      "demonstrate",
+      "The chart shows a pattern.",
+      "show–showed–shown"
+    ],
+    [
+      57,
+      "show",
+      "n",
+      "ʃəʊ",
+      "نمایش",
+      "performance",
+      "We enjoyed the show.",
+      "for show ظاهرسازی"
+    ],
+    [
+      57,
+      "vocal",
+      "n",
+      "ˈvəʊkəl",
+      "آواز یا بخش آوازی",
+      "singing",
+      "She provided the vocals.",
+      "vocals جمع رایج"
+    ],
+    [
+      57,
+      "vocal",
+      "adj",
+      "ˈvəʊkəl",
+      "آوایی یا صریح در اظهار نظر",
+      "voice-related",
+      "The vocal cords produce sound.",
+      "vocal criticism"
+    ],
+    [
+      57,
+      "singular",
+      "adj",
+      "ˈsɪŋɡjələ",
+      "مفرد یا استثنایی",
+      "unique",
+      "Use the singular form.",
+      "singular vs plural"
+    ],
+    [
+      57,
+      "singular",
+      "n",
+      "ˈsɪŋɡjələ",
+      "صورت مفرد",
+      "singular form",
+      "The noun is in the singular.",
+      "in the singular"
+    ],
+    [
+      57,
+      "regret",
+      "v",
+      "rɪˈɡret",
+      "پشیمان بودن یا تأسف خوردن",
+      "feel sorry",
+      "I regret wasting time.",
+      "regret doing؛ regret to inform"
+    ],
+    [
+      57,
+      "regret",
+      "n",
+      "rɪˈɡret",
+      "تأسف یا پشیمانی",
+      "remorse",
+      "She expressed regret.",
+      "regret for"
+    ],
+    [
+      57,
+      "homework",
+      "n",
+      "ˈhəʊmwɜːk",
+      "تکلیف خانه یا تحقیق مقدماتی",
+      "assignment",
+      "Finish your homework.",
+      "غیرشمارا"
+    ],
+    [
+      57,
+      "muscle",
+      "n",
+      "ˈmʌsəl",
+      "عضله یا قدرت",
+      "strength",
+      "Exercise strengthens muscles.",
+      "c بی‌صدا"
+    ],
+    [
+      57,
+      "muscular",
+      "adj",
+      "ˈmʌskjələ",
+      "عضلانی",
+      "well-built",
+      "He has muscular arms.",
+      "muscle اسم"
+    ],
+    [
+      57,
+      "encyclopedia",
+      "n",
+      "ɪnˌsaɪkləˈpiːdiə",
+      "دایرةالمعارف",
+      "reference work",
+      "Consult an encyclopedia.",
+      "encyclopaedia املای دیگر"
+    ],
+    [
+      57,
+      "delete",
+      "v",
+      "dɪˈliːt",
+      "حذف کردن",
+      "remove",
+      "Delete the duplicate entry.",
+      "delete from"
+    ],
+    [
+      57,
+      "boat",
+      "n",
+      "bəʊt",
+      "قایق",
+      "vessel",
+      "They crossed the river by boat.",
+      "by boat بدون حرف تعریف"
+    ],
+    [
+      57,
+      "local",
+      "adj",
+      "ˈləʊkəl",
+      "محلی یا موضعی",
+      "regional",
+      "Visit the local library.",
+      "local to"
+    ],
+    [
+      57,
+      "local",
+      "n",
+      "ˈləʊkəl",
+      "فرد بومی یا محلی",
+      "resident",
+      "A local gave us directions.",
+      "locals جمع"
+    ],
+    [
+      57,
+      "servant",
+      "n",
+      "ˈsɜːvənt",
+      "خدمتکار یا بنده",
+      "attendant",
+      "The story describes a servant.",
+      "public servant کارمند دولتی"
+    ],
+    [
+      57,
+      "knife",
+      "n",
+      "naɪf",
+      "چاقو",
+      "blade",
+      "Use a sharp knife.",
+      "k بی‌صدا؛ جمع knives"
+    ],
+    [
+      57,
+      "pull",
+      "v",
+      "pʊl",
+      "کشیدن یا کندن",
+      "draw",
+      "Pull the door towards you.",
+      "متضاد push"
+    ],
+    [
+      57,
+      "weaken",
+      "v",
+      "ˈwiːkən",
+      "ضعیف کردن یا شدن",
+      "reduce strength",
+      "The error weakens the argument.",
+      "weak صفت"
+    ],
+    [
+      57,
+      "grow up",
+      "phrasal v",
+      "ɡrəʊ ʌp",
+      "بزرگ شدن",
+      "mature",
+      "She grew up in a small town.",
+      "grow–grew–grown"
+    ],
+    [
+      57,
+      "shift",
+      "v",
+      "ʃɪft",
+      "جابه‌جا یا تغییر دادن",
+      "move",
+      "Shift the chair to the left.",
+      "shift attention"
+    ],
+    [
+      57,
+      "shift",
+      "n",
+      "ʃɪft",
+      "نوبت کاری یا تغییر",
+      "change",
+      "There was a shift in opinion.",
+      "night shift"
+    ],
+    [
+      57,
+      "chew",
+      "v",
+      "tʃuː",
+      "جویدن",
+      "masticate",
+      "Chew the food slowly.",
+      "chew on"
+    ],
+    [
+      58,
+      "mankind",
+      "n",
+      "mænˈkaɪnd",
+      "بشریت",
+      "humankind",
+      "The discovery benefited mankind.",
+      "humankind فراگیرتر"
+    ],
+    [
+      58,
+      "jewel",
+      "n",
+      "ˈdʒuːəl",
+      "جواهر یا سنگ قیمتی",
+      "gem",
+      "The ring contains a jewel.",
+      "شمارا"
+    ],
+    [
+      58,
+      "jewelry",
+      "n",
+      "ˈdʒuːəlri",
+      "زیورآلات",
+      "ornaments",
+      "She makes jewelry.",
+      "jewellery بریتانیایی؛ غیرشمارا"
+    ],
+    [
+      58,
+      "background",
+      "n",
+      "ˈbækɡraʊnd",
+      "سابقه یا زمینه",
+      "context",
+      "He has a background in history.",
+      "background in"
+    ],
+    [
+      58,
+      "dream",
+      "v",
+      "driːm",
+      "خواب دیدن یا رؤیا داشتن",
+      "imagine",
+      "She dreams of becoming a teacher.",
+      "dream of/about؛ dreamt/dreamed"
+    ],
+    [
+      58,
+      "dream",
+      "n",
+      "driːm",
+      "خواب یا رؤیا",
+      "aspiration",
+      "His dream is to write a book.",
+      "a dream"
+    ],
+    [
+      58,
+      "borrow",
+      "v",
+      "ˈbɒrəʊ",
+      "قرض گرفتن یا اقتباس کردن",
+      "take on loan",
+      "Can I borrow your book?",
+      "borrow from؛ lend قرض دادن"
+    ],
+    [
+      58,
+      "protein",
+      "n",
+      "ˈprəʊtiːn",
+      "پروتئین",
+      "nutrient",
+      "Beans contain protein.",
+      "proteins انواع"
+    ],
+    [
+      58,
+      "molecule",
+      "n",
+      "ˈmɒlɪkjuːl",
+      "مولکول",
+      "group of atoms",
+      "Water molecules contain hydrogen.",
+      "molecular صفت"
+    ],
+    [
+      58,
+      "source",
+      "v",
+      "sɔːs",
+      "تهیه کردن یا تأمین کردن",
+      "obtain",
+      "We source paper locally.",
+      "source from"
+    ],
+    [
+      58,
+      "source",
+      "n",
+      "sɔːs",
+      "منبع",
+      "origin",
+      "Check the original source.",
+      "source of"
+    ],
+    [
+      58,
+      "warm",
+      "adj",
+      "wɔːm",
+      "گرم یا صمیمی",
+      "mild",
+      "The room is warm.",
+      "warm welcome"
+    ],
+    [
+      58,
+      "manual",
+      "adj",
+      "ˈmænjuəl",
+      "دستی یا یدی",
+      "hand-operated",
+      "The device has a manual control.",
+      "manual labour"
+    ],
+    [
+      58,
+      "manual",
+      "n",
+      "ˈmænjuəl",
+      "کتابچه راهنما",
+      "handbook",
+      "Read the manual first.",
+      "user manual"
+    ],
+    [
+      58,
+      "paint",
+      "v",
+      "peɪnt",
+      "رنگ کردن یا نقاشی کردن یا توصیف کردن",
+      "colour",
+      "They painted the wall.",
+      "paint A as B توصیف"
+    ],
+    [
+      58,
+      "paint",
+      "n",
+      "peɪnt",
+      "رنگ نقاشی",
+      "coating",
+      "The paint is still wet.",
+      "غیرشمارا؛ paints انواع رنگ"
+    ],
+    [
+      58,
+      "painting",
+      "n",
+      "ˈpeɪntɪŋ",
+      "نقاشی یا اثر نقاشی",
+      "picture",
+      "The painting hangs on the wall.",
+      "شمارا برای اثر؛ فعالیت غیرشمارا"
+    ],
+    [
+      58,
+      "at all",
+      "phrase",
+      "ət ɔːl",
+      "اصلاً یا ابداً",
+      "in any way",
+      "It is not difficult at all.",
+      "تقویت منفی یا پرسشی"
+    ],
+    [
+      58,
+      "travel",
+      "v",
+      "ˈtrævəl",
+      "سفر کردن یا پیمودن",
+      "journey",
+      "They travel by train.",
+      "travel abroad بدون to"
+    ],
+    [
+      58,
+      "travel",
+      "n",
+      "ˈtrævəl",
+      "سفر یا مسافرت",
+      "journeying",
+      "The job involves travel.",
+      "غالباً غیرشمارا؛ a trip شمارا"
+    ],
+    [
+      58,
+      "host",
+      "v",
+      "həʊst",
+      "میزبانی کردن",
+      "receive",
+      "The library hosted a seminar.",
+      "host an event"
+    ],
+    [
+      58,
+      "host",
+      "n",
+      "həʊst",
+      "میزبان یا مجری",
+      "presenter",
+      "Our host welcomed us.",
+      "host of"
+    ],
+    [
+      58,
+      "moon",
+      "n",
+      "muːn",
+      "ماه",
+      "natural satellite",
+      "The moon was bright.",
+      "the Moon ماه زمین"
+    ],
+    [
+      58,
+      "beside",
+      "prep",
+      "bɪˈsaɪd",
+      "کنار",
+      "next to",
+      "Sit beside me.",
+      "besides به علاوه"
+    ],
+    [
+      58,
+      "lazy",
+      "adj",
+      "ˈleɪzi",
+      "تنبل یا بی‌تحرک",
+      "idle",
+      "It was a lazy afternoon.",
+      "lazier/laziest"
+    ],
+    [
+      58,
+      "custom",
+      "n",
+      "ˈkʌstəm",
+      "رسم یا عادت",
+      "tradition",
+      "The custom is centuries old.",
+      "customs گمرک نیز هست"
+    ],
+    [
+      58,
+      "custom",
+      "adj",
+      "ˈkʌstəm",
+      "سفارشی",
+      "made to order",
+      "We ordered a custom desk.",
+      "custom-made"
+    ],
+    [
+      58,
+      "radar",
+      "n",
+      "ˈreɪdɑː",
+      "رادار",
+      "radio detection system",
+      "The ship uses radar.",
+      "on radar"
+    ],
+    [
+      58,
+      "profile",
+      "n",
+      "ˈprəʊfaɪl",
+      "شرح حال یا نیم‌رخ",
+      "outline",
+      "Read the author's profile.",
+      "in profile نیم‌رخ"
+    ],
+    [
+      58,
+      "geography",
+      "n",
+      "dʒiˈɒɡrəfi",
+      "جغرافیا",
+      "study of places",
+      "She studies geography.",
+      "geographical صفت"
+    ],
+    [
+      58,
+      "dialog",
+      "n",
+      "ˈdaɪəlɒɡ",
+      "گفتگو یا دیالوگ",
+      "conversation",
+      "The dialog is short.",
+      "dialogue رایج بریتانیایی"
+    ]
+  ],
+  "grammar": [
+    [
+      "تمرین تکمیلی: مصدر و اسم‌های غیرشمارا",
+      "این صفحه بخش گرامر مستقل ندارد. regret doing پشیمانی از گذشته؛ regret to inform تأسف هنگام اعلام خبر؛ homework غیرشمارا؛ grow up فعل عبارتی.",
+      "I regret ___ so much time yesterday.",
+      "wasting",
+      "waste|to wasting|wasted"
+    ],
+    [
+      "تمرین تکمیلی: هم‌آیی و شمارایی",
+      "این صفحه بخش گرامر مستقل ندارد. borrow from / lend to؛ beside کنار / besides علاوه بر؛ jewellery و travel غالباً غیرشمارا؛ not at all تأکید نفی.",
+      "May I borrow a pen ___ you?",
+      "from",
+      "to|at|on"
+    ]
+  ]
+}
