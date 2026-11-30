@@ -1,0 +1,534 @@
+{
+  "data": [
+    [
+      117,
+      "conscious",
+      "adj",
+      "ˈkɒnʃəs",
+      "هوشیار یا آگاه",
+      "aware",
+      "She was conscious of the noise.",
+      "conscious of؛ conscience وجدان"
+    ],
+    [
+      117,
+      "subconscious",
+      "adj",
+      "ˌsʌbˈkɒnʃəs",
+      "ناخودآگاه",
+      "below awareness",
+      "The image reflects a subconscious fear.",
+      "unconscious بیهوش یا ناخودآگاه"
+    ],
+    [
+      117,
+      "tiger",
+      "n",
+      "ˈtaɪɡə",
+      "ببر",
+      "large wild cat",
+      "The tiger lives in the forest.",
+      "جمع tigers"
+    ],
+    [
+      117,
+      "allege",
+      "v",
+      "əˈledʒ",
+      "ادعا کردن",
+      "claim",
+      "The report alleges misconduct.",
+      "allege that؛ ادعا اثبات نیست"
+    ],
+    [
+      117,
+      "allegation",
+      "n",
+      "ˌæləˈɡeɪʃən",
+      "ادعا یا اتهام",
+      "claim",
+      "The allegation requires evidence.",
+      "allegation against/of"
+    ],
+    [
+      117,
+      "welcome",
+      "v",
+      "ˈwelkəm",
+      "خوشامد گفتن یا استقبال کردن",
+      "greet",
+      "We welcome feedback.",
+      "welcome sb/sth"
+    ],
+    [
+      117,
+      "welcome",
+      "n",
+      "ˈwelkəm",
+      "استقبال",
+      "greeting",
+      "They received a warm welcome.",
+      "a warm welcome"
+    ],
+    [
+      117,
+      "welcome",
+      "adj",
+      "ˈwelkəm",
+      "خوشایند یا مطلوب",
+      "pleasing",
+      "The news was welcome.",
+      "welcome change"
+    ],
+    [
+      117,
+      "unwelcome",
+      "adj",
+      "ʌnˈwelkəm",
+      "ناخواسته یا ناخوشایند",
+      "undesired",
+      "The delay was unwelcome.",
+      "un- نفی"
+    ],
+    [
+      117,
+      "hound",
+      "n",
+      "haʊnd",
+      "سگ شکاری",
+      "hunting dog",
+      "The hound followed a scent.",
+      "اسم شمارا"
+    ],
+    [
+      117,
+      "site",
+      "v",
+      "saɪt",
+      "جانمایی کردن",
+      "locate",
+      "The building was sited near the road.",
+      "be sited at"
+    ],
+    [
+      117,
+      "site",
+      "n",
+      "saɪt",
+      "مکان یا وبگاه",
+      "location",
+      "They selected a suitable site.",
+      "cite استناد؛ sight دید"
+    ],
+    [
+      117,
+      "thwart",
+      "v",
+      "θwɔːt",
+      "ناکام گذاشتن یا مانع شدن",
+      "frustrate",
+      "The error thwarted their plans.",
+      "thwart an attempt"
+    ],
+    [
+      117,
+      "comb",
+      "v",
+      "kəʊm",
+      "شانه کردن یا جستجوی دقیق",
+      "search thoroughly",
+      "They combed the records for evidence.",
+      "comb A for B؛ b بی‌صدا"
+    ],
+    [
+      117,
+      "comb",
+      "n",
+      "kəʊm",
+      "شانه",
+      "hair tool",
+      "She bought a comb.",
+      "b بی‌صدا"
+    ],
+    [
+      117,
+      "upshot",
+      "n",
+      "ˈʌpʃɒt",
+      "نتیجه نهایی",
+      "outcome",
+      "The upshot was a new agreement.",
+      "the upshot of"
+    ],
+    [
+      117,
+      "institution",
+      "n",
+      "ˌɪnstɪˈtjuːʃən",
+      "نهاد یا رسم جاافتاده",
+      "organization",
+      "The institution supports research.",
+      "institutional"
+    ],
+    [
+      117,
+      "slavery",
+      "n",
+      "ˈsleɪvəri",
+      "بردگی",
+      "enslavement",
+      "The law abolished slavery.",
+      "غیرشمارا"
+    ],
+    [
+      117,
+      "slave",
+      "v",
+      "sleɪv",
+      "سخت کار کردن",
+      "toil",
+      "She slaved over the report.",
+      "slave away/over"
+    ],
+    [
+      117,
+      "slave",
+      "n",
+      "sleɪv",
+      "برده",
+      "enslaved person",
+      "The text describes the life of a slave.",
+      "شمارا"
+    ],
+    [
+      117,
+      "edge",
+      "n",
+      "edʒ",
+      "لبه یا مزیت",
+      "border",
+      "Write near the edge of the page.",
+      "have an edge over"
+    ],
+    [
+      117,
+      "generate",
+      "v",
+      "ˈdʒenəreɪt",
+      "تولید یا ایجاد کردن",
+      "produce",
+      "The program generates reports.",
+      "generate income"
+    ],
+    [
+      117,
+      "generation",
+      "n",
+      "ˌdʒenəˈreɪʃən",
+      "نسل یا تولید",
+      "age group",
+      "The next generation will benefit.",
+      "generation of"
+    ],
+    [
+      117,
+      "tackle",
+      "v",
+      "ˈtækəl",
+      "رسیدگی یا مقابله کردن",
+      "deal with",
+      "We must tackle the problem.",
+      "tackle an issue"
+    ],
+    [
+      117,
+      "tackle",
+      "n",
+      "ˈtækəl",
+      "تکل یا ابزار کار",
+      "equipment",
+      "He bought fishing tackle.",
+      "تجهیزات غیرشمارا؛ تکل شمارا"
+    ],
+    [
+      117,
+      "oak",
+      "n",
+      "əʊk",
+      "بلوط یا چوب بلوط",
+      "oak tree",
+      "The table is made of oak.",
+      "چوب غیرشمارا"
+    ],
+    [
+      118,
+      "origin",
+      "n",
+      "ˈɒrɪdʒɪn",
+      "منشأ یا اصل و نسب",
+      "source",
+      "The word has an uncertain origin.",
+      "in origin"
+    ],
+    [
+      118,
+      "original",
+      "adj",
+      "əˈrɪdʒənəl",
+      "اصلی یا ابتکاری",
+      "innovative",
+      "She proposed an original idea.",
+      "original source"
+    ],
+    [
+      118,
+      "herb",
+      "n",
+      "hɜːb",
+      "گیاه دارویی یا معطر",
+      "aromatic plant",
+      "Add fresh herbs to the soup.",
+      "h در آمریکایی غالباً بی‌صدا"
+    ],
+    [
+      118,
+      "desire",
+      "v",
+      "dɪˈzaɪə",
+      "خواستن یا میل داشتن",
+      "wish",
+      "They desire a fair result.",
+      "رسمی‌تر از want"
+    ],
+    [
+      118,
+      "desire",
+      "n",
+      "dɪˈzaɪə",
+      "میل یا خواسته",
+      "wish",
+      "She has a desire to learn.",
+      "desire for/to do"
+    ],
+    [
+      118,
+      "desirable",
+      "adj",
+      "dɪˈzaɪərəbəl",
+      "مطلوب یا خواستنی",
+      "preferable",
+      "Accuracy is a desirable quality.",
+      "undesirable"
+    ],
+    [
+      118,
+      "falter",
+      "v",
+      "ˈfɔːltə",
+      "ضعیف شدن یا متزلزل شدن",
+      "waver",
+      "Her confidence never faltered.",
+      "voice falters"
+    ],
+    [
+      118,
+      "attribute",
+      "v",
+      "əˈtrɪbjuːt",
+      "نسبت دادن",
+      "ascribe",
+      "They attribute the success to practice.",
+      "attribute A to B؛ تکیه دوم"
+    ],
+    [
+      118,
+      "attribute",
+      "n",
+      "ˈætrɪbjuːt",
+      "ویژگی",
+      "trait",
+      "Patience is a useful attribute.",
+      "تکیه اول"
+    ],
+    [
+      118,
+      "garlic",
+      "n",
+      "ˈɡɑːlɪk",
+      "سیر",
+      "aromatic bulb",
+      "Add a little garlic.",
+      "a clove of garlic"
+    ],
+    [
+      118,
+      "chase",
+      "v",
+      "tʃeɪs",
+      "تعقیب کردن",
+      "pursue",
+      "The dog chased a ball.",
+      "chase after"
+    ],
+    [
+      118,
+      "chase",
+      "n",
+      "tʃeɪs",
+      "تعقیب",
+      "pursuit",
+      "The chase lasted several minutes.",
+      "a chase"
+    ],
+    [
+      118,
+      "affable",
+      "adj",
+      "ˈæfəbəl",
+      "خوش‌برخورد",
+      "friendly",
+      "The tutor was affable and patient.",
+      "affability"
+    ],
+    [
+      118,
+      "gossip",
+      "v",
+      "ˈɡɒsɪp",
+      "غیبت یا شایعه‌گویی کردن",
+      "chat about others",
+      "They gossiped about their neighbours.",
+      "gossip about"
+    ],
+    [
+      118,
+      "gossip",
+      "n",
+      "ˈɡɒsɪp",
+      "شایعه یا سخن‌چینی",
+      "rumour",
+      "Do not spread gossip.",
+      "غیرشمارا؛ فرد سخن‌چین نیز"
+    ],
+    [
+      118,
+      "ethnic",
+      "adj",
+      "ˈeθnɪk",
+      "قومی",
+      "relating to ethnicity",
+      "The region has ethnic diversity.",
+      "ethnicity"
+    ],
+    [
+      118,
+      "fog",
+      "v",
+      "fɒɡ",
+      "مه‌گرفته یا تار کردن",
+      "cloud",
+      "The mirror fogged up.",
+      "fog up"
+    ],
+    [
+      118,
+      "fog",
+      "n",
+      "fɒɡ",
+      "مه یا ابهام",
+      "mist",
+      "Thick fog covered the valley.",
+      "in a fog"
+    ],
+    [
+      118,
+      "foggy",
+      "adj",
+      "ˈfɒɡi",
+      "مه‌آلود یا مبهم",
+      "misty",
+      "It was a foggy morning.",
+      "foggy memory"
+    ],
+    [
+      118,
+      "depart",
+      "v",
+      "dɪˈpɑːt",
+      "عازم شدن یا خارج شدن",
+      "leave",
+      "The train departs at noon.",
+      "depart from/for"
+    ],
+    [
+      118,
+      "departure",
+      "n",
+      "dɪˈpɑːtʃə",
+      "عزیمت یا خروج",
+      "leaving",
+      "Check the departure time.",
+      "departure from"
+    ],
+    [
+      118,
+      "aroma",
+      "n",
+      "əˈrəʊmə",
+      "رایحه یا بوی خوش",
+      "fragrance",
+      "The aroma of coffee filled the room.",
+      "aroma of"
+    ],
+    [
+      118,
+      "converse",
+      "v",
+      "kənˈvɜːs",
+      "گفتگو کردن",
+      "talk",
+      "They conversed about literature.",
+      "converse with؛ تکیه دوم"
+    ],
+    [
+      118,
+      "converse",
+      "adj",
+      "ˈkɒnvɜːs",
+      "معکوس یا وارونه",
+      "opposite",
+      "The converse effect occurred.",
+      "تکیه اول"
+    ],
+    [
+      118,
+      "conversation",
+      "n",
+      "ˌkɒnvəˈseɪʃən",
+      "مکالمه",
+      "discussion",
+      "We had a conversation about the book.",
+      "conversation with/about"
+    ],
+    [
+      118,
+      "equality",
+      "n",
+      "iˈkwɒləti",
+      "برابری",
+      "equal status",
+      "The policy promotes equality.",
+      "equality between"
+    ],
+    [
+      118,
+      "equal",
+      "adj",
+      "ˈiːkwəl",
+      "مساوی یا برابر",
+      "equivalent",
+      "The two amounts are equal.",
+      "equal to"
+    ]
+  ]
+}

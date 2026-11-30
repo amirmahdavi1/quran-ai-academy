@@ -1,0 +1,1434 @@
+{
+  "sourceTests": [
+    {
+      "stem": "I asked out of curiosity; I was just ___.",
+      "opts": [
+        "helping",
+        "wondering",
+        "trying",
+        "touching"
+      ],
+      "key": 2,
+      "why": "wondering یعنی کنجکاو بودن یا با خود اندیشیدن؛ helping کمک، trying تلاش، touching لمس.",
+      "source": "آزمون 1، سؤال 1؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "The sauce combines several unusual ___.",
+      "opts": [
+        "tastes",
+        "thoughts",
+        "tasks",
+        "sales"
+      ],
+      "key": 1,
+      "why": "tastes طعم‌ها؛ thoughts افکار، tasks وظایف، sales فروش.",
+      "source": "آزمون 1، سؤال 2؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "The procedure may be too ___, so the team decided against it.",
+      "opts": [
+        "risky",
+        "proof",
+        "safe",
+        "miss"
+      ],
+      "key": 1,
+      "why": "risky پرخطر؛ proof مدرک، safe امن، miss از دست دادن.",
+      "source": "آزمون 1، سؤال 3؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "We ___ on strict hygiene standards.",
+      "opts": [
+        "catch",
+        "harm",
+        "insist",
+        "fast"
+      ],
+      "key": 3,
+      "why": "insist on اصرار بر؛ catch گرفتن، harm آسیب زدن، fast روزه گرفتن.",
+      "source": "آزمون 1، سؤال 4؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "Investigators hope to ___ the source of the error.",
+      "opts": [
+        "disable",
+        "dislike",
+        "shift",
+        "discover"
+      ],
+      "key": 4,
+      "why": "discover کشف کردن؛ disable غیرفعال کردن، dislike دوست نداشتن، shift جابه‌جا کردن.",
+      "source": "آزمون 1، سؤال 5؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "Regular practice is the ___ of success.",
+      "opts": [
+        "push",
+        "religion",
+        "secret",
+        "poem"
+      ],
+      "key": 3,
+      "why": "secret of success رمز موفقیت؛ push هل یا تلاش، religion دین، poem شعر.",
+      "source": "آزمون 1، سؤال 6؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "The patterns ___ during the research were recorded.",
+      "opts": [
+        "observed",
+        "married",
+        "interested",
+        "frightened"
+      ],
+      "key": 1,
+      "why": "observed شکل سوم observe؛ عبارت وصفی مجهول؛ married متأهل، interested علاقه‌مند، frightened ترسیده.",
+      "source": "آزمون 1، سؤال 7؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "The company will choose a site for its new ___.",
+      "opts": [
+        "cousin",
+        "chest",
+        "factory",
+        "drug"
+      ],
+      "key": 3,
+      "why": "factory کارخانه؛ cousin خویشاوند، chest سینه یا صندوق، drug دارو.",
+      "source": "آزمون 1، سؤال 8؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "Investors hope to earn a return on their ___.",
+      "opts": [
+        "celebration",
+        "capital",
+        "clerk",
+        "bathroom"
+      ],
+      "key": 2,
+      "why": "capital سرمایه؛ celebration جشن، clerk کارمند، bathroom حمام.",
+      "source": "آزمون 1، سؤال 9؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "I would ___ booking a seat early.",
+      "opts": [
+        "expect",
+        "borrow",
+        "advise",
+        "contact"
+      ],
+      "key": 3,
+      "why": "advise + ing توصیه کردن؛ expect انتظار، borrow قرض گرفتن، contact تماس گرفتن.",
+      "source": "آزمون 1، سؤال 10؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۰–۶۱"
+    },
+    {
+      "stem": "Scientists study long-term changes in the ___.",
+      "opts": [
+        "countryman",
+        "climate",
+        "discovery",
+        "elbow"
+      ],
+      "key": 2,
+      "why": "climate اقلیم؛ countryman هم‌وطن، discovery کشف، elbow آرنج.",
+      "source": "آزمون 2، سؤال 1؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "They questioned her ___ to complete the assignment.",
+      "opts": [
+        "anger",
+        "boat",
+        "ability",
+        "centre"
+      ],
+      "key": 3,
+      "why": "ability to do توانایی؛ anger خشم، boat قایق، centre مرکز.",
+      "source": "آزمون 2، سؤال 2؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "He was ___ of his rude behaviour.",
+      "opts": [
+        "attractive",
+        "ashamed",
+        "boring",
+        "cultural"
+      ],
+      "key": 2,
+      "why": "ashamed of شرمنده از؛ attractive جذاب، boring کسل‌کننده، cultural فرهنگی.",
+      "source": "آزمون 2، سؤال 3؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "A persistent dry ___ interrupted his speech.",
+      "opts": [
+        "death",
+        "tower",
+        "cough",
+        "vocal"
+      ],
+      "key": 3,
+      "why": "cough سرفه؛ death مرگ، tower برج، vocal آوازی.",
+      "source": "آزمون 2، سؤال 4؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "The library needs ___ to help with its reading programme.",
+      "opts": [
+        "signs",
+        "solutions",
+        "volunteers",
+        "works"
+      ],
+      "key": 3,
+      "why": "volunteers داوطلبان؛ signs نشانه‌ها، solutions راه‌حل‌ها، works آثار.",
+      "source": "آزمون 2، سؤال 5؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "___ are designed to travel beyond Earth's atmosphere.",
+      "opts": [
+        "Stores",
+        "Structures",
+        "Cars",
+        "Spacecraft"
+      ],
+      "key": 4,
+      "why": "spacecraft فضاپیما؛ صورت جمع هم‌شکل؛ stores فروشگاه‌ها، structures ساختارها، cars خودروها.",
+      "source": "آزمون 2، سؤال 6؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "She was ___ at completing the difficult task.",
+      "opts": [
+        "successful",
+        "religious",
+        "muscular",
+        "manual"
+      ],
+      "key": 1,
+      "why": "successful at موفق در؛ religious دینی، muscular عضلانی، manual دستی.",
+      "source": "آزمون 2، سؤال 7؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "She teaches anatomy in the university's ___ faculty.",
+      "opts": [
+        "lazy",
+        "medical",
+        "honest",
+        "guilty"
+      ],
+      "key": 2,
+      "why": "medical پزشکی؛ lazy تنبل، honest صادق، guilty مقصر.",
+      "source": "آزمون 2، سؤال 8؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "The folktale describes a two-headed ___.",
+      "opts": [
+        "hardware",
+        "giant",
+        "house",
+        "injury"
+      ],
+      "key": 2,
+      "why": "giant غول؛ hardware سخت‌افزار، house خانه، injury جراحت.",
+      "source": "آزمون 2، سؤال 9؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    },
+    {
+      "stem": "The town plans to ___ its bus service.",
+      "opts": [
+        "inform",
+        "invite",
+        "improve",
+        "mind"
+      ],
+      "key": 3,
+      "why": "improve بهبود دادن؛ inform اطلاع دادن، invite دعوت کردن، mind ناراحت شدن.",
+      "source": "آزمون 2، سؤال 10؛ بازنویسی تألیفی بر اساس هدف واژگانی و کلید PDF ۶۲–۶۳"
+    }
+  ],
+  "generated": [
+    {
+      "stem": "معنی follow (v) در مثال: Follow the instructions carefully.",
+      "opts": [
+        "دنبال کردن یا پس از چیزی آمدن",
+        "تخصص یا خبرگی",
+        "شتاب گرفتن یا سرعت بخشیدن",
+        "متوسط رو به ضعیف"
+      ],
+      "key": 1,
+      "why": "دنبال کردن یا پس از چیزی آمدن؛ follow sth؛ be followed by",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی medicine (n) در مثال: She studies medicine.",
+      "opts": [
+        "روبه‌رو شدن یا ملاقات کردن",
+        "دارو یا علم پزشکی",
+        "تلاش یا کوشش",
+        "هرج‌ومرج"
+      ],
+      "key": 2,
+      "why": "دارو یا علم پزشکی؛ study medicine؛ take medicine",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی medical (adj) در مثال: He needs medical advice.",
+      "opts": [
+        "شتاب یا افزایش سرعت",
+        "عیب یا نقطه ضعف",
+        "پزشکی",
+        "جمله یا حکم مجازات"
+      ],
+      "key": 3,
+      "why": "پزشکی؛ medical care",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی lend (v) در مثال: Can you lend me a book?",
+      "opts": [
+        "به نمایش گذاشتن یا بروز دادن",
+        "ماهر",
+        "نامطلوب یا زیان‌آور",
+        "قرض دادن"
+      ],
+      "key": 4,
+      "why": "قرض دادن؛ lend–lent–lent؛ lend to در برابر borrow from",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی key (n) در مثال: I found the key to the door.",
+      "opts": [
+        "کلید یا پاسخ",
+        "به چالش کشیدن",
+        "به وحشت انداختن",
+        "تلفظ"
+      ],
+      "key": 1,
+      "why": "کلید یا پاسخ؛ key to؛ answer key",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی key (adj) در مثال: This is a key issue.",
+      "opts": [
+        "عجیب‌وغریب",
+        "کلیدی یا مهم",
+        "رد کردن با استدلال یا دلیل",
+        "کارشناس"
+      ],
+      "key": 2,
+      "why": "کلیدی یا مهم؛ key factor",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی in other words (phrase) در مثال: In other words, we need more time.",
+      "opts": [
+        "استعفا دادن یا کنار آمدن",
+        "شهرت یا آوازه",
+        "به عبارت دیگر",
+        "قله یا اوج یا نشست سران"
+      ],
+      "key": 3,
+      "why": "به عبارت دیگر؛ بازگویی یا توضیح",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی genius (n) در مثال: She has a genius for music.",
+      "opts": [
+        "بی‌ملاحظه یا بی‌پروا",
+        "روشن کردن یا روشنگری کردن",
+        "شکوفه یا گل",
+        "نبوغ یا نابغه"
+      ],
+      "key": 4,
+      "why": "نبوغ یا نابغه؛ a genius for",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی trust (v) در مثال: I trust your judgement.",
+      "opts": [
+        "اعتماد کردن",
+        "مچ پا",
+        "راستی‌آزمایی یا تأیید کردن",
+        "نمایشگاه یا نمایش"
+      ],
+      "key": 1,
+      "why": "اعتماد کردن؛ trust sb to do",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی trust (n) در مثال: Mutual trust matters.",
+      "opts": [
+        "میراث",
+        "اعتماد یا امانت",
+        "علامت دادن یا اشاره کردن",
+        "پرورش دادن یا سرپرستی موقت کردن"
+      ],
+      "key": 2,
+      "why": "اعتماد یا امانت؛ in trust به امانت",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی trustworthy (adj) در مثال: Use a trustworthy source.",
+      "opts": [
+        "تأیید یا راستی‌آزمایی",
+        "ترک کردن یا باقی گذاشتن",
+        "قابل اعتماد",
+        "اظهار قاطع یا ادعا کردن"
+      ],
+      "key": 3,
+      "why": "قابل اعتماد؛ worth + y؛ trustworthy شخص یا منبع",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی float (v) در مثال: Wood floats on water.",
+      "opts": [
+        "نشانه یا علامت آغاز",
+        "مربوط به سرپرستی جایگزین",
+        "کشنده",
+        "شناور بودن یا کردن"
+      ],
+      "key": 4,
+      "why": "شناور بودن یا کردن؛ float on",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی sunset (n) در مثال: We walked home at sunset.",
+      "opts": [
+        "غروب آفتاب",
+        "مرخصی یا اجازه",
+        "ادعا یا اظهار",
+        "اشتباه بزرگ"
+      ],
+      "key": 1,
+      "why": "غروب آفتاب؛ at sunset؛ sunrise متضاد",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی flag (v) در مثال: Flag the difficult questions.",
+      "opts": [
+        "ماهر",
+        "علامت‌گذاری کردن یا ضعیف شدن",
+        "نامطلوب یا زیان‌آور",
+        "متخصص یا تخصصی"
+      ],
+      "key": 2,
+      "why": "علامت‌گذاری کردن یا ضعیف شدن؛ flagged دو g؛ flagging interest",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی flag (n) در مثال: The flag flew above the building.",
+      "opts": [
+        "محکوم کردن به مجازات",
+        "افسانه یا شخصیت افسانه‌ای",
+        "پرچم",
+        "تأمین‌کننده"
+      ],
+      "key": 3,
+      "why": "پرچم؛ national flag",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی era (n) در مثال: This marked a new era.",
+      "opts": [
+        "اولیه",
+        "تخصص یا خبرگی",
+        "شتاب گرفتن یا سرعت بخشیدن",
+        "عصر یا دوران"
+      ],
+      "key": 4,
+      "why": "عصر یا دوران؛ an era of",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی sick (adj) در مثال: She felt sick yesterday.",
+      "opts": [
+        "بیمار",
+        "تلفظ یا رسماً اعلام کردن",
+        "روبه‌رو شدن یا ملاقات کردن",
+        "تلاش یا کوشش"
+      ],
+      "key": 1,
+      "why": "بیمار؛ feel sick گاهی حالت تهوع",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی fork (n) در مثال: Put a fork beside the plate.",
+      "opts": [
+        "متخصص یا تخصصی",
+        "چنگال",
+        "شتاب یا افزایش سرعت",
+        "عیب یا نقطه ضعف"
+      ],
+      "key": 2,
+      "why": "چنگال؛ fork in the road دوراهی",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی draw (v) در مثال: Draw a simple diagram.",
+      "opts": [
+        "راستی‌آزمایی یا تأیید کردن",
+        "نمایشگاه یا نمایش",
+        "کشیدن یا جذب کردن",
+        "اظهار قاطع یا ادعا کردن"
+      ],
+      "key": 3,
+      "why": "کشیدن یا جذب کردن؛ draw–drew–drawn؛ draw attention",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی catch (v) در مثال: I did not catch your name.",
+      "opts": [
+        "نشانه یا علامت آغاز",
+        "مربوط به سرپرستی جایگزین",
+        "کشنده",
+        "گرفتن یا فهمیدن یا رسیدن"
+      ],
+      "key": 4,
+      "why": "گرفتن یا فهمیدن یا رسیدن؛ catch–caught–caught؛ catch a bus",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی catch (n) در مثال: That was a good catch.",
+      "opts": [
+        "گرفتن یا دریافت",
+        "مرخصی یا اجازه",
+        "ادعا یا اظهار",
+        "اشتباه بزرگ"
+      ],
+      "key": 1,
+      "why": "گرفتن یا دریافت؛ a catch همچنین شرط پنهان",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی version (n) در مثال: Read the revised version.",
+      "opts": [
+        "چالش",
+        "نسخه یا روایت",
+        "استعفا دادن یا کنار آمدن",
+        "شهرت یا آوازه"
+      ],
+      "key": 2,
+      "why": "نسخه یا روایت؛ version of events",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی kick (v) در مثال: He kicked the ball.",
+      "opts": [
+        "ناپدید شدن",
+        "بی‌ملاحظه یا بی‌پروا",
+        "لگد یا شوت زدن",
+        "روشن کردن یا روشنگری کردن"
+      ],
+      "key": 3,
+      "why": "لگد یا شوت زدن؛ kick sth",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی kick (n) در مثال: Give the ball a gentle kick.",
+      "opts": [
+        "استعفا یا تسلیم",
+        "مچ پا",
+        "راستی‌آزمایی یا تأیید کردن",
+        "لگد یا لذت"
+      ],
+      "key": 4,
+      "why": "لگد یا لذت؛ get a kick out of",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی atom (n) در مثال: An atom has a nucleus.",
+      "opts": [
+        "اتم یا ذره",
+        "از بین رفتن یا هلاک شدن",
+        "میراث",
+        "علامت دادن یا اشاره کردن"
+      ],
+      "key": 1,
+      "why": "اتم یا ذره؛ an atom of truth ذره‌ای حقیقت",
+      "source": "تمرین تألیفی PDF 59"
+    },
+    {
+      "stem": "معنی expertise (n) در مثال: The team lacks technical expertise.",
+      "opts": [
+        "وقف یا اختصاص دادن",
+        "تخصص یا خبرگی",
+        "هیئت منصفه یا داوران",
+        "غروب آفتاب"
+      ],
+      "key": 2,
+      "why": "تخصص یا خبرگی؛ expertise in؛ غیرشمارا",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی expert (adj) در مثال: We need expert advice.",
+      "opts": [
+        "افسانه یا شخصیت افسانه‌ای",
+        "به عبارت دیگر",
+        "متخصص یا تخصصی",
+        "گرفتن یا فهمیدن یا رسیدن"
+      ],
+      "key": 3,
+      "why": "متخصص یا تخصصی؛ expert at doing",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی expert (n) در مثال: Consult an expert in linguistics.",
+      "opts": [
+        "دنبال کردن یا پس از چیزی آمدن",
+        "علامت‌گذاری کردن یا ضعیف شدن",
+        "اثر نمایشی یا نمایشگاه",
+        "کارشناس"
+      ],
+      "key": 4,
+      "why": "کارشناس؛ expert in/on",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی illuminate (v) در مثال: The example illuminates the argument.",
+      "opts": [
+        "روشن کردن یا روشنگری کردن",
+        "نبوغ یا نابغه",
+        "گرفتن یا دریافت",
+        "چالش"
+      ],
+      "key": 1,
+      "why": "روشن کردن یا روشنگری کردن؛ معنای حقیقی و استعاری؛ illumine رسمی",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی heritage (n) در مثال: The library preserves our cultural heritage.",
+      "opts": [
+        "پرچم",
+        "میراث",
+        "نمایشگاه یا نمایش",
+        "ناپدید شدن"
+      ],
+      "key": 2,
+      "why": "میراث؛ cultural heritage",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی provide (v) در مثال: The course provides students with examples.",
+      "opts": [
+        "نسخه یا روایت",
+        "پرورش دادن یا سرپرستی موقت کردن",
+        "تأمین کردن",
+        "استعفا یا تسلیم"
+      ],
+      "key": 3,
+      "why": "تأمین کردن؛ provide sb with sth؛ provide sth for sb",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی provider (n) در مثال: Choose a reliable service provider.",
+      "opts": [
+        "ترک کردن یا باقی گذاشتن",
+        "اظهار قاطع یا ادعا کردن",
+        "از بین رفتن یا هلاک شدن",
+        "تأمین‌کننده"
+      ],
+      "key": 4,
+      "why": "تأمین‌کننده؛ sole provider نان‌آور اصلی",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی encounter (v) در مثال: We encountered a difficult passage.",
+      "opts": [
+        "روبه‌رو شدن یا ملاقات کردن",
+        "مربوط به سرپرستی جایگزین",
+        "کشنده",
+        "قلمرو یا حوزه"
+      ],
+      "key": 1,
+      "why": "روبه‌رو شدن یا ملاقات کردن؛ encounter sth بدون with",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی encounter (n) در مثال: It was an unexpected encounter.",
+      "opts": [
+        "ادعا یا اظهار",
+        "رویارویی یا برخورد",
+        "اشتباه بزرگ",
+        "کلیدی یا مهم"
+      ],
+      "key": 2,
+      "why": "رویارویی یا برخورد؛ encounter with",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی summit (n) در مثال: They reached the summit before noon.",
+      "opts": [
+        "وقف یا اختصاص دادن",
+        "هیئت منصفه یا داوران",
+        "قله یا اوج یا نشست سران",
+        "غروب آفتاب"
+      ],
+      "key": 3,
+      "why": "قله یا اوج یا نشست سران؛ summit meeting",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی verify (v) در مثال: Verify the quotation before citing it.",
+      "opts": [
+        "افسانه یا شخصیت افسانه‌ای",
+        "به عبارت دیگر",
+        "گرفتن یا فهمیدن یا رسیدن",
+        "راستی‌آزمایی یا تأیید کردن"
+      ],
+      "key": 4,
+      "why": "راستی‌آزمایی یا تأیید کردن؛ verify that؛ verify a claim",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی verification (n) در مثال: The claim requires verification.",
+      "opts": [
+        "تأیید یا راستی‌آزمایی",
+        "دنبال کردن یا پس از چیزی آمدن",
+        "علامت‌گذاری کردن یا ضعیف شدن",
+        "اثر نمایشی یا نمایشگاه"
+      ],
+      "key": 1,
+      "why": "تأیید یا راستی‌آزمایی؛ verification of",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی discern (v) در مثال: Readers can discern a subtle difference.",
+      "opts": [
+        "نبوغ یا نابغه",
+        "تشخیص دادن یا تمییز دادن",
+        "گرفتن یا دریافت",
+        "چالش"
+      ],
+      "key": 2,
+      "why": "تشخیص دادن یا تمییز دادن؛ discern between؛ discernible صفت",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی accelerate (v) در مثال: Practice can accelerate learning.",
+      "opts": [
+        "ترک کردن یا باقی گذاشتن",
+        "ادعا یا اظهار",
+        "شتاب گرفتن یا سرعت بخشیدن",
+        "اشتباه بزرگ"
+      ],
+      "key": 3,
+      "why": "شتاب گرفتن یا سرعت بخشیدن؛ لازم و متعدی",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی acceleration (n) در مثال: We measured the acceleration.",
+      "opts": [
+        "نسخه یا روایت",
+        "پرورش دادن یا سرپرستی موقت کردن",
+        "استعفا یا تسلیم",
+        "شتاب یا افزایش سرعت"
+      ],
+      "key": 4,
+      "why": "شتاب یا افزایش سرعت؛ accelerator شتاب‌دهنده یا پدال گاز",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی bloom (v) در مثال: The roses bloom in spring.",
+      "opts": [
+        "شکوفه دادن یا شکوفا شدن",
+        "ترک کردن یا باقی گذاشتن",
+        "اظهار قاطع یا ادعا کردن",
+        "از بین رفتن یا هلاک شدن"
+      ],
+      "key": 1,
+      "why": "شکوفه دادن یا شکوفا شدن؛ intransitive در این کاربرد",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی bloom (n) در مثال: The trees are in full bloom.",
+      "opts": [
+        "مربوط به سرپرستی جایگزین",
+        "شکوفه یا گل",
+        "کشنده",
+        "قلمرو یا حوزه"
+      ],
+      "key": 2,
+      "why": "شکوفه یا گل؛ in full bloom",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی cue (v) در مثال: The director cued the speaker.",
+      "opts": [
+        "ادعا یا اظهار",
+        "اشتباه بزرگ",
+        "علامت دادن یا اشاره کردن",
+        "کلیدی یا مهم"
+      ],
+      "key": 3,
+      "why": "علامت دادن یا اشاره کردن؛ cued و cueing",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی cue (n) در مثال: The bell was our cue to begin.",
+      "opts": [
+        "وقف یا اختصاص دادن",
+        "هیئت منصفه یا داوران",
+        "غروب آفتاب",
+        "نشانه یا علامت آغاز"
+      ],
+      "key": 4,
+      "why": "نشانه یا علامت آغاز؛ cue to do؛ queue صف هم‌آوا",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی endeavor (v) در مثال: We endeavor to improve the course.",
+      "opts": [
+        "تلاش کردن",
+        "افسانه یا شخصیت افسانه‌ای",
+        "به عبارت دیگر",
+        "گرفتن یا فهمیدن یا رسیدن"
+      ],
+      "key": 1,
+      "why": "تلاش کردن؛ endeavor to do؛ endeavour بریتانیایی",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی endeavor (n) در مثال: It was a worthwhile endeavor.",
+      "opts": [
+        "دنبال کردن یا پس از چیزی آمدن",
+        "تلاش یا کوشش",
+        "علامت‌گذاری کردن یا ضعیف شدن",
+        "اثر نمایشی یا نمایشگاه"
+      ],
+      "key": 2,
+      "why": "تلاش یا کوشش؛ make an endeavor؛ in an endeavor to",
+      "source": "تمرین تألیفی PDF 66"
+    },
+    {
+      "stem": "معنی exhibit (v) در مثال: The museum exhibits manuscripts.",
+      "opts": [
+        "پزشکی",
+        "عصر یا دوران",
+        "به نمایش گذاشتن یا بروز دادن",
+        "روشن کردن یا روشنگری کردن"
+      ],
+      "key": 3,
+      "why": "به نمایش گذاشتن یا بروز دادن؛ exhibit a quality",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی exhibit (n) در مثال: The oldest exhibit is a manuscript.",
+      "opts": [
+        "اعتماد یا امانت",
+        "لگد یا شوت زدن",
+        "راستی‌آزمایی یا تأیید کردن",
+        "اثر نمایشی یا نمایشگاه"
+      ],
+      "key": 4,
+      "why": "اثر نمایشی یا نمایشگاه؛ exhibit یک شیء؛ در آمریکا نمایشگاه هم",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی exhibition (n) در مثال: We visited an exhibition of manuscripts.",
+      "opts": [
+        "نمایشگاه یا نمایش",
+        "بیمار",
+        "میراث",
+        "علامت دادن یا اشاره کردن"
+      ],
+      "key": 1,
+      "why": "نمایشگاه یا نمایش؛ exhibition of",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی leave (v) در مثال: She left the room quietly.",
+      "opts": [
+        "لگد یا لذت",
+        "ترک کردن یا باقی گذاشتن",
+        "تأیید یا راستی‌آزمایی",
+        "کشنده"
+      ],
+      "key": 2,
+      "why": "ترک کردن یا باقی گذاشتن؛ leave–left–left؛ leave sth undone",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی leave (n) در مثال: He applied for annual leave.",
+      "opts": [
+        "تأمین کردن",
+        "نشانه یا علامت آغاز",
+        "مرخصی یا اجازه",
+        "اشتباه بزرگ"
+      ],
+      "key": 3,
+      "why": "مرخصی یا اجازه؛ on leave؛ without leave",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی mediocre (adj) در مثال: The essay received mediocre reviews.",
+      "opts": [
+        "نشانه یا علامت آغاز",
+        "اشتباه بزرگ",
+        "کلیدی یا مهم",
+        "متوسط رو به ضعیف"
+      ],
+      "key": 4,
+      "why": "متوسط رو به ضعیف؛ بار منفی؛ average خنثی‌تر",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی drawback (n) در مثال: The main drawback is the cost.",
+      "opts": [
+        "عیب یا نقطه ضعف",
+        "تلاش کردن",
+        "افسانه یا شخصیت افسانه‌ای",
+        "به عبارت دیگر"
+      ],
+      "key": 1,
+      "why": "عیب یا نقطه ضعف؛ drawback of/to",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی challenge (v) در مثال: The author challenges that assumption.",
+      "opts": [
+        "افسانه یا شخصیت افسانه‌ای",
+        "به چالش کشیدن",
+        "به عبارت دیگر",
+        "گرفتن یا دریافت"
+      ],
+      "key": 2,
+      "why": "به چالش کشیدن؛ challenge sb to do",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی challenge (n) در مثال: Translation is a real challenge.",
+      "opts": [
+        "تلفظ یا رسماً اعلام کردن",
+        "نبوغ یا نابغه",
+        "چالش",
+        "گرفتن یا دریافت"
+      ],
+      "key": 3,
+      "why": "چالش؛ meet a challenge",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی foster (v) در مثال: Reading can foster curiosity.",
+      "opts": [
+        "دارو یا علم پزشکی",
+        "پرچم",
+        "کارشناس",
+        "پرورش دادن یا سرپرستی موقت کردن"
+      ],
+      "key": 4,
+      "why": "پرورش دادن یا سرپرستی موقت کردن؛ foster an interest؛ adoption با foster care یکی نیست",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی foster (adj) در مثال: The child lived with a foster family.",
+      "opts": [
+        "مربوط به سرپرستی جایگزین",
+        "اعتماد کردن",
+        "نسخه یا روایت",
+        "قله یا اوج یا نشست سران"
+      ],
+      "key": 1,
+      "why": "مربوط به سرپرستی جایگزین؛ foster parent لزوماً والدخوانده قانونی یا رضاعی نیست",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی enhance (v) در مثال: Examples enhance understanding.",
+      "opts": [
+        "نسخه یا روایت",
+        "بهبود بخشیدن یا تقویت کردن",
+        "قله یا اوج یا نشست سران",
+        "استعفا یا تسلیم"
+      ],
+      "key": 2,
+      "why": "بهبود بخشیدن یا تقویت کردن؛ enhance quality",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی chaos (n) در مثال: The files were in chaos.",
+      "opts": [
+        "لگد یا شوت زدن",
+        "راستی‌آزمایی یا تأیید کردن",
+        "هرج‌ومرج",
+        "استعفا یا تسلیم"
+      ],
+      "key": 3,
+      "why": "هرج‌ومرج؛ غیرشمارا؛ chaotic صفت",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی adept (adj) در مثال: She is adept at solving problems.",
+      "opts": [
+        "میراث",
+        "علامت دادن یا اشاره کردن",
+        "از بین رفتن یا هلاک شدن",
+        "ماهر"
+      ],
+      "key": 4,
+      "why": "ماهر؛ adept at + ing؛ adapt یعنی سازگار شدن",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی bizarre (adj) در مثال: The story had a bizarre ending.",
+      "opts": [
+        "عجیب‌وغریب",
+        "تأیید یا راستی‌آزمایی",
+        "کشنده",
+        "قلمرو یا حوزه"
+      ],
+      "key": 1,
+      "why": "عجیب‌وغریب؛ شدیدتر از unusual",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی vanish (v) در مثال: The mist vanished.",
+      "opts": [
+        "نشانه یا علامت آغاز",
+        "ناپدید شدن",
+        "اشتباه بزرگ",
+        "کلیدی یا مهم"
+      ],
+      "key": 2,
+      "why": "ناپدید شدن؛ فعل لازم",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی assert (v) در مثال: The author asserts that the text is early.",
+      "opts": [
+        "وقف یا اختصاص دادن",
+        "هیئت منصفه یا داوران",
+        "اظهار قاطع یا ادعا کردن",
+        "غروب آفتاب"
+      ],
+      "key": 3,
+      "why": "اظهار قاطع یا ادعا کردن؛ assert that؛ assert a right",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی assertion (n) در مثال: The assertion lacks evidence.",
+      "opts": [
+        "افسانه یا شخصیت افسانه‌ای",
+        "به عبارت دیگر",
+        "گرفتن یا فهمیدن یا رسیدن",
+        "ادعا یا اظهار"
+      ],
+      "key": 4,
+      "why": "ادعا یا اظهار؛ make an assertion",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی sentence (v) در مثال: The court sentenced him to a fine.",
+      "opts": [
+        "محکوم کردن به مجازات",
+        "دنبال کردن یا پس از چیزی آمدن",
+        "علامت‌گذاری کردن یا ضعیف شدن",
+        "متخصص یا تخصصی"
+      ],
+      "key": 1,
+      "why": "محکوم کردن به مجازات؛ sentence sb to sth",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی sentence (n) در مثال: Write a complete sentence.",
+      "opts": [
+        "نبوغ یا نابغه",
+        "جمله یا حکم مجازات",
+        "گرفتن یا دریافت",
+        "رویارویی یا برخورد"
+      ],
+      "key": 2,
+      "why": "جمله یا حکم مجازات؛ serve a sentence حکم را گذراندن",
+      "source": "تمرین تألیفی PDF 67"
+    },
+    {
+      "stem": "معنی terrify (v) در مثال: The thunder terrified the child.",
+      "opts": [
+        "دنبال کردن یا پس از چیزی آمدن",
+        "علامت‌گذاری کردن یا ضعیف شدن",
+        "به وحشت انداختن",
+        "متخصص یا تخصصی"
+      ],
+      "key": 3,
+      "why": "به وحشت انداختن؛ شدیدتر از frighten؛ terrified صفت",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی resign (v) در مثال: She resigned from the committee.",
+      "opts": [
+        "عصر یا دوران",
+        "روشن کردن یا روشنگری کردن",
+        "شکوفه یا گل",
+        "استعفا دادن یا کنار آمدن"
+      ],
+      "key": 4,
+      "why": "استعفا دادن یا کنار آمدن؛ resign from؛ resign oneself to sth",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی resignation (n) در مثال: The board accepted his resignation.",
+      "opts": [
+        "استعفا یا تسلیم",
+        "پرچم",
+        "کارشناس",
+        "شکوفه دادن یا شکوفا شدن"
+      ],
+      "key": 1,
+      "why": "استعفا یا تسلیم؛ submit one's resignation",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی lethal (adj) در مثال: The substance can be lethal.",
+      "opts": [
+        "نسخه یا روایت",
+        "کشنده",
+        "قله یا اوج یا نشست سران",
+        "اثر نمایشی یا نمایشگاه"
+      ],
+      "key": 2,
+      "why": "کشنده؛ lethal to؛ fatal در نتیجه مرگبار نیز",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی devote (v) در مثال: Devote time to reviewing vocabulary.",
+      "opts": [
+        "روشن کردن یا روشنگری کردن",
+        "شکوفه یا گل",
+        "وقف یا اختصاص دادن",
+        "چالش"
+      ],
+      "key": 3,
+      "why": "وقف یا اختصاص دادن؛ devote sth to + اسم/ing",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی initial (adj) در مثال: The initial results were promising.",
+      "opts": [
+        "راستی‌آزمایی یا تأیید کردن",
+        "نمایشگاه یا نمایش",
+        "ناپدید شدن",
+        "اولیه"
+      ],
+      "key": 4,
+      "why": "اولیه؛ initially قید",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی adverse (adj) در مثال: The decision had an adverse effect.",
+      "opts": [
+        "نامطلوب یا زیان‌آور",
+        "علامت دادن یا اشاره کردن",
+        "پرورش دادن یا سرپرستی موقت کردن",
+        "پزشکی"
+      ],
+      "key": 1,
+      "why": "نامطلوب یا زیان‌آور؛ adverse effect؛ averse to یعنی بیزار",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی refute (v) در مثال: The evidence refutes the claim.",
+      "opts": [
+        "ترک کردن یا باقی گذاشتن",
+        "رد کردن با استدلال یا دلیل",
+        "اظهار قاطع یا ادعا کردن",
+        "اعتماد یا امانت"
+      ],
+      "key": 2,
+      "why": "رد کردن با استدلال یا دلیل؛ refute قوی‌تر از deny؛ refuse نپذیرفتن",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی reckless (adj) در مثال: It was a reckless decision.",
+      "opts": [
+        "مربوط به سرپرستی جایگزین",
+        "قرض دادن",
+        "بی‌ملاحظه یا بی‌پروا",
+        "بیمار"
+      ],
+      "key": 3,
+      "why": "بی‌ملاحظه یا بی‌پروا؛ reckless about consequences",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی perish (v) در مثال: Unprotected records may perish.",
+      "opts": [
+        "ادعا یا اظهار",
+        "قابل اعتماد",
+        "لگد یا لذت",
+        "از بین رفتن یا هلاک شدن"
+      ],
+      "key": 4,
+      "why": "از بین رفتن یا هلاک شدن؛ فعل لازم؛ perishable فاسدشدنی",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی blunder (n) در مثال: The typo was an embarrassing blunder.",
+      "opts": [
+        "اشتباه بزرگ",
+        "کلید یا پاسخ",
+        "چنگال",
+        "تأمین کردن"
+      ],
+      "key": 1,
+      "why": "اشتباه بزرگ؛ make a blunder",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی legend (n) در مثال: The town has an ancient legend.",
+      "opts": [
+        "شناور بودن یا کردن",
+        "افسانه یا شخصیت افسانه‌ای",
+        "اتم یا ذره",
+        "تشخیص دادن یا تمییز دادن"
+      ],
+      "key": 2,
+      "why": "افسانه یا شخصیت افسانه‌ای؛ legend of؛ راهنمای نقشه نیز",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی pronounce (v) در مثال: How do you pronounce this word?",
+      "opts": [
+        "کشیدن یا جذب کردن",
+        "تأمین‌کننده",
+        "تلفظ یا رسماً اعلام کردن",
+        "تلاش کردن"
+      ],
+      "key": 3,
+      "why": "تلفظ یا رسماً اعلام کردن؛ pronounce sentence اعلام حکم",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی pronunciation (n) در مثال: Practise the pronunciation of new words.",
+      "opts": [
+        "تخصص یا خبرگی",
+        "شتاب گرفتن یا سرعت بخشیدن",
+        "متوسط رو به ضعیف",
+        "تلفظ"
+      ],
+      "key": 4,
+      "why": "تلفظ؛ املای pronunciation نه pronounciation",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی renown (n) در مثال: The scholar achieved international renown.",
+      "opts": [
+        "شهرت یا آوازه",
+        "روبه‌رو شدن یا ملاقات کردن",
+        "تلاش یا کوشش",
+        "هرج‌ومرج"
+      ],
+      "key": 1,
+      "why": "شهرت یا آوازه؛ غیرشمارا؛ renowned صفت",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی ankle (n) در مثال: She twisted her ankle.",
+      "opts": [
+        "شتاب یا افزایش سرعت",
+        "مچ پا",
+        "عیب یا نقطه ضعف",
+        "جمله یا حکم مجازات"
+      ],
+      "key": 2,
+      "why": "مچ پا؛ متمایز از wrist مچ دست",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی realm (n) در مثال: The issue belongs to the realm of ethics.",
+      "opts": [
+        "به نمایش گذاشتن یا بروز دادن",
+        "ماهر",
+        "قلمرو یا حوزه",
+        "به عبارت دیگر"
+      ],
+      "key": 3,
+      "why": "قلمرو یا حوزه؛ in the realm of",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "معنی jury (n) در مثال: The jury reached a verdict.",
+      "opts": [
+        "به چالش کشیدن",
+        "دنبال کردن یا پس از چیزی آمدن",
+        "علامت‌گذاری کردن یا ضعیف شدن",
+        "هیئت منصفه یا داوران"
+      ],
+      "key": 4,
+      "why": "هیئت منصفه یا داوران؛ jury با judge فرق دارد",
+      "source": "تمرین تألیفی PDF 68"
+    },
+    {
+      "stem": "The teacher provided the learners ___ new examples.",
+      "opts": [
+        "with",
+        "at",
+        "on",
+        "of"
+      ],
+      "key": 1,
+      "why": "provide sb with sth.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "She is adept ___ reading manuscripts.",
+      "opts": [
+        "to",
+        "at",
+        "of",
+        "by"
+      ],
+      "key": 2,
+      "why": "adept at + ing.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "The researcher devoted time to ___ the text.",
+      "opts": [
+        "review",
+        "reviewed",
+        "reviewing",
+        "reviews"
+      ],
+      "key": 3,
+      "why": "to در devote حرف اضافه است.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "Which verb means to demonstrate that an argument is false?",
+      "opts": [
+        "assert",
+        "refute",
+        "provide",
+        "enhance"
+      ],
+      "key": 2,
+      "why": "refute رد با دلیل؛ assert اظهار ادعا.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "The bell was our ___ to begin.",
+      "opts": [
+        "cue",
+        "queue",
+        "summit",
+        "heritage"
+      ],
+      "key": 1,
+      "why": "cue علامت آغاز؛ queue صف.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "A negative effect is an ___ effect.",
+      "opts": [
+        "averse",
+        "initial",
+        "adverse",
+        "adept"
+      ],
+      "key": 3,
+      "why": "adverse نامطلوب؛ averse to بیزار.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "Choose the noun derived from pronounce.",
+      "opts": [
+        "pronounciation",
+        "pronunciation",
+        "pronouncingly",
+        "pronouncemently"
+      ],
+      "key": 2,
+      "why": "pronunciation املای صحیح اسم تلفظ است.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "We need evidence to ___ the claim.",
+      "opts": [
+        "verify",
+        "vanish",
+        "bloom",
+        "resign"
+      ],
+      "key": 1,
+      "why": "verify راستی‌آزمایی.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "The main ___ of the method is its cost.",
+      "opts": [
+        "expertise",
+        "renown",
+        "drawback",
+        "bloom"
+      ],
+      "key": 3,
+      "why": "drawback نقطه ضعف.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "Can you ___ me your dictionary?",
+      "opts": [
+        "borrow",
+        "lend",
+        "catch",
+        "follow"
+      ],
+      "key": 2,
+      "why": "lend قرض دادن؛ borrow قرض گرفتن.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "The scholar achieved international ___.",
+      "opts": [
+        "renown",
+        "renowned",
+        "resign",
+        "reckless"
+      ],
+      "key": 1,
+      "why": "renown اسم شهرت؛ renowned صفت.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "The company has a serious problem. Choose the word closest to disorder.",
+      "opts": [
+        "heritage",
+        "chaos",
+        "summit",
+        "cue"
+      ],
+      "key": 2,
+      "why": "chaos هرج‌ومرج و غیرشمارا.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "He resigned himself ___ the decision.",
+      "opts": [
+        "at",
+        "for",
+        "to",
+        "with"
+      ],
+      "key": 3,
+      "why": "resign oneself to کنار آمدن با.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "The director tried to ___ curiosity among readers.",
+      "opts": [
+        "foster",
+        "perish",
+        "vanish",
+        "resign"
+      ],
+      "key": 1,
+      "why": "foster پرورش دادن.",
+      "source": "تمرین تکمیلی تألیفی"
+    },
+    {
+      "stem": "We encountered ___ difficult problem.",
+      "opts": [
+        "with a",
+        "a",
+        "to a",
+        "on a"
+      ],
+      "key": 2,
+      "why": "encounter فعل متعدی مستقیم.",
+      "source": "تمرین تکمیلی تألیفی"
+    }
+  ]
+}

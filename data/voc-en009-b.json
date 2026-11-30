@@ -1,0 +1,684 @@
+{
+  "data": [
+    [
+      93,
+      "implicit",
+      "adj",
+      "ɪmˈplɪsɪt",
+      "ضمنی یا کامل",
+      "implied",
+      "The passage contains an implicit assumption.",
+      "explicit متضاد؛ implicit trust اعتماد کامل"
+    ],
+    [
+      93,
+      "jeopardize",
+      "v",
+      "ˈdʒepədaɪz",
+      "به خطر انداختن",
+      "endanger",
+      "Errors jeopardize the project.",
+      "jeopardise بریتانیایی"
+    ],
+    [
+      93,
+      "jeopardy",
+      "n",
+      "ˈdʒepədi",
+      "خطر",
+      "danger",
+      "The plan is in jeopardy.",
+      "put in jeopardy"
+    ],
+    [
+      93,
+      "petrol",
+      "n",
+      "ˈpetrəl",
+      "بنزین",
+      "gasoline",
+      "The car needs petrol.",
+      "gasoline آمریکایی"
+    ],
+    [
+      93,
+      "expedition",
+      "n",
+      "ˌekspəˈdɪʃən",
+      "سفر اکتشافی یا هیئت اعزامی",
+      "exploratory journey",
+      "The team planned an expedition.",
+      "expedition to"
+    ],
+    [
+      93,
+      "refuge",
+      "n",
+      "ˈrefjuːdʒ",
+      "پناه یا پناهگاه",
+      "shelter",
+      "They took refuge in a barn.",
+      "take refuge from"
+    ],
+    [
+      93,
+      "refugee",
+      "n",
+      "ˌrefjuˈdʒiː",
+      "پناهنده",
+      "displaced person",
+      "The charity assists refugees.",
+      "مهاجر و پناهنده یکسان نیستند"
+    ],
+    [
+      93,
+      "lucidity",
+      "n",
+      "luːˈsɪdəti",
+      "وضوح",
+      "clarity",
+      "The essay is remarkable for its lucidity.",
+      "lucid صفت"
+    ],
+    [
+      93,
+      "lucid",
+      "adj",
+      "ˈluːsɪd",
+      "روشن یا شفاف",
+      "clear",
+      "She gave a lucid explanation.",
+      "lucid argument"
+    ],
+    [
+      93,
+      "impress",
+      "v",
+      "ɪmˈpres",
+      "تحت تأثیر قرار دادن",
+      "influence favourably",
+      "Her accuracy impressed us.",
+      "impressed by/with"
+    ],
+    [
+      93,
+      "impression",
+      "n",
+      "ɪmˈpreʃən",
+      "برداشت یا تأثیر",
+      "perception",
+      "The lecture made a good impression.",
+      "impression of"
+    ],
+    [
+      93,
+      "impressive",
+      "adj",
+      "ɪmˈpresɪv",
+      "چشمگیر",
+      "remarkable",
+      "The results were impressive.",
+      "impressively قید"
+    ],
+    [
+      93,
+      "postpone",
+      "v",
+      "pəˈspəʊn",
+      "به تعویق انداختن",
+      "defer",
+      "They postponed the meeting.",
+      "postpone doing"
+    ],
+    [
+      93,
+      "embarrass",
+      "v",
+      "ɪmˈbærəs",
+      "خجالت‌زده کردن",
+      "make uncomfortable",
+      "The question embarrassed him.",
+      "embarrassed حالت فرد"
+    ],
+    [
+      93,
+      "embarrassment",
+      "n",
+      "ɪmˈbærəsmənt",
+      "خجالت یا مایه شرمندگی",
+      "awkwardness",
+      "She hid her embarrassment.",
+      "embarrassment at"
+    ],
+    [
+      93,
+      "dexterity",
+      "n",
+      "dekˈsterəti",
+      "مهارت یا چابکی",
+      "skill",
+      "The work requires manual dexterity.",
+      "manual dexterity"
+    ],
+    [
+      93,
+      "stubborn",
+      "adj",
+      "ˈstʌbən",
+      "لجباز یا سرسخت",
+      "obstinate",
+      "He was stubborn about his decision.",
+      "stubborn resistance"
+    ],
+    [
+      93,
+      "agree",
+      "v",
+      "əˈɡriː",
+      "موافقت کردن",
+      "concur",
+      "We agree with your conclusion.",
+      "agree with sb؛ agree to proposal؛ agree on topic"
+    ],
+    [
+      93,
+      "agreement",
+      "n",
+      "əˈɡriːmənt",
+      "توافق یا قرارداد",
+      "accord",
+      "They reached an agreement.",
+      "agreement between"
+    ],
+    [
+      93,
+      "gullible",
+      "adj",
+      "ˈɡʌləbəl",
+      "ساده‌لوح یا زودباور",
+      "credulous",
+      "The gullible reader believed the rumour.",
+      "متضاد sceptical"
+    ],
+    [
+      94,
+      "sarcasm",
+      "n",
+      "ˈsɑːkæzəm",
+      "طعنه یا ریشخند",
+      "mockery",
+      "His voice contained sarcasm.",
+      "غیرشمارا"
+    ],
+    [
+      94,
+      "sarcastic",
+      "adj",
+      "sɑːˈkæstɪk",
+      "طعنه‌آمیز",
+      "mocking",
+      "She made a sarcastic comment.",
+      "sarcastic remark"
+    ],
+    [
+      94,
+      "disaster",
+      "n",
+      "dɪˈzɑːstə",
+      "فاجعه",
+      "catastrophe",
+      "The failed launch was a disaster.",
+      "disastrous صفت"
+    ],
+    [
+      94,
+      "coward",
+      "n",
+      "ˈkaʊəd",
+      "فرد ترسو",
+      "fearful person",
+      "The character was called a coward.",
+      "اسم"
+    ],
+    [
+      94,
+      "cowardly",
+      "adj",
+      "ˈkaʊədli",
+      "بزدلانه",
+      "craven",
+      "It was a cowardly act.",
+      "با وجود ly صفت است"
+    ],
+    [
+      94,
+      "enigma",
+      "n",
+      "ɪˈnɪɡmə",
+      "معما",
+      "mystery",
+      "The origin remains an enigma.",
+      "enigmatic صفت"
+    ],
+    [
+      94,
+      "bother",
+      "v",
+      "ˈbɒðə",
+      "اذیت کردن یا زحمت کشیدن",
+      "disturb",
+      "Do not bother the reader.",
+      "bother to do"
+    ],
+    [
+      94,
+      "bother",
+      "n",
+      "ˈbɒðə",
+      "زحمت یا دردسر",
+      "trouble",
+      "It caused considerable bother.",
+      "no bother"
+    ],
+    [
+      94,
+      "pour",
+      "v",
+      "pɔː",
+      "ریختن",
+      "flow",
+      "Pour water into the glass.",
+      "pour into/out of"
+    ],
+    [
+      94,
+      "chronicle",
+      "v",
+      "ˈkrɒnɪkəl",
+      "شرح وقایع کردن",
+      "record",
+      "The book chronicles the movement.",
+      "chronicle events"
+    ],
+    [
+      94,
+      "chronicle",
+      "n",
+      "ˈkrɒnɪkəl",
+      "شرح وقایع یا تاریخچه",
+      "account",
+      "The text is a chronicle of events.",
+      "chronicle of"
+    ],
+    [
+      94,
+      "strive",
+      "v",
+      "straɪv",
+      "کوشیدن",
+      "endeavour",
+      "We strive for accuracy.",
+      "strive to do؛ strove/strived"
+    ],
+    [
+      94,
+      "throw",
+      "v",
+      "θrəʊ",
+      "پرت کردن",
+      "toss",
+      "She threw the ball.",
+      "throw–threw–thrown"
+    ],
+    [
+      94,
+      "throw",
+      "n",
+      "θrəʊ",
+      "پرتاب",
+      "toss",
+      "It was a long throw.",
+      "a throw"
+    ],
+    [
+      94,
+      "indefatigable",
+      "adj",
+      "ˌɪndɪˈfætɪɡəbəl",
+      "خستگی‌ناپذیر",
+      "tireless",
+      "He was an indefatigable researcher.",
+      "fatigue ریشه مرتبط"
+    ],
+    [
+      94,
+      "confirm",
+      "v",
+      "kənˈfɜːm",
+      "تأیید کردن",
+      "verify",
+      "Confirm the date before departure.",
+      "confirm that"
+    ],
+    [
+      94,
+      "confirmation",
+      "n",
+      "ˌkɒnfəˈmeɪʃən",
+      "تأیید یا تأییدیه",
+      "verification",
+      "We await confirmation of the booking.",
+      "confirmation of"
+    ],
+    [
+      94,
+      "heedless",
+      "adj",
+      "ˈhiːdləs",
+      "بی‌اعتنا",
+      "unmindful",
+      "He was heedless of advice.",
+      "heedless of"
+    ],
+    [
+      94,
+      "still",
+      "adv",
+      "stɪl",
+      "هنوز یا با این حال",
+      "yet",
+      "She still studies every evening.",
+      "جایگاه پیش از فعل اصلی"
+    ],
+    [
+      94,
+      "still",
+      "adj",
+      "stɪl",
+      "بی‌حرکت یا ساکن",
+      "motionless",
+      "The lake was still.",
+      "stand still"
+    ],
+    [
+      94,
+      "still",
+      "v",
+      "stɪl",
+      "آرام یا متوقف کردن",
+      "quiet",
+      "The explanation stilled their doubts.",
+      "رسمی"
+    ],
+    [
+      94,
+      "rudimentary",
+      "adj",
+      "ˌruːdɪˈmentəri",
+      "ابتدایی یا بسیار ساده",
+      "basic",
+      "He has rudimentary knowledge of grammar.",
+      "rudiments اصول اولیه"
+    ],
+    [
+      94,
+      "derive",
+      "v",
+      "dɪˈraɪv",
+      "مشتق شدن یا به دست آوردن",
+      "obtain",
+      "We derive meaning from context.",
+      "derive from"
+    ],
+    [
+      94,
+      "exceed",
+      "v",
+      "ɪkˈsiːd",
+      "فراتر رفتن از",
+      "surpass",
+      "The cost exceeded the limit.",
+      "مفعول مستقیم"
+    ],
+    [
+      94,
+      "exceedingly",
+      "adv",
+      "ɪkˈsiːdɪŋli",
+      "بسیار یا به‌شدت",
+      "extremely",
+      "The task was exceedingly difficult.",
+      "قید شدت"
+    ],
+    [
+      95,
+      "sporadic",
+      "adj",
+      "spəˈrædɪk",
+      "گاه‌به‌گاه یا پراکنده",
+      "intermittent",
+      "The archive contains sporadic reports.",
+      "sporadic vs regular"
+    ],
+    [
+      95,
+      "fine",
+      "v",
+      "faɪn",
+      "جریمه کردن",
+      "penalize",
+      "The council fined the company.",
+      "fine sb for"
+    ],
+    [
+      95,
+      "fine",
+      "n",
+      "faɪn",
+      "جریمه",
+      "penalty",
+      "He paid a fine.",
+      "impose a fine"
+    ],
+    [
+      95,
+      "fine",
+      "adj",
+      "faɪn",
+      "خوب یا ظریف",
+      "acceptable",
+      "The arrangement is fine.",
+      "fine detail"
+    ],
+    [
+      95,
+      "fine",
+      "adv",
+      "faɪn",
+      "به‌خوبی",
+      "well",
+      "The device works fine.",
+      "کاربرد غیررسمی"
+    ],
+    [
+      95,
+      "scrutinize",
+      "v",
+      "ˈskruːtənaɪz",
+      "موشکافی کردن",
+      "examine closely",
+      "Scrutinize the evidence carefully.",
+      "scrutinise بریتانیایی"
+    ],
+    [
+      95,
+      "scrutiny",
+      "n",
+      "ˈskruːtəni",
+      "بررسی دقیق",
+      "inspection",
+      "The report came under scrutiny.",
+      "under scrutiny"
+    ],
+    [
+      95,
+      "efface",
+      "v",
+      "ɪˈfeɪs",
+      "پاک یا محو کردن",
+      "erase",
+      "Time effaced the inscription.",
+      "efface sth from"
+    ],
+    [
+      95,
+      "eraser",
+      "n",
+      "ɪˈreɪzə",
+      "پاک‌کن",
+      "rubber",
+      "Use an eraser for the pencil marks.",
+      "rubber بریتانیایی"
+    ],
+    [
+      95,
+      "incredible",
+      "adj",
+      "ɪnˈkredəbəl",
+      "باورنکردنی",
+      "unbelievable",
+      "The view was incredible.",
+      "credible متضاد در معنای باورپذیری"
+    ],
+    [
+      95,
+      "incredibly",
+      "adv",
+      "ɪnˈkredəbli",
+      "به‌طرز باورنکردنی یا بسیار",
+      "extremely",
+      "The task was incredibly simple.",
+      "قید شدت"
+    ],
+    [
+      95,
+      "velocity",
+      "n",
+      "vəˈlɒsəti",
+      "سرعت",
+      "speed",
+      "The instrument measures velocity.",
+      "در فیزیک سرعت برداری"
+    ],
+    [
+      95,
+      "steam",
+      "v",
+      "stiːm",
+      "بخار کردن یا بخارپز کردن",
+      "cook with steam",
+      "She steamed the vegetables.",
+      "steam up"
+    ],
+    [
+      95,
+      "steam",
+      "n",
+      "stiːm",
+      "بخار",
+      "water vapour",
+      "Steam rose from the pot.",
+      "غیرشمارا"
+    ],
+    [
+      95,
+      "dispersal",
+      "n",
+      "dɪˈspɜːsəl",
+      "پراکندگی",
+      "scattering",
+      "Wind aids seed dispersal.",
+      "disperse فعل"
+    ],
+    [
+      95,
+      "convey",
+      "v",
+      "kənˈveɪ",
+      "انتقال دادن یا بیان کردن",
+      "communicate",
+      "Words convey meaning.",
+      "convey sth to sb"
+    ],
+    [
+      95,
+      "conveyance",
+      "n",
+      "kənˈveɪəns",
+      "انتقال یا وسیله نقلیه",
+      "transport",
+      "The conveyance of goods takes time.",
+      "سند انتقال نیز"
+    ],
+    [
+      95,
+      "lead",
+      "v",
+      "liːd",
+      "هدایت یا رهبری کردن",
+      "guide",
+      "She led the discussion.",
+      "lead–led–led"
+    ],
+    [
+      95,
+      "lead",
+      "n",
+      "liːd",
+      "برتری یا سرنخ یا نقش اصلی",
+      "advantage",
+      "The team held a narrow lead.",
+      "take the lead"
+    ],
+    [
+      95,
+      "lead",
+      "n",
+      "led",
+      "سرب",
+      "metal",
+      "The sample contains lead.",
+      "تلفظ متفاوت از رهبری"
+    ],
+    [
+      95,
+      "tent",
+      "n",
+      "tent",
+      "چادر",
+      "portable shelter",
+      "They slept in a tent.",
+      "pitch a tent"
+    ],
+    [
+      95,
+      "pinpoint",
+      "v",
+      "ˈpɪnpɔɪnt",
+      "دقیقاً مشخص کردن",
+      "identify precisely",
+      "Pinpoint the source of the error.",
+      "pinpoint a location"
+    ],
+    [
+      95,
+      "pinpoint",
+      "n",
+      "ˈpɪnpɔɪnt",
+      "نقطه بسیار کوچک",
+      "tiny point",
+      "A pinpoint of light appeared.",
+      "pinpoint of"
+    ]
+  ]
+}

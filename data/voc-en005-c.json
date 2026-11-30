@@ -1,0 +1,590 @@
+{
+  "data": [
+    [
+      55,
+      "attractive",
+      "adj",
+      "əˈtræktɪv",
+      "جذاب",
+      "appealing",
+      "The offer seems attractive.",
+      "attract فعل"
+    ],
+    [
+      55,
+      "gradual",
+      "adj",
+      "ˈɡrædʒuəl",
+      "تدریجی",
+      "progressive",
+      "We saw gradual improvement.",
+      "gradually قید"
+    ],
+    [
+      55,
+      "gradually",
+      "adv",
+      "ˈɡrædʒuəli",
+      "به تدریج",
+      "little by little",
+      "The noise gradually decreased.",
+      "قید تغییر"
+    ],
+    [
+      55,
+      "fat",
+      "adj",
+      "fæt",
+      "چاق یا پهن",
+      "overweight",
+      "The book is fat and heavy.",
+      "برای افراد ممکن است بی‌ادبانه باشد"
+    ],
+    [
+      55,
+      "fat",
+      "n",
+      "fæt",
+      "چربی",
+      "lipid",
+      "The recipe contains fat.",
+      "غیرشمارا یا انواع fats"
+    ],
+    [
+      55,
+      "attack",
+      "v",
+      "əˈtæk",
+      "حمله کردن",
+      "assault",
+      "The dog attacked the toy.",
+      "attack sb/sth"
+    ],
+    [
+      55,
+      "attack",
+      "n",
+      "əˈtæk",
+      "حمله",
+      "assault",
+      "The system survived an attack.",
+      "under attack"
+    ],
+    [
+      55,
+      "community",
+      "n",
+      "kəˈmjuːnəti",
+      "جامعه یا اجتماع",
+      "group",
+      "The library serves the community.",
+      "local community"
+    ],
+    [
+      55,
+      "sign",
+      "v",
+      "saɪn",
+      "امضا یا علامت دادن",
+      "endorse",
+      "Please sign the form.",
+      "sign a contract؛ g تلفظ نمی‌شود"
+    ],
+    [
+      55,
+      "sign",
+      "n",
+      "saɪn",
+      "نشانه یا علامت",
+      "indication",
+      "This is a sign of progress.",
+      "sign of"
+    ],
+    [
+      55,
+      "anymore",
+      "adv",
+      "ˌeniˈmɔː",
+      "دیگر",
+      "any longer",
+      "I do not live there anymore.",
+      "any more بریتانیایی؛ غالباً منفی"
+    ],
+    [
+      55,
+      "support",
+      "v",
+      "səˈpɔːt",
+      "حمایت یا پشتیبانی کردن",
+      "assist",
+      "The evidence supports the claim.",
+      "support sb/sth"
+    ],
+    [
+      55,
+      "support",
+      "n",
+      "səˈpɔːt",
+      "حمایت",
+      "assistance",
+      "Thank you for your support.",
+      "support for"
+    ],
+    [
+      55,
+      "try",
+      "v",
+      "traɪ",
+      "تلاش یا امتحان کردن",
+      "attempt",
+      "Try to finish the task.",
+      "try to do تلاش؛ try doing امتحان روش"
+    ],
+    [
+      55,
+      "try",
+      "n",
+      "traɪ",
+      "تلاش یا امتحان",
+      "attempt",
+      "It is worth a try.",
+      "give it a try"
+    ],
+    [
+      55,
+      "engine",
+      "n",
+      "ˈendʒɪn",
+      "موتور",
+      "motor",
+      "The engine stopped.",
+      "search engine موتور جستجو"
+    ],
+    [
+      55,
+      "uniform",
+      "adj",
+      "ˈjuːnɪfɔːm",
+      "یکدست",
+      "consistent",
+      "The results are not uniform.",
+      "uniform distribution"
+    ],
+    [
+      55,
+      "uniform",
+      "n",
+      "ˈjuːnɪfɔːm",
+      "لباس فرم",
+      "standard clothing",
+      "He wears a uniform.",
+      "a uniform با صدای y"
+    ],
+    [
+      55,
+      "solve",
+      "v",
+      "sɒlv",
+      "حل کردن",
+      "resolve",
+      "Can you solve the puzzle?",
+      "solve a problem"
+    ],
+    [
+      55,
+      "solution",
+      "n",
+      "səˈluːʃən",
+      "راه‌حل یا محلول",
+      "answer",
+      "We found a solution.",
+      "solution to"
+    ],
+    [
+      55,
+      "mosque",
+      "n",
+      "mɒsk",
+      "مسجد",
+      "Muslim place of worship",
+      "The mosque has a courtyard.",
+      "at the mosque"
+    ],
+    [
+      55,
+      "push",
+      "v",
+      "pʊʃ",
+      "هل دادن یا فشار دادن",
+      "press",
+      "Push the door gently.",
+      "متضاد pull"
+    ],
+    [
+      55,
+      "push",
+      "n",
+      "pʊʃ",
+      "هل یا تلاش",
+      "effort",
+      "Give the door a push.",
+      "a push for"
+    ],
+    [
+      55,
+      "elbow",
+      "n",
+      "ˈelbəʊ",
+      "آرنج",
+      "arm joint",
+      "He hurt his elbow.",
+      "elbow joint"
+    ],
+    [
+      55,
+      "contact",
+      "v",
+      "ˈkɒntækt",
+      "تماس گرفتن",
+      "reach",
+      "Contact the editor.",
+      "بدون with بعد از فعل"
+    ],
+    [
+      55,
+      "contact",
+      "n",
+      "ˈkɒntækt",
+      "تماس یا آشنا",
+      "connection",
+      "We stayed in contact.",
+      "in contact with"
+    ],
+    [
+      55,
+      "tongue",
+      "n",
+      "tʌŋ",
+      "زبان عضو دهان یا گویش",
+      "language",
+      "Arabic is her mother tongue.",
+      "mother tongue؛ g پایانی بی‌صدا"
+    ],
+    [
+      55,
+      "hear",
+      "v",
+      "hɪə",
+      "شنیدن",
+      "perceive sound",
+      "I can hear music.",
+      "hear–heard–heard؛ listen to عمدی"
+    ],
+    [
+      55,
+      "wallet",
+      "n",
+      "ˈwɒlɪt",
+      "کیف پول",
+      "billfold",
+      "He found his wallet.",
+      "wallet قابل شمارش"
+    ],
+    [
+      56,
+      "climate",
+      "n",
+      "ˈklaɪmət",
+      "اقلیم یا آب‌وهوا",
+      "weather pattern",
+      "The region has a dry climate.",
+      "climate بلندمدت؛ weather کوتاه‌مدت"
+    ],
+    [
+      56,
+      "terrible",
+      "adj",
+      "ˈterəbəl",
+      "وحشتناک یا بسیار بد",
+      "awful",
+      "It was a terrible mistake.",
+      "terribly قید"
+    ],
+    [
+      56,
+      "canal",
+      "n",
+      "kəˈnæl",
+      "آبراه یا کانال",
+      "waterway",
+      "We walked beside the canal.",
+      "کانال مصنوعی معمولاً"
+    ],
+    [
+      56,
+      "fact",
+      "n",
+      "fækt",
+      "واقعیت",
+      "truth",
+      "Check the facts.",
+      "in fact؛ despite the fact that"
+    ],
+    [
+      56,
+      "reject",
+      "v",
+      "rɪˈdʒekt",
+      "رد کردن",
+      "refuse",
+      "They rejected the proposal.",
+      "تکیه دوم"
+    ],
+    [
+      56,
+      "reject",
+      "n",
+      "ˈriːdʒekt",
+      "محصول مردود یا فرد طردشده",
+      "discard",
+      "The factory sells rejects.",
+      "تکیه اول؛ برای افراد تحقیرآمیز"
+    ],
+    [
+      56,
+      "villa",
+      "n",
+      "ˈvɪlə",
+      "ویلا",
+      "country house",
+      "They rented a villa.",
+      "قابل شمارش"
+    ],
+    [
+      56,
+      "rest",
+      "v",
+      "rest",
+      "استراحت کردن",
+      "relax",
+      "Rest for a while.",
+      "rest after work"
+    ],
+    [
+      56,
+      "rest",
+      "n",
+      "rest",
+      "استراحت یا باقی‌مانده",
+      "remainder",
+      "Read the rest of the chapter.",
+      "take a rest؛ the rest of"
+    ],
+    [
+      56,
+      "biography",
+      "n",
+      "baɪˈɒɡrəfi",
+      "زندگینامه",
+      "life story",
+      "I read a biography of the scholar.",
+      "autobiography خودزندگینامه"
+    ],
+    [
+      56,
+      "culture",
+      "n",
+      "ˈkʌltʃə",
+      "فرهنگ",
+      "traditions",
+      "Language reflects culture.",
+      "cultures انواع"
+    ],
+    [
+      56,
+      "cultural",
+      "adj",
+      "ˈkʌltʃərəl",
+      "فرهنگی",
+      "culture-related",
+      "We study cultural history.",
+      "culturally قید"
+    ],
+    [
+      56,
+      "galaxy",
+      "n",
+      "ˈɡæləksi",
+      "کهکشان یا مجموعه بزرگ",
+      "star system",
+      "The galaxy contains many stars.",
+      "a galaxy of در کاربرد استعاری"
+    ],
+    [
+      56,
+      "exercise",
+      "v",
+      "ˈeksəsaɪz",
+      "ورزش یا اعمال کردن",
+      "work out",
+      "She exercises daily.",
+      "exercise a right اعمال حق"
+    ],
+    [
+      56,
+      "exercise",
+      "n",
+      "ˈeksəsaɪz",
+      "ورزش یا تمرین",
+      "practice",
+      "Complete the next exercise.",
+      "exercise کلی غیرشمارا؛ تمرین شمارا"
+    ],
+    [
+      56,
+      "guest",
+      "v",
+      "ɡest",
+      "به عنوان مهمان حضور یافتن",
+      "appear as a guest",
+      "She guested on a radio show.",
+      "guest on"
+    ],
+    [
+      56,
+      "guest",
+      "n",
+      "ɡest",
+      "مهمان",
+      "visitor",
+      "We welcomed our guests.",
+      "guest of honour"
+    ],
+    [
+      56,
+      "guest",
+      "adj",
+      "ɡest",
+      "مربوط به مهمان",
+      "visiting",
+      "The guest speaker arrived.",
+      "guest bedroom؛ وصفی"
+    ],
+    [
+      56,
+      "package",
+      "v",
+      "ˈpækɪdʒ",
+      "بسته‌بندی کردن",
+      "pack",
+      "They package the goods carefully.",
+      "packaging اسم"
+    ],
+    [
+      56,
+      "package",
+      "n",
+      "ˈpækɪdʒ",
+      "بسته",
+      "parcel",
+      "A package arrived today.",
+      "package deal"
+    ],
+    [
+      56,
+      "bee",
+      "n",
+      "biː",
+      "زنبور",
+      "pollinating insect",
+      "A bee landed on a flower.",
+      "هم‌آوا با be"
+    ],
+    [
+      56,
+      "crack",
+      "v",
+      "kræk",
+      "ترک انداختن یا شکستن",
+      "split",
+      "The glass cracked.",
+      "crack a code رمزگشایی"
+    ],
+    [
+      56,
+      "crack",
+      "n",
+      "kræk",
+      "ترک یا شکاف",
+      "fissure",
+      "There is a crack in the wall.",
+      "crack in"
+    ],
+    [
+      56,
+      "noon",
+      "n",
+      "nuːn",
+      "ظهر",
+      "midday",
+      "Meet me at noon.",
+      "at noon"
+    ],
+    [
+      56,
+      "afternoon",
+      "n",
+      "ˌɑːftəˈnuːn",
+      "بعدازظهر",
+      "post-noon period",
+      "We met in the afternoon.",
+      "on Monday afternoon"
+    ],
+    [
+      56,
+      "request",
+      "v",
+      "rɪˈkwest",
+      "درخواست کردن",
+      "ask for",
+      "They requested more information.",
+      "request sth؛ رسمی"
+    ],
+    [
+      56,
+      "request",
+      "n",
+      "rɪˈkwest",
+      "درخواست",
+      "appeal",
+      "We received a request.",
+      "request for"
+    ],
+    [
+      56,
+      "chest",
+      "n",
+      "tʃest",
+      "قفسه سینه یا صندوق",
+      "trunk",
+      "The old chest contained books.",
+      "chest of drawers دراور"
+    ]
+  ],
+  "grammar": [
+    [
+      "تمرین تکمیلی: کاربرد و هم‌آیی",
+      "این صفحه بخش گرامر مستقل ندارد. تفاوت try to do (تلاش برای انجام) و try doing (امتحان کردن روش)؛ contact someone در برابر be in contact with someone؛ solution to a problem.",
+      "We found a solution ___ the problem.",
+      "to",
+      "with|at|by"
+    ],
+    [
+      "تمرین تکمیلی: نقش و شمارایی",
+      "این صفحه بخش گرامر مستقل ندارد. reject فعل با تکیه دوم و اسم با تکیه اول؛ exercise به معنی ورزش کلی غیرشمارا و به معنی تمرین مشخص شمارا؛ the rest of باقی‌مانده.",
+      "They rejected the proposal. Which role is rejected?",
+      "verb",
+      "noun|adjective|preposition"
+    ]
+  ]
+}

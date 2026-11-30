@@ -1,0 +1,574 @@
+{
+  "data": [
+    [
+      107,
+      "deteriorate",
+      "v",
+      "dɪˈtɪəriəreɪt",
+      "بدتر شدن یا رو به زوال رفتن",
+      "worsen",
+      "The condition of the paper deteriorated.",
+      "deteriorate فعل لازم رایج"
+    ],
+    [
+      107,
+      "deterioration",
+      "n",
+      "dɪˌtɪəriəˈreɪʃən",
+      "زوال یا وخامت",
+      "decline",
+      "The archive showed signs of deterioration.",
+      "deterioration in"
+    ],
+    [
+      107,
+      "victimize",
+      "v",
+      "ˈvɪktɪmaɪz",
+      "قربانی تبعیض یا بدرفتاری کردن",
+      "mistreat",
+      "The policy must not victimize students.",
+      "victimise بریتانیایی"
+    ],
+    [
+      107,
+      "victim",
+      "n",
+      "ˈvɪktɪm",
+      "قربانی",
+      "affected person",
+      "She was a victim of fraud.",
+      "victim of"
+    ],
+    [
+      107,
+      "raise",
+      "v",
+      "reɪz",
+      "بالا بردن یا مطرح یا جمع‌آوری کردن",
+      "lift",
+      "The committee raised a question.",
+      "raise متعدی؛ rise لازم"
+    ],
+    [
+      107,
+      "raise",
+      "n",
+      "reɪz",
+      "افزایش حقوق",
+      "pay increase",
+      "He received a raise.",
+      "pay rise بریتانیایی"
+    ],
+    [
+      107,
+      "curtain",
+      "n",
+      "ˈkɜːtən",
+      "پرده",
+      "drape",
+      "She drew the curtains.",
+      "draw the curtains"
+    ],
+    [
+      107,
+      "limit",
+      "v",
+      "ˈlɪmɪt",
+      "محدود کردن",
+      "restrict",
+      "Limit the answer to three sentences.",
+      "limit A to B"
+    ],
+    [
+      107,
+      "limit",
+      "n",
+      "ˈlɪmɪt",
+      "حد یا مرز",
+      "boundary",
+      "There is a limit to our patience.",
+      "set a limit on"
+    ],
+    [
+      107,
+      "limitation",
+      "n",
+      "ˌlɪmɪˈteɪʃən",
+      "محدودیت یا کاستی",
+      "restriction",
+      "The study has several limitations.",
+      "limitation of"
+    ],
+    [
+      107,
+      "bowl",
+      "n",
+      "bəʊl",
+      "کاسه",
+      "dish",
+      "Mix the ingredients in a bowl.",
+      "a bowl of"
+    ],
+    [
+      107,
+      "transit",
+      "v",
+      "ˈtrænzɪt",
+      "عبور کردن یا عبور دادن",
+      "pass through",
+      "The cargo transited the port.",
+      "فعل رسمی"
+    ],
+    [
+      107,
+      "transit",
+      "n",
+      "ˈtrænzɪt",
+      "عبور یا حمل‌ونقل",
+      "transport",
+      "The parcel is in transit.",
+      "in transit"
+    ],
+    [
+      107,
+      "transition",
+      "n",
+      "trænˈzɪʃən",
+      "گذار یا انتقال",
+      "changeover",
+      "The transition to university took time.",
+      "transition from/to"
+    ],
+    [
+      107,
+      "sophistication",
+      "n",
+      "səˌfɪstɪˈkeɪʃən",
+      "پیچیدگی یا پختگی",
+      "refinement",
+      "The design shows sophistication.",
+      "sophisticated صفت"
+    ],
+    [
+      107,
+      "sophisticated",
+      "adj",
+      "səˈfɪstɪkeɪtɪd",
+      "پیچیده یا پیشرفته یا پخته",
+      "advanced",
+      "The lab uses sophisticated equipment.",
+      "sophisticated system"
+    ],
+    [
+      107,
+      "inquire",
+      "v",
+      "ɪnˈkwaɪə",
+      "پرس‌وجو کردن",
+      "ask",
+      "I inquired about the course.",
+      "inquire about؛ enquire"
+    ],
+    [
+      107,
+      "enquiry",
+      "n",
+      "ɪnˈkwaɪəri",
+      "پرس‌وجو یا تحقیق",
+      "inquiry",
+      "We received an enquiry about the book.",
+      "enquiry/inquiry"
+    ],
+    [
+      107,
+      "multiple",
+      "n",
+      "ˈmʌltɪpəl",
+      "مضرب",
+      "product of an integer",
+      "Twelve is a multiple of three.",
+      "multiple of"
+    ],
+    [
+      107,
+      "multiple",
+      "adj",
+      "ˈmʌltɪpəl",
+      "چندگانه یا متعدد",
+      "numerous",
+      "The question has multiple parts.",
+      "multiple choice"
+    ],
+    [
+      107,
+      "attach",
+      "v",
+      "əˈtætʃ",
+      "پیوست یا متصل کردن",
+      "fasten",
+      "Attach the file to the message.",
+      "attach A to B"
+    ],
+    [
+      107,
+      "attachment",
+      "n",
+      "əˈtætʃmənt",
+      "پیوست یا دلبستگی",
+      "connection",
+      "The email has an attachment.",
+      "attachment to"
+    ],
+    [
+      107,
+      "broad",
+      "adj",
+      "brɔːd",
+      "گسترده یا عریض",
+      "wide",
+      "The book provides a broad overview.",
+      "broad range"
+    ],
+    [
+      107,
+      "broadly",
+      "adv",
+      "ˈbrɔːdli",
+      "به‌طور کلی یا گسترده",
+      "generally",
+      "The results are broadly similar.",
+      "broadly speaking"
+    ],
+    [
+      107,
+      "pose",
+      "v",
+      "pəʊz",
+      "ایجاد کردن یا ژست گرفتن",
+      "present",
+      "The error poses a problem.",
+      "pose a threat؛ pose for"
+    ],
+    [
+      107,
+      "pose",
+      "n",
+      "pəʊz",
+      "ژست یا حالت ظاهری",
+      "posture",
+      "The artist drew a seated pose.",
+      "strike a pose"
+    ],
+    [
+      107,
+      "expediency",
+      "n",
+      "ɪkˈspiːdiənsi",
+      "مصلحت‌سنجی یا سودمندی عملی",
+      "practical convenience",
+      "The choice was driven by expediency.",
+      "گاه در برابر principle"
+    ],
+    [
+      107,
+      "expedient",
+      "adj",
+      "ɪkˈspiːdiənt",
+      "مصلحت‌آمیز یا مناسب موقعیت",
+      "practical",
+      "It seemed expedient to delay the vote.",
+      "گاه بار منفی"
+    ],
+    [
+      107,
+      "expedient",
+      "n",
+      "ɪkˈspiːdiənt",
+      "راه‌حل مصلحتی یا تدبیر",
+      "means",
+      "They adopted a temporary expedient.",
+      "an expedient"
+    ],
+    [
+      108,
+      "demonstrate",
+      "v",
+      "ˈdemənstreɪt",
+      "نشان دادن یا اثبات یا تظاهرات کردن",
+      "show",
+      "The experiment demonstrates the principle.",
+      "demonstrate that"
+    ],
+    [
+      108,
+      "demonstration",
+      "n",
+      "ˌdemənˈstreɪʃən",
+      "نمایش یا اثبات یا تظاهرات",
+      "display",
+      "The tutor gave a demonstration.",
+      "demonstration of"
+    ],
+    [
+      108,
+      "perceive",
+      "v",
+      "pəˈsiːv",
+      "درک یا دریافت کردن",
+      "discern",
+      "Readers perceive the tone differently.",
+      "perceive A as B"
+    ],
+    [
+      108,
+      "perception",
+      "n",
+      "pəˈsepʃən",
+      "ادراک یا برداشت",
+      "awareness",
+      "The study explores perception of time.",
+      "perception of"
+    ],
+    [
+      108,
+      "sympathize",
+      "v",
+      "ˈsɪmpəθaɪz",
+      "همدردی یا همدلی کردن",
+      "empathize",
+      "I sympathize with her situation.",
+      "sympathize with"
+    ],
+    [
+      108,
+      "sympathy",
+      "n",
+      "ˈsɪmpəθi",
+      "همدردی یا همدلی",
+      "compassion",
+      "She expressed sympathy for the family.",
+      "sympathy for/with"
+    ],
+    [
+      108,
+      "vessel",
+      "n",
+      "ˈvesəl",
+      "کشتی یا رگ یا ظرف",
+      "ship",
+      "The vessel entered the harbour.",
+      "blood vessel"
+    ],
+    [
+      108,
+      "rationality",
+      "n",
+      "ˌræʃəˈnæləti",
+      "عقلانیت",
+      "reasonableness",
+      "The author examines rationality.",
+      "rational صفت"
+    ],
+    [
+      108,
+      "rational",
+      "adj",
+      "ˈræʃənəl",
+      "عقلانی یا منطقی",
+      "reasonable",
+      "We need a rational explanation.",
+      "irrational متضاد"
+    ],
+    [
+      108,
+      "therapy",
+      "n",
+      "ˈθerəpi",
+      "درمان",
+      "treatment",
+      "The article discusses speech therapy.",
+      "in therapy"
+    ],
+    [
+      108,
+      "therapeutic",
+      "adj",
+      "ˌθerəˈpjuːtɪk",
+      "درمانی یا آرامش‌بخش",
+      "healing",
+      "Music can have therapeutic value.",
+      "therapeutic effect"
+    ],
+    [
+      108,
+      "mount",
+      "v",
+      "maʊnt",
+      "سوار یا نصب کردن یا افزایش یافتن",
+      "climb",
+      "Pressure mounted as the deadline approached.",
+      "mount a display"
+    ],
+    [
+      108,
+      "mount",
+      "n",
+      "maʊnt",
+      "پایه یا مرکب یا کوه در نام خاص",
+      "support",
+      "The camera rests on a mount.",
+      "Mount پیش از نام کوه"
+    ],
+    [
+      108,
+      "mountain",
+      "n",
+      "ˈmaʊntən",
+      "کوه",
+      "peak",
+      "The mountain was covered in snow.",
+      "mountain range"
+    ],
+    [
+      108,
+      "efficacy",
+      "n",
+      "ˈefɪkəsi",
+      "اثربخشی",
+      "effectiveness",
+      "The trial assessed the efficacy of the method.",
+      "efficacy of؛ efficiency کارایی"
+    ],
+    [
+      108,
+      "sound",
+      "v",
+      "saʊnd",
+      "به نظر رسیدن یا به صدا درآمدن",
+      "seem",
+      "Your explanation sounds reasonable.",
+      "sound + صفت"
+    ],
+    [
+      108,
+      "sound",
+      "n",
+      "saʊnd",
+      "صدا یا صوت",
+      "noise",
+      "A faint sound came from the hall.",
+      "sound of"
+    ],
+    [
+      108,
+      "vase",
+      "n",
+      "vɑːz",
+      "گلدان",
+      "flower container",
+      "She put flowers in the vase.",
+      "تلفظ بریتانیایی"
+    ],
+    [
+      108,
+      "effort",
+      "n",
+      "ˈefət",
+      "تلاش یا کوشش",
+      "attempt",
+      "The task requires effort.",
+      "make an effort to"
+    ],
+    [
+      108,
+      "effortless",
+      "adj",
+      "ˈefətləs",
+      "بی‌زحمت",
+      "easy",
+      "Her delivery seemed effortless.",
+      "effortlessly قید"
+    ],
+    [
+      108,
+      "species",
+      "n",
+      "ˈspiːʃiːz",
+      "گونه",
+      "kind of organism",
+      "Several species inhabit the forest.",
+      "مفرد و جمع هم‌شکل"
+    ],
+    [
+      108,
+      "reason",
+      "v",
+      "ˈriːzən",
+      "استدلال کردن",
+      "deduce",
+      "She reasoned that the claim was false.",
+      "reason that"
+    ],
+    [
+      108,
+      "reason",
+      "n",
+      "ˈriːzən",
+      "دلیل یا عقل",
+      "cause",
+      "What is the reason for the delay?",
+      "reason for؛ reason why"
+    ],
+    [
+      108,
+      "breakfast",
+      "n",
+      "ˈbrekfəst",
+      "صبحانه",
+      "morning meal",
+      "We had breakfast early.",
+      "have breakfast"
+    ],
+    [
+      108,
+      "curiosity",
+      "n",
+      "ˌkjʊəriˈɒsəti",
+      "کنجکاوی",
+      "inquisitiveness",
+      "Curiosity motivates learning.",
+      "out of curiosity"
+    ],
+    [
+      108,
+      "curious",
+      "adj",
+      "ˈkjʊəriəs",
+      "کنجکاو یا عجیب",
+      "inquisitive",
+      "She was curious about the text.",
+      "curious about/to know"
+    ],
+    [
+      108,
+      "fuel",
+      "v",
+      "ˈfjuːəl",
+      "سوخت‌رسانی یا تشدید کردن",
+      "stimulate",
+      "The debate fueled interest.",
+      "fuelled بریتانیایی"
+    ],
+    [
+      108,
+      "fuel",
+      "n",
+      "ˈfjuːəl",
+      "سوخت",
+      "energy source",
+      "The engine needs fuel.",
+      "fuel consumption"
+    ]
+  ]
+}

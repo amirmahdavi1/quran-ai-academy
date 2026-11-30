@@ -1,0 +1,904 @@
+{
+  "data": [
+    [
+      145,
+      "union",
+      "n",
+      "ˈjuːniən",
+      "اتحاد یا اتحادیه",
+      "association",
+      "The workers joined a union.",
+      "union with"
+    ],
+    [
+      145,
+      "precise",
+      "adj",
+      "prɪˈsaɪs",
+      "دقیق",
+      "exact",
+      "Give a precise definition.",
+      "precise measurement"
+    ],
+    [
+      145,
+      "precision",
+      "n",
+      "prɪˈsɪʒən",
+      "دقت",
+      "exactness",
+      "The instrument measures with precision.",
+      "precision ≠ accuracy در آمار"
+    ],
+    [
+      145,
+      "determine",
+      "v",
+      "dɪˈtɜːmɪn",
+      "تعیین کردن",
+      "establish",
+      "Determine the cause of the error.",
+      "determine whether"
+    ],
+    [
+      145,
+      "determination",
+      "n",
+      "dɪˌtɜːmɪˈneɪʃən",
+      "عزم یا تعیین",
+      "resolve",
+      "She showed great determination.",
+      "determination to do"
+    ],
+    [
+      145,
+      "assist",
+      "v",
+      "əˈsɪst",
+      "کمک کردن",
+      "help",
+      "The tutor assisted us with revision.",
+      "assist sb with"
+    ],
+    [
+      145,
+      "assistance",
+      "n",
+      "əˈsɪstəns",
+      "کمک",
+      "aid",
+      "We appreciate your assistance.",
+      "غیرشمارا"
+    ],
+    [
+      145,
+      "assistant",
+      "n",
+      "əˈsɪstənt",
+      "دستیار",
+      "helper",
+      "The assistant organized the files.",
+      "research assistant"
+    ],
+    [
+      145,
+      "assistant",
+      "adj",
+      "əˈsɪstənt",
+      "معاون",
+      "deputy",
+      "She is an assistant manager.",
+      "پیش از اسم"
+    ],
+    [
+      145,
+      "recession",
+      "n",
+      "rɪˈseʃən",
+      "رکود اقتصادی",
+      "downturn",
+      "The recession affected employment.",
+      "economic recession"
+    ],
+    [
+      145,
+      "heuristic",
+      "adj",
+      "hjʊəˈrɪstɪk",
+      "اکتشافی یا مبتنی بر راهکار تجربی",
+      "rule-of-thumb",
+      "The algorithm uses a heuristic approach.",
+      "تضمین‌کننده بهترین جواب نیست"
+    ],
+    [
+      145,
+      "eternal",
+      "adj",
+      "ɪˈtɜːnəl",
+      "ابدی",
+      "everlasting",
+      "The text discusses eternal life.",
+      "eternity"
+    ],
+    [
+      145,
+      "freedom",
+      "n",
+      "ˈfriːdəm",
+      "آزادی",
+      "liberty",
+      "The policy protects freedom of expression.",
+      "freedom to do"
+    ],
+    [
+      145,
+      "free",
+      "adj",
+      "friː",
+      "آزاد یا رایگان",
+      "unrestricted",
+      "The course is free.",
+      "free of charge"
+    ],
+    [
+      145,
+      "stimulate",
+      "v",
+      "ˈstɪmjʊleɪt",
+      "تحریک یا برانگیختن",
+      "encourage",
+      "Questions stimulate discussion.",
+      "stimulate interest"
+    ],
+    [
+      145,
+      "convention",
+      "n",
+      "kənˈvenʃən",
+      "عرف یا همایش یا پیمان",
+      "custom",
+      "The text follows a scholarly convention.",
+      "convention on"
+    ],
+    [
+      145,
+      "conventional",
+      "adj",
+      "kənˈvenʃənəl",
+      "مرسوم یا سنتی",
+      "traditional",
+      "They used a conventional method.",
+      "unconventional"
+    ],
+    [
+      145,
+      "recline",
+      "v",
+      "rɪˈklaɪn",
+      "لم دادن یا خم شدن",
+      "lean back",
+      "She reclined in her chair.",
+      "recline on"
+    ],
+    [
+      145,
+      "scratch",
+      "v",
+      "skrætʃ",
+      "خاراندن یا خراشیدن",
+      "scrape",
+      "Do not scratch the surface.",
+      "scratch sth"
+    ],
+    [
+      145,
+      "scratch",
+      "n",
+      "skrætʃ",
+      "خراش",
+      "mark",
+      "The cover has a scratch.",
+      "from scratch از صفر"
+    ],
+    [
+      145,
+      "nail",
+      "n",
+      "neɪl",
+      "میخ یا ناخن",
+      "metal pin",
+      "Hang the picture on a nail.",
+      "fingernail"
+    ],
+    [
+      145,
+      "maintain",
+      "v",
+      "meɪnˈteɪn",
+      "حفظ کردن یا اصرار بر ادعا",
+      "preserve",
+      "Maintain a consistent schedule.",
+      "maintain that"
+    ],
+    [
+      145,
+      "maintenance",
+      "n",
+      "ˈmeɪntənəns",
+      "نگهداری",
+      "upkeep",
+      "The equipment needs maintenance.",
+      "املای maintenance"
+    ],
+    [
+      145,
+      "loose",
+      "adj",
+      "luːs",
+      "شل یا گشاد",
+      "not tight",
+      "The lid is loose.",
+      "lose /luːz/ از دست دادن"
+    ],
+    [
+      145,
+      "pollute",
+      "v",
+      "pəˈluːt",
+      "آلوده کردن",
+      "contaminate",
+      "Waste can pollute water.",
+      "pollute sth"
+    ],
+    [
+      145,
+      "pollution",
+      "n",
+      "pəˈluːʃən",
+      "آلودگی",
+      "contamination",
+      "The city reduced air pollution.",
+      "غیرشمارا"
+    ],
+    [
+      145,
+      "sphere",
+      "n",
+      "sfɪə",
+      "کره یا حوزه",
+      "domain",
+      "The subject lies outside my sphere of expertise.",
+      "sphere of"
+    ],
+    [
+      145,
+      "bound",
+      "v",
+      "baʊnd",
+      "جهیدن",
+      "leap",
+      "The dog bounded across the lawn.",
+      "bound towards؛ گذشته bind نیز"
+    ],
+    [
+      145,
+      "bound",
+      "adj",
+      "baʊnd",
+      "ملزم یا به احتمال بسیار زیاد",
+      "certain",
+      "Errors are bound to occur.",
+      "be bound to do"
+    ],
+    [
+      145,
+      "bound",
+      "n",
+      "baʊnd",
+      "جهش یا حد",
+      "leap",
+      "The animal cleared the gap in one bound.",
+      "within bounds"
+    ],
+    [
+      145,
+      "boundary",
+      "n",
+      "ˈbaʊndəri",
+      "مرز",
+      "border",
+      "The fence marks the boundary.",
+      "boundary between"
+    ],
+    [
+      145,
+      "boundless",
+      "adj",
+      "ˈbaʊndləs",
+      "بی‌حدومرز",
+      "unlimited",
+      "She has boundless curiosity.",
+      "-less بدون"
+    ],
+    [
+      146,
+      "neighborhood",
+      "n",
+      "ˈneɪbəhʊd",
+      "محله یا مجاورت",
+      "local area",
+      "The neighborhood has a library.",
+      "neighbourhood بریتانیایی"
+    ],
+    [
+      146,
+      "analyst",
+      "n",
+      "ˈænəlɪst",
+      "تحلیلگر",
+      "specialist in analysis",
+      "The analyst examined the figures.",
+      "analysis اسم"
+    ],
+    [
+      146,
+      "analytic",
+      "adj",
+      "ˌænəˈlɪtɪk",
+      "تحلیلی",
+      "analytical",
+      "The essay uses an analytic approach.",
+      "analytical رایج"
+    ],
+    [
+      146,
+      "fulfill",
+      "v",
+      "fʊlˈfɪl",
+      "برآورده یا محقق کردن",
+      "satisfy",
+      "Fulfill the requirements before applying.",
+      "fulfil بریتانیایی"
+    ],
+    [
+      146,
+      "recall",
+      "v",
+      "rɪˈkɔːl",
+      "به یاد آوردن یا فراخواندن",
+      "remember",
+      "She recalled meeting him.",
+      "recall doing"
+    ],
+    [
+      146,
+      "recall",
+      "n",
+      "ˈriːkɔːl",
+      "یادآوری یا فراخوان",
+      "recollection",
+      "The exercise tests recall.",
+      "product recall"
+    ],
+    [
+      146,
+      "mild",
+      "adj",
+      "maɪld",
+      "ملایم یا خفیف",
+      "gentle",
+      "It was a mild winter.",
+      "mild symptoms"
+    ],
+    [
+      146,
+      "prince",
+      "n",
+      "prɪns",
+      "شاهزاده مرد",
+      "royal male",
+      "The story follows a prince.",
+      "princess"
+    ],
+    [
+      146,
+      "princess",
+      "n",
+      "ˌprɪnˈses",
+      "شاهزاده زن",
+      "royal female",
+      "The princess appears in the tale.",
+      "جمع princesses"
+    ],
+    [
+      146,
+      "sofa",
+      "n",
+      "ˈsəʊfə",
+      "مبل یا کاناپه",
+      "couch",
+      "She sat on the sofa.",
+      "on a sofa"
+    ],
+    [
+      146,
+      "addict",
+      "n",
+      "ˈædɪkt",
+      "فرد دچار اعتیاد",
+      "person with addiction",
+      "The programme supports people who are addicts.",
+      "اصطلاح person with addiction محترمانه‌تر"
+    ],
+    [
+      146,
+      "addiction",
+      "n",
+      "əˈdɪkʃən",
+      "اعتیاد",
+      "dependence",
+      "The study examines addiction.",
+      "addiction to"
+    ],
+    [
+      146,
+      "addicted",
+      "adj",
+      "əˈdɪktɪd",
+      "معتاد یا وابسته",
+      "dependent",
+      "He was addicted to gambling.",
+      "addicted to + اسم/ing"
+    ],
+    [
+      146,
+      "landlord",
+      "n",
+      "ˈlændlɔːd",
+      "موجر یا صاحبخانه",
+      "property owner",
+      "The landlord repaired the roof.",
+      "tenant مستأجر"
+    ],
+    [
+      146,
+      "yawn",
+      "v",
+      "jɔːn",
+      "خمیازه کشیدن",
+      "open mouth from tiredness",
+      "She yawned during the lecture.",
+      "yawn فعل لازم"
+    ],
+    [
+      146,
+      "yawn",
+      "n",
+      "jɔːn",
+      "خمیازه",
+      "act of yawning",
+      "He suppressed a yawn.",
+      "a yawn"
+    ],
+    [
+      146,
+      "excessive",
+      "adj",
+      "ɪkˈsesɪv",
+      "بیش از حد",
+      "undue",
+      "Avoid excessive noise.",
+      "excessively"
+    ],
+    [
+      146,
+      "pioneer",
+      "v",
+      "ˌpaɪəˈnɪə",
+      "پیشگام شدن",
+      "develop first",
+      "They pioneered a new technique.",
+      "pioneer a method"
+    ],
+    [
+      146,
+      "pioneer",
+      "n",
+      "ˌpaɪəˈnɪə",
+      "پیشگام",
+      "innovator",
+      "She was a pioneer in the field.",
+      "pioneer in"
+    ],
+    [
+      146,
+      "autobiography",
+      "n",
+      "ˌɔːtəʊbaɪˈɒɡrəfi",
+      "خودزندگی‌نامه",
+      "self-written life story",
+      "He published his autobiography.",
+      "biography زندگی‌نامه دیگری"
+    ],
+    [
+      146,
+      "blur",
+      "v",
+      "blɜː",
+      "تار یا محو کردن یا شدن",
+      "obscure",
+      "The rain blurred the view.",
+      "blurred"
+    ],
+    [
+      146,
+      "blur",
+      "n",
+      "blɜː",
+      "تصویر تار یا خاطره مبهم",
+      "indistinct image",
+      "The landscape was a blur.",
+      "a blur"
+    ],
+    [
+      146,
+      "imply",
+      "v",
+      "ɪmˈplaɪ",
+      "تلویحاً رساندن",
+      "suggest",
+      "The wording implies agreement.",
+      "imply vs infer"
+    ],
+    [
+      146,
+      "disrupt",
+      "v",
+      "dɪsˈrʌpt",
+      "مختل کردن",
+      "interrupt",
+      "Noise disrupted the lesson.",
+      "disrupt sth"
+    ],
+    [
+      146,
+      "disruptive",
+      "adj",
+      "dɪsˈrʌptɪv",
+      "مختل‌کننده",
+      "disturbing",
+      "The delay was disruptive.",
+      "disruption"
+    ],
+    [
+      146,
+      "territory",
+      "n",
+      "ˈterətəri",
+      "قلمرو یا سرزمین",
+      "region",
+      "The species occupies a large territory.",
+      "territorial"
+    ],
+    [
+      146,
+      "heal",
+      "v",
+      "hiːl",
+      "التیام یافتن یا دادن",
+      "recover",
+      "The cut healed quickly.",
+      "heal vs heel هم‌آوا"
+    ],
+    [
+      146,
+      "broadcast",
+      "v",
+      "ˈbrɔːdkɑːst",
+      "پخش یا منتشر کردن",
+      "transmit",
+      "The station broadcasts lectures.",
+      "broadcast–broadcast–broadcast"
+    ],
+    [
+      146,
+      "broadcast",
+      "n",
+      "ˈbrɔːdkɑːst",
+      "برنامه پخش‌شده یا پخش",
+      "transmission",
+      "We listened to the broadcast.",
+      "live broadcast"
+    ],
+    [
+      147,
+      "firm",
+      "n",
+      "fɜːm",
+      "شرکت",
+      "business",
+      "She works for a small firm.",
+      "firm صفت محکم نیز"
+    ],
+    [
+      147,
+      "intensify",
+      "v",
+      "ɪnˈtensɪfaɪ",
+      "تشدید کردن یا شدن",
+      "increase",
+      "Competition intensified.",
+      "intensify efforts"
+    ],
+    [
+      147,
+      "intensity",
+      "n",
+      "ɪnˈtensəti",
+      "شدت",
+      "strength",
+      "The light varies in intensity.",
+      "intensity of"
+    ],
+    [
+      147,
+      "intensive",
+      "adj",
+      "ɪnˈtensɪv",
+      "فشرده یا متمرکز",
+      "concentrated",
+      "She took an intensive course.",
+      "intensive training"
+    ],
+    [
+      147,
+      "intense",
+      "adj",
+      "ɪnˈtens",
+      "شدید",
+      "strong",
+      "The heat was intense.",
+      "intense pressure"
+    ],
+    [
+      147,
+      "stationary",
+      "adj",
+      "ˈsteɪʃənəri",
+      "بی‌حرکت",
+      "motionless",
+      "The vehicle remained stationary.",
+      "stationery لوازم‌التحریر"
+    ],
+    [
+      147,
+      "deliver",
+      "v",
+      "dɪˈlɪvə",
+      "تحویل یا ارائه دادن",
+      "hand over",
+      "She delivered a lecture.",
+      "deliver sth to"
+    ],
+    [
+      147,
+      "delivery",
+      "n",
+      "dɪˈlɪvəri",
+      "تحویل یا ارائه یا زایمان",
+      "distribution",
+      "The shop offers free delivery.",
+      "delivery of"
+    ],
+    [
+      147,
+      "underlie",
+      "v",
+      "ˌʌndəˈlaɪ",
+      "زیربنای چیزی بودن",
+      "form the basis of",
+      "Several principles underlie the method.",
+      "underlie–underlay–underlain"
+    ],
+    [
+      147,
+      "marine",
+      "adj",
+      "məˈriːn",
+      "دریایی",
+      "ocean-related",
+      "The course examines marine life.",
+      "marine biology"
+    ],
+    [
+      147,
+      "marine",
+      "n",
+      "məˈriːn",
+      "تفنگدار دریایی",
+      "naval infantry member",
+      "The novel features a marine.",
+      "Marine نام عضو نیروی خاص"
+    ],
+    [
+      147,
+      "bulky",
+      "adj",
+      "ˈbʌlki",
+      "حجیم",
+      "large and awkward",
+      "The package is bulky.",
+      "bulk اسم"
+    ],
+    [
+      147,
+      "stream",
+      "v",
+      "striːm",
+      "جاری یا پخش پیوسته شدن",
+      "flow",
+      "Light streamed through the window.",
+      "stream sth online"
+    ],
+    [
+      147,
+      "stream",
+      "n",
+      "striːm",
+      "نهر یا جریان",
+      "flow",
+      "A stream crosses the garden.",
+      "a stream of"
+    ],
+    [
+      147,
+      "deploy",
+      "v",
+      "dɪˈplɔɪ",
+      "مستقر یا به کار گرفتن",
+      "utilize",
+      "The team deployed new software.",
+      "deploy resources"
+    ],
+    [
+      147,
+      "likewise",
+      "adv",
+      "ˈlaɪkwaɪz",
+      "به همین ترتیب یا همچنین",
+      "similarly",
+      "The second group did likewise.",
+      "قید"
+    ],
+    [
+      147,
+      "forbid",
+      "v",
+      "fəˈbɪd",
+      "منع کردن",
+      "prohibit",
+      "Rules forbid copying answers.",
+      "forbid doing؛ forbid sb to do"
+    ],
+    [
+      147,
+      "forbidden",
+      "adj",
+      "fəˈbɪdən",
+      "ممنوع",
+      "prohibited",
+      "Entry is forbidden.",
+      "forbid–forbade–forbidden"
+    ],
+    [
+      147,
+      "sacred",
+      "adj",
+      "ˈseɪkrɪd",
+      "مقدس",
+      "holy",
+      "The building is sacred to the community.",
+      "sacred text"
+    ],
+    [
+      147,
+      "rent",
+      "v",
+      "rent",
+      "اجاره کردن یا دادن",
+      "lease",
+      "They rent a flat near campus.",
+      "rent out اجاره دادن"
+    ],
+    [
+      147,
+      "rent",
+      "n",
+      "rent",
+      "اجاره‌بها",
+      "rental payment",
+      "The rent is due monthly.",
+      "pay rent"
+    ],
+    [
+      147,
+      "towel",
+      "n",
+      "ˈtaʊəl",
+      "حوله",
+      "drying cloth",
+      "Dry your hands with a towel.",
+      "a towel"
+    ],
+    [
+      147,
+      "scandalize",
+      "v",
+      "ˈskændəlaɪz",
+      "شوکه یا خشمگین کردن",
+      "outrage",
+      "The novel scandalized its readers.",
+      "scandalise"
+    ],
+    [
+      147,
+      "scandal",
+      "n",
+      "ˈskændəl",
+      "رسوایی",
+      "disgrace",
+      "The report exposed a scandal.",
+      "scandalous"
+    ],
+    [
+      147,
+      "visualize",
+      "v",
+      "ˈvɪʒuəlaɪz",
+      "تجسم کردن",
+      "imagine",
+      "Visualize the structure of the text.",
+      "visualise"
+    ],
+    [
+      147,
+      "aerial",
+      "adj",
+      "ˈeəriəl",
+      "هوایی",
+      "airborne",
+      "The map shows an aerial view.",
+      "aerial photograph"
+    ],
+    [
+      147,
+      "aerial",
+      "n",
+      "ˈeəriəl",
+      "آنتن",
+      "antenna",
+      "The radio needs an aerial.",
+      "antenna آمریکایی"
+    ],
+    [
+      147,
+      "cylinder",
+      "n",
+      "ˈsɪlɪndə",
+      "استوانه یا سیلندر",
+      "cylindrical object",
+      "The container is a cylinder.",
+      "cylindrical"
+    ],
+    [
+      147,
+      "drugstore",
+      "n",
+      "ˈdrʌɡstɔː",
+      "داروخانه و فروشگاه اقلام بهداشتی",
+      "pharmacy",
+      "She bought toothpaste at a drugstore.",
+      "آمریکایی؛ chemist's بریتانیایی"
+    ]
+  ]
+}

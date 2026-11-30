@@ -1,0 +1,607 @@
+{
+  "data": [
+    [
+      39,
+      "frighten",
+      "v",
+      "ˈfraɪtən",
+      "ترساندن",
+      "scare",
+      "Loud sounds frighten the child.",
+      "frighten someone"
+    ],
+    [
+      39,
+      "frightened",
+      "adj",
+      "ˈfraɪtənd",
+      "ترسیده",
+      "afraid",
+      "She is frightened of dogs.",
+      "frightened of"
+    ],
+    [
+      39,
+      "jump",
+      "v",
+      "dʒʌmp",
+      "پریدن",
+      "leap",
+      "The cat jumped over the box.",
+      "jump over"
+    ],
+    [
+      39,
+      "jump",
+      "n",
+      "dʒʌmp",
+      "پرش یا افزایش",
+      "leap",
+      "There was a jump in demand.",
+      "a jump in"
+    ],
+    [
+      39,
+      "sheet",
+      "n",
+      "ʃiːt",
+      "ورقه یا ملحفه",
+      "page",
+      "Use a separate sheet of paper.",
+      "a sheet of"
+    ],
+    [
+      39,
+      "taste",
+      "v",
+      "teɪst",
+      "چشیدن یا مزه داشتن",
+      "sample",
+      "Taste the soup before serving.",
+      "taste + صفت برای مزه داشتن"
+    ],
+    [
+      39,
+      "taste",
+      "n",
+      "teɪst",
+      "مزه یا سلیقه",
+      "flavour",
+      "The fruit has a sweet taste.",
+      "taste in music سلیقه"
+    ],
+    [
+      39,
+      "excite",
+      "v",
+      "ɪkˈsaɪt",
+      "به هیجان آوردن",
+      "thrill",
+      "The news excited the students.",
+      "excite someone"
+    ],
+    [
+      39,
+      "exciting",
+      "adj",
+      "ɪkˈsaɪtɪŋ",
+      "هیجان‌انگیز",
+      "thrilling",
+      "It was an exciting discovery.",
+      "عامل هیجان"
+    ],
+    [
+      39,
+      "excited",
+      "adj",
+      "ɪkˈsaɪtɪd",
+      "هیجان‌زده",
+      "enthusiastic",
+      "They are excited about the trip.",
+      "excited about"
+    ],
+    [
+      39,
+      "appear",
+      "v",
+      "əˈpɪə",
+      "ظاهر شدن یا به نظر رسیدن",
+      "emerge",
+      "A rainbow appeared.",
+      "appear to do؛ appear + adj"
+    ],
+    [
+      39,
+      "appearance",
+      "n",
+      "əˈpɪərəns",
+      "ظاهر یا حضور",
+      "look",
+      "Do not judge by appearance.",
+      "public appearance"
+    ],
+    [
+      39,
+      "quality",
+      "n",
+      "ˈkwɒləti",
+      "کیفیت یا ویژگی",
+      "standard",
+      "The quality has improved.",
+      "high quality"
+    ],
+    [
+      39,
+      "quality",
+      "adj",
+      "ˈkwɒləti",
+      "باکیفیت",
+      "high-grade",
+      "They offer quality materials.",
+      "کاربرد وصفی پیش از اسم"
+    ],
+    [
+      39,
+      "actual",
+      "adj",
+      "ˈæktʃuəl",
+      "واقعی",
+      "real",
+      "Check the actual figure.",
+      "actual نه current"
+    ],
+    [
+      39,
+      "actually",
+      "adv",
+      "ˈæktʃuəli",
+      "در واقع",
+      "in fact",
+      "It was actually quite easy.",
+      "برای اصلاح تصور"
+    ],
+    [
+      39,
+      "fast",
+      "adj",
+      "fɑːst",
+      "سریع",
+      "quick",
+      "This is a fast train.",
+      "faster/fastest"
+    ],
+    [
+      39,
+      "fast",
+      "adv",
+      "fɑːst",
+      "با سرعت",
+      "quickly",
+      "She reads fast.",
+      "fastly معیار نیست"
+    ],
+    [
+      39,
+      "fast",
+      "v",
+      "fɑːst",
+      "روزه گرفتن",
+      "abstain from food",
+      "Many people fast in Ramadan.",
+      "معنای متفاوت با سرعت"
+    ],
+    [
+      39,
+      "fast",
+      "n",
+      "fɑːst",
+      "روزه",
+      "period of fasting",
+      "They broke their fast at sunset.",
+      "break a fast"
+    ],
+    [
+      39,
+      "respect",
+      "v",
+      "rɪˈspekt",
+      "احترام گذاشتن",
+      "honour",
+      "Respect other opinions.",
+      "مفعول مستقیم"
+    ],
+    [
+      39,
+      "respect",
+      "n",
+      "rɪˈspekt",
+      "احترام",
+      "esteem",
+      "We have respect for her work.",
+      "respect for"
+    ],
+    [
+      40,
+      "common",
+      "adj",
+      "ˈkɒmən",
+      "رایج یا مشترک",
+      "usual",
+      "This is a common error.",
+      "common goal هدف مشترک"
+    ],
+    [
+      40,
+      "common",
+      "n",
+      "ˈkɒmən",
+      "مشترکات در عبارت",
+      "shared features",
+      "We have much in common.",
+      "in common with؛ کاربرد اصطلاحی"
+    ],
+    [
+      40,
+      "puzzle",
+      "v",
+      "ˈpʌzəl",
+      "گیج کردن",
+      "perplex",
+      "The question puzzled me.",
+      "puzzle someone"
+    ],
+    [
+      40,
+      "puzzle",
+      "n",
+      "ˈpʌzəl",
+      "معما",
+      "riddle",
+      "They solved the puzzle.",
+      "solve a puzzle"
+    ],
+    [
+      40,
+      "cotton",
+      "n",
+      "ˈkɒtən",
+      "پنبه",
+      "cotton fibre",
+      "The shirt is made of cotton.",
+      "معمولاً غیرقابل شمارش"
+    ],
+    [
+      40,
+      "nationality",
+      "n",
+      "ˌnæʃəˈnæləti",
+      "ملیت",
+      "citizenship",
+      "Write your nationality here.",
+      "nationality و citizenship همیشه یکسان نیستند"
+    ],
+    [
+      40,
+      "national",
+      "adj",
+      "ˈnæʃənəl",
+      "ملی",
+      "domestic",
+      "The national library is open.",
+      "national vs international"
+    ],
+    [
+      40,
+      "fear",
+      "v",
+      "fɪə",
+      "ترسیدن",
+      "be afraid of",
+      "They fear failure.",
+      "fear that"
+    ],
+    [
+      40,
+      "fear",
+      "n",
+      "fɪə",
+      "ترس",
+      "fright",
+      "She spoke without fear.",
+      "fear of"
+    ],
+    [
+      40,
+      "involve",
+      "v",
+      "ɪnˈvɒlv",
+      "دربرگرفتن یا درگیر کردن",
+      "entail",
+      "The task involves reading.",
+      "involve doing؛ involve sb in"
+    ],
+    [
+      40,
+      "involvement",
+      "n",
+      "ɪnˈvɒlvmənt",
+      "مشارکت یا درگیری",
+      "participation",
+      "His involvement was helpful.",
+      "involvement in"
+    ],
+    [
+      40,
+      "manage",
+      "v",
+      "ˈmænɪdʒ",
+      "مدیریت کردن یا موفق شدن",
+      "handle",
+      "She manages the team.",
+      "manage to do موفق شدن"
+    ],
+    [
+      40,
+      "management",
+      "n",
+      "ˈmænɪdʒmənt",
+      "مدیریت",
+      "administration",
+      "Good management saves time.",
+      "management team"
+    ],
+    [
+      40,
+      "manager",
+      "n",
+      "ˈmænɪdʒə",
+      "مدیر",
+      "supervisor",
+      "Ask the manager.",
+      "manager of"
+    ],
+    [
+      40,
+      "boring",
+      "adj",
+      "ˈbɔːrɪŋ",
+      "کسل‌کننده",
+      "dull",
+      "The lecture was boring.",
+      "عامل کسالت"
+    ],
+    [
+      40,
+      "bored",
+      "adj",
+      "bɔːd",
+      "کسل یا بی‌حوصله",
+      "uninterested",
+      "I am bored with this game.",
+      "bored with"
+    ],
+    [
+      40,
+      "material",
+      "n",
+      "məˈtɪəriəl",
+      "ماده یا جنس",
+      "substance",
+      "The bag is made of recycled material.",
+      "study materials منابع مطالعه"
+    ],
+    [
+      40,
+      "material",
+      "adj",
+      "məˈtɪəriəl",
+      "مادی یا مهم",
+      "physical",
+      "There is a material difference.",
+      "material difference تفاوت مهم"
+    ],
+    [
+      41,
+      "lake",
+      "n",
+      "leɪk",
+      "دریاچه",
+      "inland body of water",
+      "We walked around the lake.",
+      "lake با pond فرق دارد"
+    ],
+    [
+      41,
+      "wonder",
+      "v",
+      "ˈwʌndə",
+      "با خود اندیشیدن یا شگفت‌زده شدن",
+      "be curious",
+      "I wonder why she left.",
+      "wonder if/why؛ پرسش غیرمستقیم"
+    ],
+    [
+      41,
+      "wonder",
+      "n",
+      "ˈwʌndə",
+      "شگفتی",
+      "amazement",
+      "They stared in wonder.",
+      "no wonder جای تعجب ندارد"
+    ],
+    [
+      41,
+      "wonderful",
+      "adj",
+      "ˈwʌndəfəl",
+      "شگفت‌انگیز",
+      "marvellous",
+      "We had a wonderful day.",
+      "wonderfully قید"
+    ],
+    [
+      41,
+      "expect",
+      "v",
+      "ɪkˈspekt",
+      "انتظار داشتن",
+      "anticipate",
+      "We expect better results.",
+      "expect sb to do"
+    ],
+    [
+      41,
+      "expectation",
+      "n",
+      "ˌekspekˈteɪʃən",
+      "انتظار یا توقع",
+      "anticipation",
+      "The result exceeded expectations.",
+      "meet expectations"
+    ],
+    [
+      41,
+      "search",
+      "v",
+      "sɜːtʃ",
+      "جستجو کردن",
+      "look for",
+      "They searched for the key.",
+      "search a place for sth"
+    ],
+    [
+      41,
+      "search",
+      "n",
+      "sɜːtʃ",
+      "جستجو",
+      "quest",
+      "The search continues.",
+      "in search of"
+    ],
+    [
+      41,
+      "forest",
+      "n",
+      "ˈfɒrɪst",
+      "جنگل",
+      "woodland",
+      "The forest is quiet.",
+      "jungle نوع خاص جنگل"
+    ],
+    [
+      41,
+      "in addition",
+      "phrase",
+      "ɪn əˈdɪʃən",
+      "علاوه بر این",
+      "furthermore",
+      "In addition, we need more time.",
+      "in addition to + اسم/ing"
+    ],
+    [
+      41,
+      "invent",
+      "v",
+      "ɪnˈvent",
+      "اختراع یا ابداع کردن",
+      "devise",
+      "She invented a new tool.",
+      "invent an excuse بهانه ساختن"
+    ],
+    [
+      41,
+      "invention",
+      "n",
+      "ɪnˈvenʃən",
+      "اختراع یا ابداع",
+      "innovation",
+      "The invention changed printing.",
+      "inventor مخترع"
+    ],
+    [
+      41,
+      "fall",
+      "v",
+      "fɔːl",
+      "افتادن یا کاهش یافتن",
+      "drop",
+      "Prices fell last month.",
+      "fall–fell–fallen"
+    ],
+    [
+      41,
+      "fall",
+      "n",
+      "fɔːl",
+      "سقوط یا پاییز",
+      "drop",
+      "There was a fall in prices.",
+      "fall پاییز آمریکایی"
+    ],
+    [
+      41,
+      "tiny",
+      "adj",
+      "ˈtaɪni",
+      "بسیار کوچک",
+      "minute",
+      "The room is tiny.",
+      "tinier/tiniest"
+    ],
+    [
+      41,
+      "volunteer",
+      "v",
+      "ˌvɒlənˈtɪə",
+      "داوطلب شدن",
+      "offer",
+      "She volunteered to help.",
+      "volunteer to do"
+    ],
+    [
+      41,
+      "volunteer",
+      "n",
+      "ˌvɒlənˈtɪə",
+      "داوطلب",
+      "unpaid helper",
+      "A volunteer helped us.",
+      "volunteer work"
+    ],
+    [
+      41,
+      "voluntary",
+      "adj",
+      "ˈvɒləntri",
+      "داوطلبانه یا ارادی",
+      "optional",
+      "Attendance is voluntary.",
+      "voluntary vs compulsory"
+    ]
+  ],
+  "grammar": [
+    [
+      "صفات ing و ed",
+      "exciting/excited؛ amazing/amazed؛ boring/bored؛ interesting/interested؛ confusing/confused؛ annoying/annoyed؛ shocking/shocked؛ tiring/tired؛ frightening/frightened. ing عامل یا ویژگی ایجاد احساس؛ ed حالت تجربه‌کننده؛ این الگو برای همه صفات تعمیم ندارد.",
+      "The documentary was ___; we were excited.",
+      "exciting",
+      "excited|excite|excitement"
+    ],
+    [
+      "تفضیلی و عالی ۱",
+      "صفت کوتاه: tall/taller/tallest؛ big/bigger/biggest؛ cold/colder/coldest. صفت بلند: more/most intelligent, beautiful, nervous. برخی دوهجایی‌ها هر دو الگو دارند. than بعد از مقایسه؛ the معمولاً قبل از عالی.",
+      "This book is ___ than that one.",
+      "more interesting",
+      "most interesting|interestinger|the most interesting"
+    ],
+    [
+      "تفضیلی و عالی ۲",
+      "easy/easier/easiest؛ fat/fatter/fattest؛ large/larger/largest؛ good/better/best؛ bad/worse/worst؛ as tall as برابری؛ not as tall as نابرابری. دوبرابر کردن حرف آخر در الگوی مناسب CVC، نه w/x/y؛ قواعد هجایی استثنا دارند.",
+      "This task is as ___ as the last one.",
+      "easy",
+      "easier|easiest|more easy"
+    ]
+  ]
+}

@@ -1,0 +1,684 @@
+{
+  "data": [
+    [
+      85,
+      "regretful",
+      "adj",
+      "rɪˈɡretfəl",
+      "پشیمان",
+      "remorseful",
+      "She sounded regretful.",
+      "regretful about"
+    ],
+    [
+      85,
+      "disarray",
+      "n",
+      "ˌdɪsəˈreɪ",
+      "بی‌نظمی",
+      "disorder",
+      "The files were in disarray.",
+      "in disarray"
+    ],
+    [
+      85,
+      "analogous",
+      "adj",
+      "əˈnæləɡəs",
+      "مشابه یا متناظر",
+      "comparable",
+      "The two cases are analogous.",
+      "analogous to؛ نه لزوماً identical"
+    ],
+    [
+      85,
+      "submit",
+      "v",
+      "səbˈmɪt",
+      "ارائه یا تسلیم کردن",
+      "present",
+      "Submit your essay by Friday.",
+      "submit sth to sb"
+    ],
+    [
+      85,
+      "relic",
+      "n",
+      "ˈrelɪk",
+      "یادگار یا اثر باستانی",
+      "remnant",
+      "The museum preserves ancient relics.",
+      "relic of"
+    ],
+    [
+      85,
+      "hasty",
+      "adj",
+      "ˈheɪsti",
+      "شتابزده",
+      "rash",
+      "Avoid a hasty conclusion.",
+      "hastily قید"
+    ],
+    [
+      85,
+      "advocate",
+      "v",
+      "ˈædvəkeɪt",
+      "حمایت کردن",
+      "support",
+      "She advocates open access.",
+      "advocate doing؛ پایان /keɪt/"
+    ],
+    [
+      85,
+      "advocate",
+      "n",
+      "ˈædvəkət",
+      "حامی یا وکیل",
+      "proponent",
+      "He is an advocate of reform.",
+      "پایان /kət/"
+    ],
+    [
+      85,
+      "prolific",
+      "adj",
+      "prəˈlɪfɪk",
+      "پرکار یا پربار",
+      "productive",
+      "She is a prolific author.",
+      "prolific writer"
+    ],
+    [
+      85,
+      "blame",
+      "v",
+      "bleɪm",
+      "مقصر دانستن",
+      "hold responsible",
+      "Do not blame him for the delay.",
+      "blame sb for sth"
+    ],
+    [
+      85,
+      "blame",
+      "n",
+      "bleɪm",
+      "تقصیر یا سرزنش",
+      "responsibility",
+      "He accepted the blame.",
+      "put the blame on"
+    ],
+    [
+      85,
+      "prescribe",
+      "v",
+      "prɪˈskraɪb",
+      "تجویز یا مقرر کردن",
+      "order",
+      "The rules prescribe a procedure.",
+      "prescribe sth for"
+    ],
+    [
+      85,
+      "prescription",
+      "n",
+      "prɪˈskrɪpʃən",
+      "نسخه یا تجویز",
+      "written medical order",
+      "She collected her prescription.",
+      "prescription for"
+    ],
+    [
+      85,
+      "formidable",
+      "adj",
+      "ˈfɔːmɪdəbəl",
+      "مهیب یا بسیار دشوار",
+      "daunting",
+      "They faced formidable obstacles.",
+      "formidable challenge"
+    ],
+    [
+      85,
+      "meddle",
+      "v",
+      "ˈmedəl",
+      "دخالت بیجا کردن",
+      "interfere",
+      "Do not meddle in their affairs.",
+      "meddle in/with؛ meddler اسم"
+    ],
+    [
+      85,
+      "hunt",
+      "v",
+      "hʌnt",
+      "شکار یا جستجو کردن",
+      "search",
+      "They hunted for the missing notes.",
+      "hunt for"
+    ],
+    [
+      85,
+      "hunt",
+      "n",
+      "hʌnt",
+      "شکار یا جستجو",
+      "search",
+      "The hunt for evidence continued.",
+      "hunt for"
+    ],
+    [
+      85,
+      "rare",
+      "adj",
+      "reə",
+      "نادر یا کم‌پخته",
+      "uncommon",
+      "The archive holds rare books.",
+      "rare steak کم‌پخته"
+    ],
+    [
+      85,
+      "rarely",
+      "adv",
+      "ˈreəli",
+      "به ندرت",
+      "seldom",
+      "She rarely misses class.",
+      "وارونگی در آغاز جمله"
+    ],
+    [
+      85,
+      "threaten",
+      "v",
+      "ˈθretən",
+      "تهدید کردن",
+      "menace",
+      "The delay threatens the project.",
+      "threaten to do"
+    ],
+    [
+      85,
+      "threat",
+      "n",
+      "θret",
+      "تهدید",
+      "danger",
+      "The flood poses a threat.",
+      "threat to"
+    ],
+    [
+      85,
+      "idol",
+      "n",
+      "ˈaɪdəl",
+      "بت یا شخص بسیار محبوب",
+      "object of admiration",
+      "The singer was his childhood idol.",
+      "idol با idle هم‌آوا"
+    ],
+    [
+      86,
+      "uncover",
+      "v",
+      "ʌnˈkʌvə",
+      "کشف کردن یا پوشش برداشتن",
+      "reveal",
+      "The research uncovered an error.",
+      "uncover evidence"
+    ],
+    [
+      86,
+      "issue",
+      "v",
+      "ˈɪʃuː",
+      "صادر یا منتشر کردن",
+      "release",
+      "The library issued a notice.",
+      "issue a statement"
+    ],
+    [
+      86,
+      "issue",
+      "n",
+      "ˈɪʃuː",
+      "موضوع یا شماره نشریه",
+      "matter",
+      "The committee discussed the issue.",
+      "issue of a journal"
+    ],
+    [
+      86,
+      "unanimity",
+      "n",
+      "ˌjuːnəˈnɪməti",
+      "اتفاق آرا",
+      "agreement",
+      "The vote showed unanimity.",
+      "unanimity among"
+    ],
+    [
+      86,
+      "unanimous",
+      "adj",
+      "juˈnænɪməs",
+      "متفق‌الرأی",
+      "in complete agreement",
+      "The decision was unanimous.",
+      "unanimous vote"
+    ],
+    [
+      86,
+      "inspire",
+      "v",
+      "ɪnˈspaɪə",
+      "الهام یا انگیزه دادن",
+      "motivate",
+      "The lecture inspired readers.",
+      "inspire sb to do"
+    ],
+    [
+      86,
+      "inspiration",
+      "n",
+      "ˌɪnspəˈreɪʃən",
+      "الهام",
+      "stimulus",
+      "Nature provides inspiration.",
+      "source of inspiration"
+    ],
+    [
+      86,
+      "stratum",
+      "n",
+      "ˈstrɑːtəm",
+      "قشر یا لایه",
+      "layer",
+      "The sample represents one social stratum.",
+      "جمع strata"
+    ],
+    [
+      86,
+      "commit",
+      "v",
+      "kəˈmɪt",
+      "مرتکب شدن یا متعهد کردن",
+      "pledge",
+      "She committed herself to the project.",
+      "commit a crime؛ commit to doing"
+    ],
+    [
+      86,
+      "commitment",
+      "n",
+      "kəˈmɪtmənt",
+      "تعهد",
+      "pledge",
+      "Learning requires commitment.",
+      "commitment to"
+    ],
+    [
+      86,
+      "flaw",
+      "n",
+      "flɔː",
+      "عیب یا نقص",
+      "defect",
+      "The argument has a flaw.",
+      "flaw in"
+    ],
+    [
+      86,
+      "urgency",
+      "n",
+      "ˈɜːdʒənsi",
+      "فوریت",
+      "pressing need",
+      "They understood the urgency.",
+      "sense of urgency"
+    ],
+    [
+      86,
+      "urgent",
+      "adj",
+      "ˈɜːdʒənt",
+      "فوری",
+      "pressing",
+      "This is an urgent request.",
+      "urgently قید"
+    ],
+    [
+      86,
+      "receipt",
+      "n",
+      "rɪˈsiːt",
+      "رسید یا دریافت",
+      "acknowledgement",
+      "Keep the receipt.",
+      "on receipt of؛ p بی‌صدا"
+    ],
+    [
+      86,
+      "survive",
+      "v",
+      "səˈvaɪv",
+      "زنده ماندن یا دوام آوردن",
+      "endure",
+      "The manuscript survived the fire.",
+      "survive on"
+    ],
+    [
+      86,
+      "survival",
+      "n",
+      "səˈvaɪvəl",
+      "بقا",
+      "continued existence",
+      "Water is essential for survival.",
+      "survival of"
+    ],
+    [
+      86,
+      "survivor",
+      "n",
+      "səˈvaɪvə",
+      "بازمانده",
+      "one who survives",
+      "The survivor told her story.",
+      "survivor of"
+    ],
+    [
+      86,
+      "humour",
+      "n",
+      "ˈhjuːmə",
+      "شوخ‌طبعی یا طنز",
+      "wit",
+      "He has a sense of humour.",
+      "humor آمریکایی"
+    ],
+    [
+      86,
+      "humorous",
+      "adj",
+      "ˈhjuːmərəs",
+      "طنزآمیز",
+      "amusing",
+      "She wrote a humorous essay.",
+      "املای humorous بدون u دوم"
+    ],
+    [
+      86,
+      "trigger",
+      "v",
+      "ˈtrɪɡə",
+      "باعث یا آغازگر شدن",
+      "set off",
+      "The news triggered a debate.",
+      "trigger a reaction"
+    ],
+    [
+      86,
+      "trigger",
+      "n",
+      "ˈtrɪɡə",
+      "ماشه یا عامل محرک",
+      "stimulus",
+      "Stress can be a trigger.",
+      "trigger for"
+    ],
+    [
+      86,
+      "well-known",
+      "adj",
+      "ˌwel ˈnəʊn",
+      "مشهور",
+      "famous",
+      "She is a well-known scholar.",
+      "قبل اسم خط تیره رایج"
+    ],
+    [
+      86,
+      "relate",
+      "v",
+      "rɪˈleɪt",
+      "ربط دادن یا بازگو کردن",
+      "connect",
+      "Relate the findings to the theory.",
+      "relate A to B"
+    ],
+    [
+      86,
+      "relation",
+      "n",
+      "rɪˈleɪʃən",
+      "رابطه یا خویشاوند",
+      "connection",
+      "There is a relation between the factors.",
+      "in relation to"
+    ],
+    [
+      86,
+      "although",
+      "conj",
+      "ɔːlˈðəʊ",
+      "اگرچه",
+      "though",
+      "Although it was difficult, she continued.",
+      "معمولاً در همان ساخت but نمی‌آید"
+    ],
+    [
+      87,
+      "envision",
+      "v",
+      "ɪnˈvɪʒən",
+      "تصور کردن",
+      "envisage",
+      "We envision a better library.",
+      "envision doing"
+    ],
+    [
+      87,
+      "label",
+      "v",
+      "ˈleɪbəl",
+      "برچسب زدن",
+      "tag",
+      "Label each folder clearly.",
+      "label A as B"
+    ],
+    [
+      87,
+      "label",
+      "n",
+      "ˈleɪbəl",
+      "برچسب یا عنوان",
+      "tag",
+      "Read the label.",
+      "record label شرکت ضبط"
+    ],
+    [
+      87,
+      "proper",
+      "adj",
+      "ˈprɒpə",
+      "درست یا مناسب",
+      "appropriate",
+      "Use the proper method.",
+      "proper noun اسم خاص"
+    ],
+    [
+      87,
+      "tenant",
+      "n",
+      "ˈtenənt",
+      "مستأجر",
+      "renter",
+      "The tenant paid rent.",
+      "landlord موجر"
+    ],
+    [
+      87,
+      "acclaim",
+      "v",
+      "əˈkleɪm",
+      "ستایش کردن",
+      "praise",
+      "Critics acclaimed the work.",
+      "acclaim A as B"
+    ],
+    [
+      87,
+      "acclaim",
+      "n",
+      "əˈkleɪm",
+      "تحسین",
+      "praise",
+      "The book received acclaim.",
+      "critical acclaim"
+    ],
+    [
+      87,
+      "collapse",
+      "v",
+      "kəˈlæps",
+      "فرو ریختن یا فروپاشیدن",
+      "crumble",
+      "The old wall collapsed.",
+      "collapse فعل لازم"
+    ],
+    [
+      87,
+      "collapse",
+      "n",
+      "kəˈlæps",
+      "فروپاشی",
+      "breakdown",
+      "The collapse caused delays.",
+      "collapse of"
+    ],
+    [
+      87,
+      "noble",
+      "adj",
+      "ˈnəʊbəl",
+      "نجیب یا باشکوه",
+      "honourable",
+      "It was a noble gesture.",
+      "noble cause"
+    ],
+    [
+      87,
+      "nobility",
+      "n",
+      "nəʊˈbɪləti",
+      "نجابت یا طبقه اشراف",
+      "dignity",
+      "They admired her nobility.",
+      "the nobility اشراف"
+    ],
+    [
+      87,
+      "lung",
+      "n",
+      "lʌŋ",
+      "ریه",
+      "respiratory organ",
+      "The lungs exchange gases.",
+      "lung tissue"
+    ],
+    [
+      87,
+      "bridge",
+      "v",
+      "brɪdʒ",
+      "پل زدن یا شکاف را کاهش دادن",
+      "connect",
+      "Education can bridge the gap.",
+      "bridge a gap"
+    ],
+    [
+      87,
+      "bridge",
+      "n",
+      "brɪdʒ",
+      "پل یا اتصال",
+      "link",
+      "The bridge connects two banks.",
+      "bridge between"
+    ],
+    [
+      87,
+      "tighten",
+      "v",
+      "ˈtaɪtən",
+      "سفت یا محکم کردن یا شدن",
+      "secure",
+      "Tighten the loose screw.",
+      "tighten up"
+    ],
+    [
+      87,
+      "tight",
+      "adj",
+      "taɪt",
+      "تنگ یا سفت",
+      "firm",
+      "The lid is tight.",
+      "tight schedule"
+    ],
+    [
+      87,
+      "sufficient",
+      "adj",
+      "səˈfɪʃənt",
+      "کافی",
+      "adequate",
+      "We have sufficient evidence.",
+      "sufficient for/to do"
+    ],
+    [
+      87,
+      "charm",
+      "v",
+      "tʃɑːm",
+      "دلربایی یا مجذوب کردن",
+      "delight",
+      "The story charmed readers.",
+      "charm sb"
+    ],
+    [
+      87,
+      "charm",
+      "n",
+      "tʃɑːm",
+      "جذابیت یا افسون",
+      "appeal",
+      "The village has charm.",
+      "good-luck charm"
+    ],
+    [
+      87,
+      "handsome",
+      "adj",
+      "ˈhænsəm",
+      "خوش‌قیافه یا قابل توجه",
+      "good-looking",
+      "He received a handsome reward.",
+      "handsome sum مقدار قابل توجه"
+    ],
+    [
+      87,
+      "poor",
+      "adj",
+      "pɔː",
+      "فقیر یا ضعیف یا بیچاره",
+      "inadequate",
+      "The report was of poor quality.",
+      "poor at؛ poor quality"
+    ]
+  ]
+}

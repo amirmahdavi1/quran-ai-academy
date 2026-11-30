@@ -1,0 +1,607 @@
+{
+  "data": [
+    [
+      49,
+      "sin",
+      "v",
+      "sɪn",
+      "گناه کردن",
+      "transgress",
+      "They believed he had sinned.",
+      "sin against"
+    ],
+    [
+      49,
+      "sin",
+      "n",
+      "sɪn",
+      "گناه",
+      "wrongdoing",
+      "The text discusses sin.",
+      "commit a sin"
+    ],
+    [
+      49,
+      "sinner",
+      "n",
+      "ˈsɪnə",
+      "گناهکار",
+      "wrongdoer",
+      "The sermon addresses sinners.",
+      "sin اسم و فعل"
+    ],
+    [
+      49,
+      "feature",
+      "v",
+      "ˈfiːtʃə",
+      "نشان دادن یا برجسته بودن",
+      "include",
+      "The book features several maps.",
+      "feature in"
+    ],
+    [
+      49,
+      "feature",
+      "n",
+      "ˈfiːtʃə",
+      "ویژگی",
+      "characteristic",
+      "This is a useful feature.",
+      "a feature of"
+    ],
+    [
+      49,
+      "pure",
+      "adj",
+      "pjʊə",
+      "پاک یا خالص",
+      "unmixed",
+      "The sample contains pure gold.",
+      "purity اسم"
+    ],
+    [
+      49,
+      "hill",
+      "n",
+      "hɪl",
+      "تپه",
+      "rise",
+      "We walked up the hill.",
+      "on a hill"
+    ],
+    [
+      49,
+      "sell",
+      "v",
+      "sel",
+      "فروختن",
+      "trade",
+      "They sell used books.",
+      "sell–sold–sold"
+    ],
+    [
+      49,
+      "sale",
+      "n",
+      "seɪl",
+      "فروش",
+      "transaction",
+      "The house is for sale.",
+      "on sale گاهی تخفیف‌دار"
+    ],
+    [
+      49,
+      "salesman",
+      "n",
+      "ˈseɪlzmən",
+      "فروشنده مرد",
+      "salesperson",
+      "The salesman explained the product.",
+      "salesperson جنسیت‌خنثی؛ saleswoman فروشنده زن"
+    ],
+    [
+      49,
+      "pill",
+      "n",
+      "pɪl",
+      "قرص",
+      "tablet",
+      "The pill was in its packet.",
+      "a pill"
+    ],
+    [
+      49,
+      "benefit",
+      "v",
+      "ˈbenɪfɪt",
+      "سود بردن یا رساندن",
+      "help",
+      "Students benefit from practice.",
+      "benefit from"
+    ],
+    [
+      49,
+      "benefit",
+      "n",
+      "ˈbenɪfɪt",
+      "مزیت یا سود",
+      "advantage",
+      "The course has many benefits.",
+      "benefit of/to"
+    ],
+    [
+      49,
+      "guilt",
+      "n",
+      "ɡɪlt",
+      "تقصیر یا احساس گناه",
+      "remorse",
+      "He felt guilt about the error.",
+      "guilt غیرشمارا"
+    ],
+    [
+      49,
+      "guilty",
+      "adj",
+      "ˈɡɪlti",
+      "مقصر یا گناهکار",
+      "culpable",
+      "She felt guilty about forgetting.",
+      "guilty of/about"
+    ],
+    [
+      49,
+      "parent",
+      "n",
+      "ˈpeərənt",
+      "پدر یا مادر",
+      "mother or father",
+      "A parent signed the form.",
+      "parents جمع"
+    ],
+    [
+      49,
+      "favorite",
+      "adj/n",
+      "ˈfeɪvərɪt",
+      "مورد علاقه",
+      "preferred",
+      "This is my favorite chapter.",
+      "favourite بریتانیایی"
+    ],
+    [
+      49,
+      "prove",
+      "v",
+      "pruːv",
+      "اثبات کردن",
+      "demonstrate",
+      "Can you prove the claim?",
+      "prove–proved–proved/proven"
+    ],
+    [
+      49,
+      "proof",
+      "n",
+      "pruːf",
+      "مدرک یا اثبات",
+      "evidence",
+      "We need proof of the claim.",
+      "proof of; proofread معنای دیگر"
+    ],
+    [
+      50,
+      "flow",
+      "v",
+      "fləʊ",
+      "جاری شدن",
+      "stream",
+      "Water flows downhill.",
+      "flow into/from"
+    ],
+    [
+      50,
+      "flow",
+      "n",
+      "fləʊ",
+      "جریان",
+      "movement",
+      "The flow of traffic slowed.",
+      "flow of"
+    ],
+    [
+      50,
+      "vocabulary",
+      "n",
+      "vəˈkæbjələri",
+      "واژگان یا دایره لغات",
+      "lexicon",
+      "Reading expands vocabulary.",
+      "a wide vocabulary"
+    ],
+    [
+      50,
+      "step",
+      "v",
+      "step",
+      "گام برداشتن",
+      "move",
+      "She stepped outside.",
+      "stepped دو p"
+    ],
+    [
+      50,
+      "step",
+      "n",
+      "step",
+      "گام یا مرحله",
+      "stage",
+      "Follow the next step.",
+      "take steps"
+    ],
+    [
+      50,
+      "method",
+      "n",
+      "ˈmeθəd",
+      "روش",
+      "approach",
+      "Try a different method.",
+      "method of/for"
+    ],
+    [
+      50,
+      "Portugal",
+      "proper n",
+      "ˈpɔːtʃəɡəl",
+      "پرتغال",
+      "country in Europe",
+      "Portugal is in Europe.",
+      "نام خاص"
+    ],
+    [
+      50,
+      "Portuguese",
+      "adj/n",
+      "ˌpɔːtʃəˈɡiːz",
+      "پرتغالی یا زبان پرتغالی",
+      "of Portugal",
+      "He speaks Portuguese.",
+      "حرف بزرگ"
+    ],
+    [
+      50,
+      "factory",
+      "n",
+      "ˈfæktəri",
+      "کارخانه",
+      "plant",
+      "The factory produces paper.",
+      "factory worker"
+    ],
+    [
+      50,
+      "work",
+      "v",
+      "wɜːk",
+      "کار کردن",
+      "labour",
+      "She works at a library.",
+      "work as/for"
+    ],
+    [
+      50,
+      "work",
+      "n",
+      "wɜːk",
+      "کار یا محل کار",
+      "employment",
+      "I have a lot of work.",
+      "work غیرشمارا؛ a work اثر"
+    ],
+    [
+      50,
+      "entire",
+      "adj",
+      "ɪnˈtaɪə",
+      "تمام یا کل",
+      "whole",
+      "Read the entire chapter.",
+      "entire + اسم"
+    ],
+    [
+      50,
+      "store",
+      "v",
+      "stɔː",
+      "ذخیره کردن",
+      "keep",
+      "Store the notes safely.",
+      "store data"
+    ],
+    [
+      50,
+      "store",
+      "n",
+      "stɔː",
+      "فروشگاه یا ذخیره",
+      "shop",
+      "The store sells books.",
+      "food stores ذخایر"
+    ],
+    [
+      50,
+      "storage",
+      "n",
+      "ˈstɔːrɪdʒ",
+      "ذخیره‌سازی یا انبار",
+      "keeping",
+      "We need more storage space.",
+      "in storage"
+    ],
+    [
+      50,
+      "theory",
+      "n",
+      "ˈθɪəri",
+      "نظریه",
+      "explanation",
+      "The theory explains the pattern.",
+      "theory of"
+    ],
+    [
+      50,
+      "theoretical",
+      "adj",
+      "ˌθɪəˈretɪkəl",
+      "نظری",
+      "conceptual",
+      "This is a theoretical issue.",
+      "متضاد practical"
+    ],
+    [
+      50,
+      "diagram",
+      "v",
+      "ˈdaɪəɡræm",
+      "با نمودار نمایش دادن",
+      "chart",
+      "Diagram the process.",
+      "diagramming/diagraming"
+    ],
+    [
+      50,
+      "diagram",
+      "n",
+      "ˈdaɪəɡræm",
+      "نمودار",
+      "chart",
+      "The diagram shows the structure.",
+      "label a diagram"
+    ],
+    [
+      51,
+      "stupidity",
+      "n",
+      "stjuːˈpɪdəti",
+      "حماقت",
+      "foolishness",
+      "He regretted his stupidity.",
+      "غیرشمارا"
+    ],
+    [
+      51,
+      "stupid",
+      "adj",
+      "ˈstjuːpɪd",
+      "احمقانه",
+      "foolish",
+      "It was a stupid mistake.",
+      "stupid of sb"
+    ],
+    [
+      51,
+      "ability",
+      "n",
+      "əˈbɪləti",
+      "توانایی",
+      "capacity",
+      "She has the ability to teach.",
+      "ability to do"
+    ],
+    [
+      51,
+      "able",
+      "adj",
+      "ˈeɪbəl",
+      "توانا",
+      "capable",
+      "He is able to read Arabic.",
+      "be able to"
+    ],
+    [
+      51,
+      "enable",
+      "v",
+      "ɪˈneɪbəl",
+      "قادر ساختن",
+      "allow",
+      "The app enables students to practise.",
+      "enable sb to do"
+    ],
+    [
+      51,
+      "movie",
+      "n",
+      "ˈmuːvi",
+      "فیلم",
+      "film",
+      "We watched a movie.",
+      "آمریکایی رایج"
+    ],
+    [
+      51,
+      "housewife",
+      "n",
+      "ˈhaʊswaɪf",
+      "زن خانه‌دار",
+      "homemaker",
+      "She worked as a housewife.",
+      "جمع housewives؛ homemaker فراگیرتر"
+    ],
+    [
+      51,
+      "microscope",
+      "n",
+      "ˈmaɪkrəskəʊp",
+      "میکروسکوپ",
+      "magnifying instrument",
+      "Use a microscope.",
+      "under a microscope"
+    ],
+    [
+      51,
+      "can",
+      "modal",
+      "kæn",
+      "توانستن",
+      "be able to",
+      "I can read the text.",
+      "can + فعل پایه؛ صورت ضعیف /kən/"
+    ],
+    [
+      51,
+      "can",
+      "n",
+      "kæn",
+      "قوطی",
+      "tin",
+      "Open a can of beans.",
+      "a can of"
+    ],
+    [
+      51,
+      "once",
+      "adv",
+      "wʌns",
+      "یک بار یا زمانی",
+      "formerly",
+      "I visit once a week.",
+      "once a week"
+    ],
+    [
+      51,
+      "edit",
+      "v",
+      "ˈedɪt",
+      "ویرایش کردن",
+      "revise",
+      "Edit the final draft.",
+      "edit a text"
+    ],
+    [
+      51,
+      "edit",
+      "n",
+      "ˈedɪt",
+      "ویرایش",
+      "revision",
+      "The editor made a quick edit.",
+      "an edit"
+    ],
+    [
+      51,
+      "edition",
+      "n",
+      "ɪˈdɪʃən",
+      "نسخه یا ویرایش",
+      "version",
+      "Use the latest edition.",
+      "first edition"
+    ],
+    [
+      51,
+      "editor",
+      "n",
+      "ˈedɪtə",
+      "ویراستار یا سردبیر",
+      "reviser",
+      "The editor checked the article.",
+      "editor of"
+    ],
+    [
+      51,
+      "maximize",
+      "v",
+      "ˈmæksɪmaɪz",
+      "به حداکثر رساندن",
+      "increase to the maximum",
+      "Maximize the use of time.",
+      "maximise بریتانیایی؛ minimize متضاد"
+    ],
+    [
+      51,
+      "railway",
+      "n",
+      "ˈreɪlweɪ",
+      "راه‌آهن",
+      "railroad",
+      "The railway connects two towns.",
+      "railroad آمریکایی"
+    ],
+    [
+      51,
+      "cave",
+      "n",
+      "keɪv",
+      "غار",
+      "cavern",
+      "The cave was dark.",
+      "in a cave"
+    ],
+    [
+      51,
+      "marry",
+      "v",
+      "ˈmæri",
+      "ازدواج کردن",
+      "wed",
+      "They plan to marry.",
+      "marry sb؛ get married to"
+    ],
+    [
+      51,
+      "marriage",
+      "n",
+      "ˈmærɪdʒ",
+      "ازدواج",
+      "matrimony",
+      "Their marriage lasted many years.",
+      "marriage to"
+    ]
+  ],
+  "grammar": [
+    [
+      "شمارا و غیرشمارا",
+      "room فضا / a room اتاق؛ time زمان / a time یک نوبت؛ paper کاغذ / a paper مقاله یا روزنامه؛ hair مو / a hair یک تار؛ light نور / a light چراغ؛ work کار / a work اثر؛ noise سروصدا / a noise یک صدا. شمارایی به معنی و بافت بستگی دارد.",
+      "I need some ___ to print this text.",
+      "paper",
+      "papers|a paper|an paper"
+    ],
+    [
+      "فعل اسمی ing",
+      "Reading helps me learn. فاعل؛ My hobby is reading. مکمل؛ good at reading بعد حرف اضافه؛ give up smoking بعد فعل عبارتی؛ be used to waiting عادت داشتن؛ worth reading، can't help laughing، can't stand waiting، it's no use arguing. swimming pool ترکیب اسمی است؛ هر ing لزوماً gerund نیست.",
+      "This book is worth ___.",
+      "reading",
+      "read|to read|reads"
+    ],
+    [
+      "افعال با ing",
+      "detest, dislike, enjoy, fancy, hate, like, love, miss, imagine, suggest, avoid, begin, finish, keep, practise, risk, remember, mind, admit, consider, deny, start, stop, allow. برخی مصدر با to هم می‌گیرند؛ remember doing یادآوری گذشته / remember to do یاد انجام کار؛ stop doing توقف کار / stop to do توقف برای کار دیگر؛ allow sb to do.",
+      "She avoided ___ the same mistake.",
+      "making",
+      "make|to make|made"
+    ]
+  ]
+}

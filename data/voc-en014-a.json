@@ -1,0 +1,924 @@
+{
+  "data": [
+    [
+      139,
+      "schedule",
+      "v",
+      "ˈʃedjuːl",
+      "زمان‌بندی کردن",
+      "plan",
+      "Schedule the meeting for Monday.",
+      "schedule sth for"
+    ],
+    [
+      139,
+      "schedule",
+      "n",
+      "ˈʃedjuːl",
+      "برنامه زمانی",
+      "timetable",
+      "We arrived on schedule.",
+      "on schedule"
+    ],
+    [
+      139,
+      "distinguish",
+      "v",
+      "dɪˈstɪŋɡwɪʃ",
+      "تمایز دادن",
+      "differentiate",
+      "Distinguish fact from opinion.",
+      "distinguish A from B"
+    ],
+    [
+      139,
+      "constrain",
+      "v",
+      "kənˈstreɪn",
+      "محدود کردن",
+      "restrict",
+      "Costs constrain our choices.",
+      "constrain sb to do"
+    ],
+    [
+      139,
+      "constraint",
+      "n",
+      "kənˈstreɪnt",
+      "محدودیت",
+      "restriction",
+      "Time is a major constraint.",
+      "constraint on"
+    ],
+    [
+      139,
+      "seek",
+      "v",
+      "siːk",
+      "جستجو یا طلب کردن",
+      "look for",
+      "We seek reliable evidence.",
+      "seek–sought–sought"
+    ],
+    [
+      139,
+      "habitat",
+      "n",
+      "ˈhæbɪtæt",
+      "زیستگاه",
+      "natural environment",
+      "The forest is their habitat.",
+      "natural habitat"
+    ],
+    [
+      139,
+      "tribe",
+      "n",
+      "traɪb",
+      "قبیله",
+      "community",
+      "The text describes an ancient tribe.",
+      "tribal"
+    ],
+    [
+      139,
+      "assign",
+      "v",
+      "əˈsaɪn",
+      "واگذار یا تخصیص دادن",
+      "allocate",
+      "Assign a task to each learner.",
+      "assign A to B"
+    ],
+    [
+      139,
+      "assignment",
+      "n",
+      "əˈsaɪnmənt",
+      "تکلیف یا مأموریت",
+      "task",
+      "Submit the assignment today.",
+      "assignment to"
+    ],
+    [
+      139,
+      "honour",
+      "n",
+      "ˈɒnə",
+      "افتخار یا احترام",
+      "esteem",
+      "It is an honour to teach here.",
+      "honor آمریکایی؛ h بی‌صدا"
+    ],
+    [
+      139,
+      "disturb",
+      "v",
+      "dɪˈstɜːb",
+      "مزاحم شدن یا آشفته کردن",
+      "disrupt",
+      "Do not disturb the readers.",
+      "disturbed by"
+    ],
+    [
+      139,
+      "disturbance",
+      "n",
+      "dɪˈstɜːbəns",
+      "اختلال یا مزاحمت",
+      "disruption",
+      "Noise caused a disturbance.",
+      "disturbance in"
+    ],
+    [
+      139,
+      "candidate",
+      "n",
+      "ˈkændɪdət",
+      "داوطلب یا نامزد",
+      "applicant",
+      "Each candidate answered a question.",
+      "candidate for"
+    ],
+    [
+      139,
+      "book",
+      "v",
+      "bʊk",
+      "رزرو کردن",
+      "reserve",
+      "Book a seat in advance.",
+      "book sth"
+    ],
+    [
+      139,
+      "book",
+      "n",
+      "bʊk",
+      "کتاب",
+      "volume",
+      "She borrowed a book.",
+      "a book on"
+    ],
+    [
+      139,
+      "satellite",
+      "n",
+      "ˈsætəlaɪt",
+      "ماهواره",
+      "orbiting object",
+      "The satellite sends data.",
+      "natural/artificial satellite"
+    ],
+    [
+      139,
+      "evidence",
+      "v",
+      "ˈevɪdəns",
+      "نشان دادن یا گواه بودن",
+      "demonstrate",
+      "The growth is evidenced by records.",
+      "رسمی؛ as evidenced by"
+    ],
+    [
+      139,
+      "evidence",
+      "n",
+      "ˈevɪdəns",
+      "شواهد یا مدرک",
+      "proof",
+      "The claim lacks evidence.",
+      "غیرشمارا؛ a piece of evidence"
+    ],
+    [
+      139,
+      "disclose",
+      "v",
+      "dɪsˈkləʊz",
+      "فاش کردن",
+      "reveal",
+      "They disclosed the findings.",
+      "disclose sth to sb"
+    ],
+    [
+      139,
+      "ship",
+      "v",
+      "ʃɪp",
+      "ارسال کردن",
+      "dispatch",
+      "The shop ships books overseas.",
+      "محدود به کشتی نیست"
+    ],
+    [
+      139,
+      "ship",
+      "n",
+      "ʃɪp",
+      "کشتی",
+      "vessel",
+      "The ship entered the port.",
+      "by ship"
+    ],
+    [
+      139,
+      "leather",
+      "n",
+      "ˈleðə",
+      "چرم",
+      "treated hide",
+      "The bag is made of leather.",
+      "غیرشمارا"
+    ],
+    [
+      139,
+      "violence",
+      "n",
+      "ˈvaɪələns",
+      "خشونت",
+      "physical force",
+      "The policy aims to prevent violence.",
+      "غیرشمارا"
+    ],
+    [
+      139,
+      "violent",
+      "adj",
+      "ˈvaɪələnt",
+      "خشن یا شدید",
+      "forceful",
+      "A violent storm damaged trees.",
+      "violently"
+    ],
+    [
+      139,
+      "rural",
+      "adj",
+      "ˈrʊərəl",
+      "روستایی",
+      "countryside-related",
+      "The project helps rural schools.",
+      "urban متضاد"
+    ],
+    [
+      139,
+      "quota",
+      "n",
+      "ˈkwəʊtə",
+      "سهمیه",
+      "allocation",
+      "The group met its quota.",
+      "quota for"
+    ],
+    [
+      139,
+      "stage",
+      "n",
+      "steɪdʒ",
+      "مرحله یا صحنه",
+      "phase",
+      "The project reached its final stage.",
+      "at this stage"
+    ],
+    [
+      139,
+      "impetus",
+      "n",
+      "ˈɪmpɪtəs",
+      "انگیزه یا نیروی محرک",
+      "stimulus",
+      "The grant gave impetus to research.",
+      "impetus to/for"
+    ],
+    [
+      140,
+      "deceive",
+      "v",
+      "dɪˈsiːv",
+      "فریب دادن",
+      "mislead",
+      "Appearances may deceive us.",
+      "deceive sb into doing"
+    ],
+    [
+      140,
+      "deceptive",
+      "adj",
+      "dɪˈseptɪv",
+      "فریبنده",
+      "misleading",
+      "The apparent simplicity is deceptive.",
+      "deceptively"
+    ],
+    [
+      140,
+      "forecast",
+      "v",
+      "ˈfɔːkɑːst",
+      "پیش‌بینی کردن",
+      "predict",
+      "Analysts forecast higher demand.",
+      "forecast–forecast/forecasted"
+    ],
+    [
+      140,
+      "forecast",
+      "n",
+      "ˈfɔːkɑːst",
+      "پیش‌بینی",
+      "prediction",
+      "The forecast predicts rain.",
+      "weather forecast"
+    ],
+    [
+      140,
+      "priority",
+      "n",
+      "praɪˈɒrəti",
+      "اولویت یا حق تقدم",
+      "precedence",
+      "Accuracy takes priority over speed.",
+      "priority over"
+    ],
+    [
+      140,
+      "destination",
+      "n",
+      "ˌdestɪˈneɪʃən",
+      "مقصد",
+      "end point",
+      "We reached our destination.",
+      "destination for"
+    ],
+    [
+      140,
+      "minister",
+      "v",
+      "ˈmɪnɪstə",
+      "خدمت یا رسیدگی کردن",
+      "attend",
+      "She ministered to the sick.",
+      "minister to؛ رسمی"
+    ],
+    [
+      140,
+      "minister",
+      "n",
+      "ˈmɪnɪstə",
+      "وزیر یا روحانی",
+      "government official",
+      "The minister addressed the committee.",
+      "minister of"
+    ],
+    [
+      140,
+      "secure",
+      "v",
+      "sɪˈkjʊə",
+      "تأمین یا ایمن کردن",
+      "obtain",
+      "They secured funding.",
+      "secure sth"
+    ],
+    [
+      140,
+      "secure",
+      "adj",
+      "sɪˈkjʊə",
+      "ایمن یا مطمئن",
+      "safe",
+      "Keep the documents secure.",
+      "secure from"
+    ],
+    [
+      140,
+      "security",
+      "n",
+      "sɪˈkjʊərəti",
+      "امنیت",
+      "safety",
+      "The system improves security.",
+      "security of"
+    ],
+    [
+      140,
+      "backpack",
+      "n",
+      "ˈbækpæk",
+      "کوله‌پشتی",
+      "rucksack",
+      "She packed her backpack.",
+      "rucksack بریتانیایی"
+    ],
+    [
+      140,
+      "price",
+      "v",
+      "praɪs",
+      "قیمت‌گذاری کردن",
+      "set a price",
+      "The item is priced at ten pounds.",
+      "price at"
+    ],
+    [
+      140,
+      "price",
+      "n",
+      "praɪs",
+      "قیمت",
+      "cost",
+      "Check the price of the book.",
+      "price of"
+    ],
+    [
+      140,
+      "pricey",
+      "adj",
+      "ˈpraɪsi",
+      "گران",
+      "expensive",
+      "The hotel was rather pricey.",
+      "غیررسمی"
+    ],
+    [
+      140,
+      "priceless",
+      "adj",
+      "ˈpraɪsləs",
+      "بسیار ارزشمند",
+      "invaluable",
+      "The archive holds priceless records.",
+      "نه رایگان"
+    ],
+    [
+      140,
+      "insect",
+      "n",
+      "ˈɪnsekt",
+      "حشره",
+      "six-legged arthropod",
+      "An insect landed on the leaf.",
+      "insects"
+    ],
+    [
+      140,
+      "shelter",
+      "v",
+      "ˈʃeltə",
+      "پناه دادن یا گرفتن",
+      "protect",
+      "We sheltered from the rain.",
+      "shelter from"
+    ],
+    [
+      140,
+      "shelter",
+      "n",
+      "ˈʃeltə",
+      "پناه یا پناهگاه",
+      "refuge",
+      "They took shelter under a roof.",
+      "take shelter"
+    ],
+    [
+      140,
+      "mandatory",
+      "adj",
+      "ˈmændətəri",
+      "الزامی",
+      "compulsory",
+      "Registration is mandatory.",
+      "mandatory for"
+    ],
+    [
+      140,
+      "deadline",
+      "n",
+      "ˈdedlaɪn",
+      "مهلت نهایی",
+      "due date",
+      "Meet the deadline.",
+      "deadline for"
+    ],
+    [
+      140,
+      "separate",
+      "v",
+      "ˈsepəreɪt",
+      "جدا کردن یا شدن",
+      "divide",
+      "Separate the pages into groups.",
+      "separate A from B"
+    ],
+    [
+      140,
+      "separate",
+      "adj",
+      "ˈsepərət",
+      "جداگانه",
+      "distinct",
+      "Use separate folders.",
+      "پایان /rət/"
+    ],
+    [
+      140,
+      "represent",
+      "v",
+      "ˌreprɪˈzent",
+      "نمایندگی یا نشان دادن",
+      "stand for",
+      "The symbol represents unity.",
+      "represent A as B"
+    ],
+    [
+      140,
+      "temple",
+      "n",
+      "ˈtempəl",
+      "معبد",
+      "place of worship",
+      "The text describes a temple.",
+      "شقیقه نیز"
+    ],
+    [
+      140,
+      "look after",
+      "phrasal v",
+      "lʊk ˈɑːftə",
+      "مراقبت کردن از",
+      "take care of",
+      "She looks after the garden.",
+      "مفعول پس از after"
+    ],
+    [
+      140,
+      "guard",
+      "v",
+      "ɡɑːd",
+      "نگهبانی یا محافظت کردن",
+      "protect",
+      "A fence guards the entrance.",
+      "guard against"
+    ],
+    [
+      140,
+      "guard",
+      "n",
+      "ɡɑːd",
+      "نگهبان یا حفاظت",
+      "watchman",
+      "A guard checked the tickets.",
+      "on guard"
+    ],
+    [
+      140,
+      "reflect",
+      "v",
+      "rɪˈflekt",
+      "بازتاب دادن یا تأمل کردن",
+      "mirror",
+      "The glass reflects light.",
+      "reflect on"
+    ],
+    [
+      140,
+      "reflection",
+      "n",
+      "rɪˈflekʃən",
+      "بازتاب یا تأمل",
+      "consideration",
+      "On reflection, she agreed.",
+      "on reflection"
+    ],
+    [
+      141,
+      "soap",
+      "v",
+      "səʊp",
+      "صابون زدن",
+      "wash with soap",
+      "Soap your hands thoroughly.",
+      "soap sth"
+    ],
+    [
+      141,
+      "soap",
+      "n",
+      "səʊp",
+      "صابون",
+      "cleansing agent",
+      "Wash with soap and water.",
+      "a bar of soap"
+    ],
+    [
+      141,
+      "junction",
+      "n",
+      "ˈdʒʌŋkʃən",
+      "تقاطع یا محل اتصال",
+      "intersection",
+      "Turn left at the junction.",
+      "junction between"
+    ],
+    [
+      141,
+      "riot",
+      "v",
+      "ˈraɪət",
+      "شورش کردن",
+      "take part in disorder",
+      "The novel describes crowds rioting.",
+      "riot against"
+    ],
+    [
+      141,
+      "riot",
+      "n",
+      "ˈraɪət",
+      "شورش",
+      "disturbance",
+      "The report describes a riot.",
+      "شمارا"
+    ],
+    [
+      141,
+      "eagle",
+      "n",
+      "ˈiːɡəl",
+      "عقاب",
+      "bird of prey",
+      "An eagle circled overhead.",
+      "شمارا"
+    ],
+    [
+      141,
+      "offer",
+      "v",
+      "ˈɒfə",
+      "پیشنهاد یا عرضه کردن",
+      "provide",
+      "She offered to help.",
+      "offer to do"
+    ],
+    [
+      141,
+      "offer",
+      "n",
+      "ˈɒfə",
+      "پیشنهاد",
+      "proposal",
+      "He accepted the offer.",
+      "offer of"
+    ],
+    [
+      141,
+      "civil",
+      "adj",
+      "ˈsɪvəl",
+      "مدنی یا مؤدب یا حقوقی",
+      "courteous",
+      "Keep the discussion civil.",
+      "civil law"
+    ],
+    [
+      141,
+      "enthusiasm",
+      "n",
+      "ɪnˈθjuːziæzəm",
+      "اشتیاق",
+      "eagerness",
+      "She showed enthusiasm for research.",
+      "enthusiasm for"
+    ],
+    [
+      141,
+      "enthusiastic",
+      "adj",
+      "ɪnˌθjuːziˈæstɪk",
+      "مشتاق",
+      "eager",
+      "He is enthusiastic about learning.",
+      "enthusiastic about"
+    ],
+    [
+      141,
+      "helmet",
+      "n",
+      "ˈhelmɪt",
+      "کلاه ایمنی",
+      "protective headgear",
+      "Wear a helmet when cycling.",
+      "شمارا"
+    ],
+    [
+      141,
+      "faith",
+      "n",
+      "feɪθ",
+      "ایمان یا اعتماد",
+      "belief",
+      "They have faith in the method.",
+      "faith in"
+    ],
+    [
+      141,
+      "faithful",
+      "adj",
+      "ˈfeɪθfəl",
+      "وفادار یا دقیق",
+      "loyal",
+      "This is a faithful translation.",
+      "faithful to"
+    ],
+    [
+      141,
+      "bar chart",
+      "n",
+      "ˈbɑː tʃɑːt",
+      "نمودار میله‌ای",
+      "bar graph",
+      "The bar chart shows enrolment.",
+      "شمارا"
+    ],
+    [
+      141,
+      "pale",
+      "v",
+      "peɪl",
+      "رنگ‌پریده شدن",
+      "lose colour",
+      "Her face paled.",
+      "pale in comparison"
+    ],
+    [
+      141,
+      "pale",
+      "adj",
+      "peɪl",
+      "کم‌رنگ یا رنگ‌پریده",
+      "light-coloured",
+      "The walls are pale blue.",
+      "go pale"
+    ],
+    [
+      141,
+      "forthcoming",
+      "adj",
+      "ˌfɔːθˈkʌmɪŋ",
+      "قریب‌الوقوع یا آماده ارائه",
+      "upcoming",
+      "Check the forthcoming events.",
+      "forthcoming information"
+    ],
+    [
+      141,
+      "brief",
+      "v",
+      "briːf",
+      "آگاه کردن",
+      "inform",
+      "Brief the team on the changes.",
+      "brief sb on"
+    ],
+    [
+      141,
+      "brief",
+      "adj",
+      "briːf",
+      "کوتاه یا مختصر",
+      "concise",
+      "Write a brief summary.",
+      "brief description"
+    ],
+    [
+      141,
+      "brief",
+      "n",
+      "briːf",
+      "دستور کار یا خلاصه",
+      "instructions",
+      "Read the project brief.",
+      "a brief"
+    ],
+    [
+      141,
+      "briefly",
+      "adv",
+      "ˈbriːfli",
+      "به اختصار یا برای مدت کوتاه",
+      "concisely",
+      "She explained briefly.",
+      "قید"
+    ],
+    [
+      141,
+      "deficiency",
+      "n",
+      "dɪˈfɪʃənsi",
+      "کمبود یا نقص",
+      "shortage",
+      "The study identified a deficiency.",
+      "deficiency in/of"
+    ],
+    [
+      141,
+      "embody",
+      "v",
+      "ɪmˈbɒdi",
+      "مجسم یا متجلی کردن",
+      "incorporate",
+      "The design embodies simplicity.",
+      "embody a principle"
+    ],
+    [
+      141,
+      "embodiment",
+      "n",
+      "ɪmˈbɒdimənt",
+      "تجسم",
+      "personification",
+      "The character is an embodiment of courage.",
+      "embodiment of"
+    ],
+    [
+      141,
+      "piracy",
+      "n",
+      "ˈpaɪrəsi",
+      "دزدی دریایی یا تکثیر غیرمجاز",
+      "unauthorized copying",
+      "The law addresses software piracy.",
+      "غیرشمارا"
+    ],
+    [
+      141,
+      "pirate",
+      "n",
+      "ˈpaɪrət",
+      "دزد دریایی یا ناقض حق نشر",
+      "sea robber",
+      "The story features a pirate.",
+      "pirated copies"
+    ],
+    [
+      141,
+      "damage",
+      "v",
+      "ˈdæmɪdʒ",
+      "آسیب رساندن",
+      "harm",
+      "Moisture damages paper.",
+      "مفعول مستقیم"
+    ],
+    [
+      141,
+      "damage",
+      "n",
+      "ˈdæmɪdʒ",
+      "خسارت یا آسیب",
+      "harm",
+      "The roof suffered damage.",
+      "غیرشمارا؛ damages غرامت حقوقی"
+    ],
+    [
+      141,
+      "valley",
+      "n",
+      "ˈvæli",
+      "دره",
+      "low area between hills",
+      "A river crosses the valley.",
+      "جمع valleys"
+    ],
+    [
+      141,
+      "ambiguity",
+      "n",
+      "ˌæmbɪˈɡjuːəti",
+      "ابهام",
+      "uncertainty",
+      "Avoid ambiguity in definitions.",
+      "ambiguity in"
+    ],
+    [
+      141,
+      "ambiguous",
+      "adj",
+      "æmˈbɪɡjuəs",
+      "مبهم یا چندپهلو",
+      "equivocal",
+      "The wording is ambiguous.",
+      "unambiguous"
+    ],
+    [
+      141,
+      "fee",
+      "n",
+      "fiː",
+      "هزینه یا دستمزد",
+      "charge",
+      "The course has a registration fee.",
+      "fee for"
+    ]
+  ]
+}

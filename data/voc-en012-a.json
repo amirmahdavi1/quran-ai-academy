@@ -1,0 +1,784 @@
+{
+  "data": [
+    [
+      119,
+      "floor",
+      "v",
+      "flɔː",
+      "مبهوت یا زمین‌گیر کردن",
+      "astonish",
+      "The unexpected question floored me.",
+      "غیررسمی"
+    ],
+    [
+      119,
+      "floor",
+      "n",
+      "flɔː",
+      "کف یا طبقه",
+      "level",
+      "The office is on the third floor.",
+      "ground floor همکف"
+    ],
+    [
+      119,
+      "irritable",
+      "adj",
+      "ˈɪrɪtəbəl",
+      "بدخلق یا زودرنج",
+      "grumpy",
+      "He becomes irritable when tired.",
+      "irritability"
+    ],
+    [
+      119,
+      "reverse",
+      "v",
+      "rɪˈvɜːs",
+      "معکوس کردن یا عقب رفتن",
+      "invert",
+      "Reverse the order of the list.",
+      "reverse a decision"
+    ],
+    [
+      119,
+      "reverse",
+      "n",
+      "rɪˈvɜːs",
+      "عکس یا دنده عقب",
+      "opposite",
+      "The reverse is true.",
+      "in reverse"
+    ],
+    [
+      119,
+      "reverse",
+      "adj",
+      "rɪˈvɜːs",
+      "معکوس",
+      "opposite",
+      "Read them in reverse order.",
+      "reverse order"
+    ],
+    [
+      119,
+      "reversible",
+      "adj",
+      "rɪˈvɜːsəbəl",
+      "برگشت‌پذیر",
+      "undoable",
+      "The process is reversible.",
+      "irreversible"
+    ],
+    [
+      119,
+      "get off",
+      "phrasal v",
+      "ɡet ɒf",
+      "پیاده شدن یا رفتن یا تمام کردن کار",
+      "leave",
+      "We get off the bus here.",
+      "get off work؛ get sth off"
+    ],
+    [
+      119,
+      "entitle",
+      "v",
+      "ɪnˈtaɪtəl",
+      "حق یا عنوان دادن",
+      "authorize",
+      "The ticket entitles you to enter.",
+      "entitle sb to sth/do"
+    ],
+    [
+      119,
+      "entitlement",
+      "n",
+      "ɪnˈtaɪtəlmənt",
+      "حق قانونی",
+      "right",
+      "Check your holiday entitlement.",
+      "entitlement to"
+    ],
+    [
+      119,
+      "penetrate",
+      "v",
+      "ˈpenətreɪt",
+      "نفوذ یا رخنه کردن",
+      "pierce",
+      "Light penetrates the thin curtain.",
+      "penetrate sth"
+    ],
+    [
+      119,
+      "amaze",
+      "v",
+      "əˈmeɪz",
+      "شگفت‌زده کردن",
+      "astonish",
+      "The result amazed us.",
+      "amazed at"
+    ],
+    [
+      119,
+      "amazing",
+      "adj",
+      "əˈmeɪzɪŋ",
+      "شگفت‌انگیز",
+      "remarkable",
+      "She made amazing progress.",
+      "amazed حالت شخص"
+    ],
+    [
+      119,
+      "skull",
+      "n",
+      "skʌl",
+      "جمجمه",
+      "bony head structure",
+      "The museum displays a fossil skull.",
+      "شمارا"
+    ],
+    [
+      119,
+      "belt",
+      "v",
+      "belt",
+      "با کمربند بستن",
+      "fasten",
+      "She belted her coat.",
+      "belt up"
+    ],
+    [
+      119,
+      "belt",
+      "n",
+      "belt",
+      "کمربند یا تسمه",
+      "strap",
+      "Fasten your seat belt.",
+      "seat belt"
+    ],
+    [
+      119,
+      "frugal",
+      "adj",
+      "ˈfruːɡəl",
+      "صرفه‌جو یا ساده",
+      "economical",
+      "They lead a frugal life.",
+      "frugal with money"
+    ],
+    [
+      119,
+      "mutate",
+      "v",
+      "mjuːˈteɪt",
+      "جهش یا تغییر یافتن",
+      "change",
+      "Genes can mutate over time.",
+      "mutate into"
+    ],
+    [
+      119,
+      "mutation",
+      "n",
+      "mjuːˈteɪʃən",
+      "جهش یا دگرگونی",
+      "alteration",
+      "The study examined a genetic mutation.",
+      "mutation in"
+    ],
+    [
+      119,
+      "benediction",
+      "n",
+      "ˌbenɪˈdɪkʃən",
+      "دعای خیر",
+      "blessing",
+      "The ceremony ended with a benediction.",
+      "malediction متضاد"
+    ],
+    [
+      119,
+      "logic",
+      "n",
+      "ˈlɒdʒɪk",
+      "منطق",
+      "reasoning",
+      "Explain the logic of the argument.",
+      "logic behind"
+    ],
+    [
+      119,
+      "logical",
+      "adj",
+      "ˈlɒdʒɪkəl",
+      "منطقی",
+      "rational",
+      "The conclusion seems logical.",
+      "logical deduction"
+    ],
+    [
+      119,
+      "fierce",
+      "adj",
+      "fɪəs",
+      "شدید یا خشمگین",
+      "intense",
+      "They faced fierce competition.",
+      "fierce debate"
+    ],
+    [
+      119,
+      "rude",
+      "adj",
+      "ruːd",
+      "بی‌ادب یا گستاخ",
+      "impolite",
+      "That was a rude remark.",
+      "rude to"
+    ],
+    [
+      120,
+      "impact",
+      "v",
+      "ɪmˈpækt",
+      "تأثیر گذاشتن",
+      "affect",
+      "The change impacts local services.",
+      "impact on"
+    ],
+    [
+      120,
+      "impact",
+      "n",
+      "ˈɪmpækt",
+      "تأثیر یا برخورد",
+      "effect",
+      "The book had a lasting impact.",
+      "impact on"
+    ],
+    [
+      120,
+      "dentist",
+      "n",
+      "ˈdentɪst",
+      "دندان‌پزشک",
+      "dental practitioner",
+      "She visited the dentist.",
+      "dental صفت"
+    ],
+    [
+      120,
+      "trap",
+      "v",
+      "træp",
+      "به دام انداختن",
+      "capture",
+      "The box trapped the insect.",
+      "trapped in"
+    ],
+    [
+      120,
+      "trap",
+      "n",
+      "træp",
+      "دام",
+      "snare",
+      "The animal escaped the trap.",
+      "set a trap"
+    ],
+    [
+      120,
+      "inflation",
+      "n",
+      "ɪnˈfleɪʃən",
+      "تورم یا باد شدن",
+      "price increases",
+      "Inflation affects purchasing power.",
+      "inflation rate"
+    ],
+    [
+      120,
+      "attend",
+      "v",
+      "əˈtend",
+      "حضور یافتن یا رسیدگی کردن",
+      "be present",
+      "She attended the seminar.",
+      "attend a meeting؛ attend to"
+    ],
+    [
+      120,
+      "attention",
+      "n",
+      "əˈtenʃən",
+      "توجه",
+      "notice",
+      "The error attracted attention.",
+      "attention to"
+    ],
+    [
+      120,
+      "pay attention",
+      "phrase",
+      "peɪ əˈtenʃən",
+      "توجه کردن",
+      "take notice",
+      "Pay attention to the instructions.",
+      "pay attention to"
+    ],
+    [
+      120,
+      "steal",
+      "v",
+      "stiːl",
+      "دزدیدن یا دزدکی رفتن",
+      "take unlawfully",
+      "The character stole a painting.",
+      "steal–stole–stolen"
+    ],
+    [
+      120,
+      "steal",
+      "n",
+      "stiːl",
+      "خرید بسیار ارزان یا توپ‌ربایی",
+      "bargain",
+      "The used book was a steal.",
+      "غیررسمی"
+    ],
+    [
+      120,
+      "stealth",
+      "n",
+      "stelθ",
+      "مخفی‌کاری",
+      "secrecy",
+      "The animal approached by stealth.",
+      "by stealth"
+    ],
+    [
+      120,
+      "aware",
+      "adj",
+      "əˈweə",
+      "آگاه یا مطلع",
+      "conscious",
+      "We are aware of the problem.",
+      "aware of/that"
+    ],
+    [
+      120,
+      "vein",
+      "n",
+      "veɪn",
+      "رگ یا رگه",
+      "blood vessel",
+      "The diagram shows a vein.",
+      "in a similar vein استعاری"
+    ],
+    [
+      120,
+      "coincide",
+      "v",
+      "ˌkəʊɪnˈsaɪd",
+      "همزمان یا منطبق شدن",
+      "concur",
+      "The dates coincide with the holiday.",
+      "coincide with"
+    ],
+    [
+      120,
+      "coincidence",
+      "n",
+      "kəʊˈɪnsɪdəns",
+      "تصادف یا همزمانی",
+      "chance occurrence",
+      "Their meeting was a coincidence.",
+      "by coincidence"
+    ],
+    [
+      120,
+      "leaf",
+      "n",
+      "liːf",
+      "برگ یا ورق",
+      "foliage unit",
+      "A leaf fell from the tree.",
+      "جمع leaves"
+    ],
+    [
+      120,
+      "archaic",
+      "adj",
+      "ɑːˈkeɪɪk",
+      "کهن یا منسوخ",
+      "antiquated",
+      "The manuscript uses archaic terms.",
+      "archaic spelling"
+    ],
+    [
+      120,
+      "Mars",
+      "proper n",
+      "mɑːz",
+      "مریخ",
+      "red planet",
+      "Scientists study Mars.",
+      "اسم خاص"
+    ],
+    [
+      120,
+      "spare",
+      "v",
+      "speə",
+      "اختصاص دادن یا دریغ نکردن",
+      "give",
+      "Can you spare a minute?",
+      "spare sb sth"
+    ],
+    [
+      120,
+      "spare",
+      "n",
+      "speə",
+      "قطعه یدکی",
+      "replacement",
+      "Keep a spare in the bag.",
+      "a spare"
+    ],
+    [
+      120,
+      "spare",
+      "adj",
+      "speə",
+      "اضافی یا یدکی",
+      "extra",
+      "We have a spare key.",
+      "spare time"
+    ],
+    [
+      120,
+      "unlucky",
+      "adj",
+      "ʌnˈlʌki",
+      "بدشانس",
+      "unfortunate",
+      "It was an unlucky day.",
+      "unlucky to do"
+    ],
+    [
+      120,
+      "relieve",
+      "v",
+      "rɪˈliːv",
+      "تسکین یا کاهش دادن",
+      "alleviate",
+      "The break relieved the tension.",
+      "relieve sb of"
+    ],
+    [
+      120,
+      "relief",
+      "n",
+      "rɪˈliːf",
+      "تسکین یا آسودگی",
+      "comfort",
+      "She sighed with relief.",
+      "relief from"
+    ],
+    [
+      120,
+      "contain",
+      "v",
+      "kənˈteɪn",
+      "شامل بودن یا مهار کردن",
+      "include",
+      "The file contains references.",
+      "contain a fire"
+    ],
+    [
+      120,
+      "hence",
+      "adv",
+      "hens",
+      "از این رو یا از اکنون",
+      "therefore",
+      "The road is closed; hence the delay.",
+      "two years hence"
+    ],
+    [
+      120,
+      "sleeve",
+      "n",
+      "sliːv",
+      "آستین",
+      "arm covering",
+      "The sleeve is too long.",
+      "roll up one's sleeves"
+    ],
+    [
+      120,
+      "inject",
+      "v",
+      "ɪnˈdʒekt",
+      "تزریق کردن",
+      "introduce",
+      "The device injects dye into the sample.",
+      "inject A into B"
+    ],
+    [
+      121,
+      "manuscript",
+      "n",
+      "ˈmænjʊskrɪpt",
+      "دست‌نوشته یا نسخه خطی",
+      "written draft",
+      "The library preserves a rare manuscript.",
+      "manuscript of"
+    ],
+    [
+      121,
+      "pocket",
+      "v",
+      "ˈpɒkɪt",
+      "در جیب گذاشتن یا به جیب زدن",
+      "put away",
+      "He pocketed the receipt.",
+      "pocket a profit"
+    ],
+    [
+      121,
+      "pocket",
+      "adj",
+      "ˈpɒkɪt",
+      "جیبی یا کوچک",
+      "compact",
+      "She carries a pocket dictionary.",
+      "پیش از اسم"
+    ],
+    [
+      121,
+      "pocket",
+      "n",
+      "ˈpɒkɪt",
+      "جیب",
+      "small pouch",
+      "The key is in my pocket.",
+      "out of pocket"
+    ],
+    [
+      121,
+      "devil",
+      "n",
+      "ˈdevəl",
+      "شیطان",
+      "evil spirit",
+      "The legend describes a devil.",
+      "the Devil شیطان"
+    ],
+    [
+      121,
+      "survey",
+      "v",
+      "səˈveɪ",
+      "بررسی یا نظرسنجی کردن",
+      "examine",
+      "They surveyed the building.",
+      "تکیه دوم"
+    ],
+    [
+      121,
+      "survey",
+      "n",
+      "ˈsɜːveɪ",
+      "نظرسنجی یا بررسی",
+      "study",
+      "The survey covered several topics.",
+      "تکیه اول"
+    ],
+    [
+      121,
+      "withstand",
+      "v",
+      "wɪðˈstænd",
+      "مقاومت کردن",
+      "resist",
+      "The material withstands heat.",
+      "withstand–withstood–withstood"
+    ],
+    [
+      121,
+      "found",
+      "v",
+      "faʊnd",
+      "تأسیس کردن",
+      "establish",
+      "They founded a school.",
+      "founded گذشته؛ found گذشته find نیز"
+    ],
+    [
+      121,
+      "foundation",
+      "n",
+      "faʊnˈdeɪʃən",
+      "بنیاد یا پایه",
+      "basis",
+      "Evidence is the foundation of research.",
+      "foundation of"
+    ],
+    [
+      121,
+      "proponent",
+      "n",
+      "prəˈpəʊnənt",
+      "طرفدار یا حامی",
+      "advocate",
+      "She is a proponent of reform.",
+      "proponent of"
+    ],
+    [
+      121,
+      "content",
+      "v",
+      "kənˈtent",
+      "راضی کردن",
+      "satisfy",
+      "He contented himself with a brief reply.",
+      "content oneself with"
+    ],
+    [
+      121,
+      "content",
+      "adj",
+      "kənˈtent",
+      "خشنود یا راضی",
+      "satisfied",
+      "She was content with the result.",
+      "content with"
+    ],
+    [
+      121,
+      "content",
+      "n",
+      "ˈkɒntent",
+      "محتوا یا مقدار",
+      "substance",
+      "Check the content of the article.",
+      "تکیه اول؛ contents محتویات"
+    ],
+    [
+      121,
+      "contentment",
+      "n",
+      "kənˈtentmənt",
+      "رضایت",
+      "satisfaction",
+      "She felt a sense of contentment.",
+      "غیرشمارا"
+    ],
+    [
+      121,
+      "threshold",
+      "n",
+      "ˈθreʃhəʊld",
+      "آستانه",
+      "limit",
+      "The score exceeds the threshold.",
+      "threshold for"
+    ],
+    [
+      121,
+      "fiction",
+      "n",
+      "ˈfɪkʃən",
+      "داستان خیالی",
+      "imagined narrative",
+      "She enjoys reading fiction.",
+      "غیرشمارا در معنای ژانر"
+    ],
+    [
+      121,
+      "communicate",
+      "v",
+      "kəˈmjuːnɪkeɪt",
+      "ارتباط برقرار یا بیان کردن",
+      "convey",
+      "Communicate your ideas clearly.",
+      "communicate with"
+    ],
+    [
+      121,
+      "communication",
+      "n",
+      "kəˌmjuːnɪˈkeɪʃən",
+      "ارتباط",
+      "exchange of information",
+      "Clear communication matters.",
+      "means of communication"
+    ],
+    [
+      121,
+      "fresh",
+      "adj",
+      "freʃ",
+      "تازه",
+      "new",
+      "We need fresh evidence.",
+      "fresh air"
+    ],
+    [
+      121,
+      "stress",
+      "v",
+      "stres",
+      "تأکید کردن",
+      "emphasize",
+      "The author stresses accuracy.",
+      "stress that"
+    ],
+    [
+      121,
+      "stress",
+      "n",
+      "stres",
+      "فشار یا تکیه",
+      "pressure",
+      "She is under stress.",
+      "word stress"
+    ],
+    [
+      121,
+      "mistreat",
+      "v",
+      "ˌmɪsˈtriːt",
+      "بدرفتاری کردن",
+      "abuse",
+      "The law protects animals from mistreatment.",
+      "mis- نادرست"
+    ],
+    [
+      121,
+      "bacon",
+      "n",
+      "ˈbeɪkən",
+      "بیکن یا گوشت نمک‌سود خوک",
+      "cured pork",
+      "The menu includes bacon.",
+      "غیرشمارا"
+    ],
+    [
+      121,
+      "afford",
+      "v",
+      "əˈfɔːd",
+      "توان مالی داشتن یا فراهم کردن",
+      "be able to pay",
+      "We cannot afford the fee.",
+      "afford to do؛ afford a view"
+    ]
+  ]
+}

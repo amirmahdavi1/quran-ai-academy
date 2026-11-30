@@ -1,0 +1,694 @@
+{
+  "data": [
+    [
+      69,
+      "ingenuity",
+      "n",
+      "ˌɪndʒəˈnjuːəti",
+      "ابتکار یا نبوغ",
+      "inventiveness",
+      "The design shows ingenuity.",
+      "غیرشمارا"
+    ],
+    [
+      69,
+      "ingenious",
+      "adj",
+      "ɪnˈdʒiːniəs",
+      "مبتکرانه یا زیرک",
+      "inventive",
+      "She found an ingenious solution.",
+      "با ingenuous ساده‌دل فرق دارد"
+    ],
+    [
+      69,
+      "rumour",
+      "n",
+      "ˈruːmə",
+      "شایعه",
+      "hearsay",
+      "A rumour spread through the office.",
+      "rumor آمریکایی؛ unverified"
+    ],
+    [
+      69,
+      "hail",
+      "v",
+      "heɪl",
+      "ستودن یا صدا زدن",
+      "acclaim",
+      "Critics hailed the work as a success.",
+      "hail A as B؛ hail a taxi"
+    ],
+    [
+      69,
+      "hail",
+      "n",
+      "heɪl",
+      "تگرگ",
+      "ice pellets",
+      "Hail covered the garden.",
+      "غیرشمارا"
+    ],
+    [
+      69,
+      "utilize",
+      "v",
+      "ˈjuːtəlaɪz",
+      "به کار گرفتن",
+      "use",
+      "Utilize the available resources.",
+      "utilise بریتانیایی؛ رسمی‌تر از use"
+    ],
+    [
+      69,
+      "inherit",
+      "v",
+      "ɪnˈherɪt",
+      "به ارث بردن",
+      "receive by inheritance",
+      "She inherited a library.",
+      "inherit from"
+    ],
+    [
+      69,
+      "inheritance",
+      "n",
+      "ɪnˈherɪtəns",
+      "ارث یا وراثت",
+      "legacy",
+      "He received a small inheritance.",
+      "genetic inheritance"
+    ],
+    [
+      69,
+      "accuse",
+      "v",
+      "əˈkjuːz",
+      "متهم کردن",
+      "charge",
+      "They accused him of lying.",
+      "accuse sb of doing"
+    ],
+    [
+      69,
+      "accusation",
+      "n",
+      "ˌækjuˈzeɪʃən",
+      "اتهام",
+      "allegation",
+      "The accusation lacked evidence.",
+      "accusation against"
+    ],
+    [
+      69,
+      "rival",
+      "n",
+      "ˈraɪvəl",
+      "رقیب",
+      "competitor",
+      "Our rival offered a lower price.",
+      "rival for"
+    ],
+    [
+      69,
+      "compete",
+      "v",
+      "kəmˈpiːt",
+      "رقابت کردن",
+      "vie",
+      "Teams compete for a prize.",
+      "compete with/against; for"
+    ],
+    [
+      69,
+      "competition",
+      "n",
+      "ˌkɒmpəˈtɪʃən",
+      "رقابت یا مسابقه",
+      "contest",
+      "The competition was intense.",
+      "in competition with"
+    ],
+    [
+      69,
+      "competitive",
+      "adj",
+      "kəmˈpetətɪv",
+      "رقابتی",
+      "contending",
+      "They offer competitive prices.",
+      "competitive advantage"
+    ],
+    [
+      69,
+      "illicit",
+      "adj",
+      "ɪˈlɪsɪt",
+      "نامشروع یا غیرقانونی",
+      "illegal",
+      "The rules prohibit illicit trade.",
+      "elicit فعل بیرون کشیدن پاسخ"
+    ],
+    [
+      69,
+      "virtue",
+      "n",
+      "ˈvɜːtʃuː",
+      "فضیلت یا مزیت",
+      "merit",
+      "Patience is a virtue.",
+      "by virtue of به سبب"
+    ],
+    [
+      69,
+      "quake",
+      "v",
+      "kweɪk",
+      "لرزیدن",
+      "tremble",
+      "The windows quaked in the storm.",
+      "quake with fear"
+    ],
+    [
+      69,
+      "quake",
+      "n",
+      "kweɪk",
+      "زمین‌لرزه",
+      "earthquake",
+      "The quake damaged several roads.",
+      "کاربرد کوتاه‌شده"
+    ],
+    [
+      69,
+      "indigent",
+      "adj",
+      "ˈɪndɪdʒənt",
+      "تهیدست یا نیازمند",
+      "needy",
+      "The charity assists indigent families.",
+      "رسمی"
+    ],
+    [
+      69,
+      "hinder",
+      "v",
+      "ˈhɪndə",
+      "مانع شدن",
+      "impede",
+      "Noise hinders concentration.",
+      "hinder sb from doing"
+    ],
+    [
+      69,
+      "hindrance",
+      "n",
+      "ˈhɪndrəns",
+      "مانع",
+      "obstacle",
+      "The delay was a hindrance.",
+      "hindrance to"
+    ],
+    [
+      69,
+      "elect",
+      "v",
+      "ɪˈlekt",
+      "انتخاب کردن",
+      "choose",
+      "Members elect a chairperson.",
+      "elect sb؛ elect to do"
+    ],
+    [
+      69,
+      "election",
+      "n",
+      "ɪˈlekʃən",
+      "انتخابات یا انتخاب",
+      "vote",
+      "The election took place last week.",
+      "election to office"
+    ],
+    [
+      69,
+      "tax",
+      "v",
+      "tæks",
+      "مالیات بستن",
+      "levy a tax on",
+      "The government taxes imports.",
+      "tax sth at a rate"
+    ],
+    [
+      69,
+      "tax",
+      "n",
+      "tæks",
+      "مالیات",
+      "levy",
+      "The price includes tax.",
+      "tax on"
+    ],
+    [
+      70,
+      "thrill",
+      "v",
+      "θrɪl",
+      "به هیجان آوردن",
+      "excite",
+      "The performance thrilled the audience.",
+      "thrill sb"
+    ],
+    [
+      70,
+      "thrill",
+      "n",
+      "θrɪl",
+      "هیجان",
+      "excitement",
+      "It was a thrill to win.",
+      "a thrill"
+    ],
+    [
+      70,
+      "thrilled",
+      "adj",
+      "θrɪld",
+      "هیجان‌زده",
+      "delighted",
+      "She was thrilled with the result.",
+      "thrilled to hear"
+    ],
+    [
+      70,
+      "sturdy",
+      "adj",
+      "ˈstɜːdi",
+      "محکم یا تنومند",
+      "robust",
+      "Use a sturdy shelf.",
+      "sturdy construction"
+    ],
+    [
+      70,
+      "manipulate",
+      "v",
+      "məˈnɪpjəleɪt",
+      "دستکاری یا با مهارت اداره کردن",
+      "handle",
+      "The software manipulates data.",
+      "معنای منفی برای نفوذ فریبکارانه"
+    ],
+    [
+      70,
+      "manipulation",
+      "n",
+      "məˌnɪpjəˈleɪʃən",
+      "دستکاری",
+      "handling",
+      "Data manipulation requires care.",
+      "manipulation of"
+    ],
+    [
+      70,
+      "fatigue",
+      "n",
+      "fəˈtiːɡ",
+      "خستگی",
+      "exhaustion",
+      "Fatigue reduces concentration.",
+      "غیرشمارا؛ mental fatigue"
+    ],
+    [
+      70,
+      "exhaust",
+      "v",
+      "ɪɡˈzɔːst",
+      "خسته یا تمام کردن",
+      "deplete",
+      "Long shifts exhaust workers.",
+      "exhaust resources"
+    ],
+    [
+      70,
+      "exhaust",
+      "n",
+      "ɪɡˈzɔːst",
+      "اگزوز یا گاز خروجی",
+      "exhaust system",
+      "The mechanic checked the exhaust.",
+      "exhaust fumes"
+    ],
+    [
+      70,
+      "exhausted",
+      "adj",
+      "ɪɡˈzɔːstɪd",
+      "بسیار خسته یا تمام‌شده",
+      "worn out",
+      "She felt exhausted after work.",
+      "exhausting عامل خستگی"
+    ],
+    [
+      70,
+      "exhaustible",
+      "adj",
+      "ɪɡˈzɔːstəbəl",
+      "تمام‌شدنی",
+      "depletable",
+      "The resource is exhaustible.",
+      "inexhaustible متضاد"
+    ],
+    [
+      70,
+      "luxuriant",
+      "adj",
+      "lʌɡˈʒʊəriənt",
+      "انبوه یا سرشار",
+      "lush",
+      "The garden has luxuriant growth.",
+      "luxurious تجملی است"
+    ],
+    [
+      70,
+      "extinguish",
+      "v",
+      "ɪkˈstɪŋɡwɪʃ",
+      "خاموش کردن",
+      "put out",
+      "Extinguish the candle before leaving.",
+      "extinguish hope استعاری"
+    ],
+    [
+      70,
+      "vicinity",
+      "n",
+      "vəˈsɪnəti",
+      "مجاورت",
+      "neighbourhood",
+      "There is a library in the vicinity.",
+      "in the vicinity of"
+    ],
+    [
+      70,
+      "dull",
+      "v",
+      "dʌl",
+      "کند یا کدر کردن",
+      "blunt",
+      "Repeated use dulled the blade.",
+      "dull pain کاهش درد"
+    ],
+    [
+      70,
+      "dull",
+      "adj",
+      "dʌl",
+      "کند یا کدر یا کسل‌کننده",
+      "boring",
+      "The lecture was dull.",
+      "dull pain درد مبهم"
+    ],
+    [
+      70,
+      "innate",
+      "adj",
+      "ɪˈneɪt",
+      "ذاتی",
+      "inborn",
+      "Some abilities are partly innate.",
+      "متضاد acquired"
+    ],
+    [
+      70,
+      "collide",
+      "v",
+      "kəˈlaɪd",
+      "برخورد کردن",
+      "crash",
+      "The two objects collided.",
+      "collide with"
+    ],
+    [
+      70,
+      "collusion",
+      "n",
+      "kəˈluːʒən",
+      "تبانی",
+      "secret cooperation",
+      "The inquiry found evidence of collusion.",
+      "collusion with/between؛ collision برخورد"
+    ],
+    [
+      70,
+      "defer",
+      "v",
+      "dɪˈfɜː",
+      "به تعویق انداختن",
+      "postpone",
+      "They deferred the decision.",
+      "defer until؛ defer to احترام به نظر"
+    ],
+    [
+      70,
+      "generalist",
+      "n",
+      "ˈdʒenərəlɪst",
+      "متخصص چندحوزه‌ای",
+      "all-rounder",
+      "A generalist handles varied tasks.",
+      "متضاد specialist"
+    ],
+    [
+      71,
+      "approximate",
+      "v",
+      "əˈprɒksɪmeɪt",
+      "تقریب زدن یا نزدیک شدن",
+      "estimate",
+      "The model approximates reality.",
+      "approximate to"
+    ],
+    [
+      71,
+      "approximate",
+      "adj",
+      "əˈprɒksɪmət",
+      "تقریبی",
+      "rough",
+      "Give an approximate figure.",
+      "پایان تلفظ /mət/"
+    ],
+    [
+      71,
+      "approximation",
+      "n",
+      "əˌprɒksɪˈmeɪʃən",
+      "تقریب یا تخمین",
+      "estimate",
+      "This is only an approximation.",
+      "approximation of/to"
+    ],
+    [
+      71,
+      "pretext",
+      "n",
+      "ˈpriːtekst",
+      "بهانه",
+      "excuse",
+      "He used the delay as a pretext.",
+      "pretext for"
+    ],
+    [
+      71,
+      "vehicle",
+      "n",
+      "ˈviːɪkəl",
+      "وسیله نقلیه یا حامل",
+      "means",
+      "Language is a vehicle for ideas.",
+      "vehicle for"
+    ],
+    [
+      71,
+      "recycle",
+      "v",
+      "ˌriːˈsaɪkəl",
+      "بازیافت کردن",
+      "reprocess",
+      "We recycle paper.",
+      "recyclable"
+    ],
+    [
+      71,
+      "mission",
+      "n",
+      "ˈmɪʃən",
+      "مأموریت یا رسالت",
+      "assignment",
+      "The team's mission is clear.",
+      "on a mission"
+    ],
+    [
+      71,
+      "aggressive",
+      "adj",
+      "əˈɡresɪv",
+      "پرخاشگر یا تهاجمی",
+      "hostile",
+      "His tone was aggressive.",
+      "aggression اسم"
+    ],
+    [
+      71,
+      "condemn",
+      "v",
+      "kənˈdem",
+      "محکوم یا نکوهش کردن",
+      "denounce",
+      "They condemned the unfair policy.",
+      "condemn sb to؛ n بی‌صدا"
+    ],
+    [
+      71,
+      "laugh",
+      "v",
+      "lɑːf",
+      "خندیدن",
+      "chuckle",
+      "They laughed at the joke.",
+      "laugh at"
+    ],
+    [
+      71,
+      "laughter",
+      "n",
+      "ˈlɑːftə",
+      "خنده",
+      "mirth",
+      "Laughter filled the room.",
+      "غیرشمارا"
+    ],
+    [
+      71,
+      "remorse",
+      "n",
+      "rɪˈmɔːs",
+      "پشیمانی عمیق",
+      "contrition",
+      "He expressed remorse for the mistake.",
+      "remorse for"
+    ],
+    [
+      71,
+      "remorseful",
+      "adj",
+      "rɪˈmɔːsfəl",
+      "پشیمان",
+      "regretful",
+      "She seemed remorseful.",
+      "remorseful about"
+    ],
+    [
+      71,
+      "dominate",
+      "v",
+      "ˈdɒmɪneɪt",
+      "مسلط شدن یا چیره بودن",
+      "control",
+      "One topic dominated the debate.",
+      "مفعول مستقیم"
+    ],
+    [
+      71,
+      "dominant",
+      "adj",
+      "ˈdɒmɪnənt",
+      "غالب یا مسلط",
+      "prevailing",
+      "This is the dominant view.",
+      "dominance اسم"
+    ],
+    [
+      71,
+      "confront",
+      "v",
+      "kənˈfrʌnt",
+      "روبه‌رو شدن یا مقابله کردن",
+      "face",
+      "We must confront the problem.",
+      "be confronted with"
+    ],
+    [
+      71,
+      "repeal",
+      "v",
+      "rɪˈpiːl",
+      "لغو کردن قانون",
+      "revoke",
+      "The council repealed the rule.",
+      "repeal a law"
+    ],
+    [
+      71,
+      "repeal",
+      "n",
+      "rɪˈpiːl",
+      "لغو قانون",
+      "revocation",
+      "They supported the repeal.",
+      "repeal of"
+    ],
+    [
+      71,
+      "verbal",
+      "adj",
+      "ˈvɜːbəl",
+      "کلامی یا شفاهی",
+      "oral",
+      "They reached a verbal agreement.",
+      "verbal می‌تواند مربوط به واژه یا فعل باشد"
+    ],
+    [
+      71,
+      "odd",
+      "adj",
+      "ɒd",
+      "عجیب یا فرد یا تک",
+      "strange",
+      "The result seemed odd.",
+      "odd number؛ even متضاد"
+    ],
+    [
+      71,
+      "torture",
+      "v",
+      "ˈtɔːtʃə",
+      "شکنجه کردن",
+      "torment",
+      "The report condemns those who torture prisoners.",
+      "torture sth/sb"
+    ],
+    [
+      71,
+      "torture",
+      "n",
+      "ˈtɔːtʃə",
+      "شکنجه یا عذاب",
+      "torment",
+      "The treaty prohibits torture.",
+      "غیرشمارا در معنای کلی"
+    ],
+    [
+      71,
+      "industry",
+      "n",
+      "ˈɪndəstri",
+      "صنعت",
+      "sector",
+      "The textile industry employs many people.",
+      "industrial صفت"
+    ]
+  ]
+}
