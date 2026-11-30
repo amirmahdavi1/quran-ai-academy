@@ -7,21 +7,34 @@
 <link rel="stylesheet" href="academy-library.css">
 </head>
 <body>
-<header><div class="wrap"><div class="mast"><div class="brand"><span aria-hidden="true">❖</span> آکادمی علوم قرآنی</div><a href="practice.html">پیشخوان و کارنامه</a></div>
-<h1>کتابخانهٔ درس‌ها</h1><p>منابع آمادگی کارشناسی ارشد علوم قرآن و حدیث</p></div></header>
+<header class="site-header"><div class="wrap mast">
+<a class="brand" href="index.html"><span aria-hidden="true">❖</span> آکادمی علوم قرآنی</a>
+<div class="mast-links"><a href="exam-1405.html">کنکور ۱۴۰۵</a><a href="practice.html">پیشخوان و کارنامه</a></div>
+</div></header>
 <main class="wrap">
-<nav aria-label="انتخاب درس"><a href="#quran" data-subject="quran"><strong>علوم قرآنی</strong><small>۸ منبع</small></a>
+<section class="hero" aria-labelledby="page-title">
+<div class="hero-copy"><p>آمادگی کارشناسی ارشد علوم قرآن و حدیث</p>
+<h1 id="page-title">مطالعه و تمرین</h1>
+<a class="hero-link" href="#subjects">انتخاب درس <span aria-hidden="true">↓</span></a></div>
+<div class="hero-ornament" aria-hidden="true"></div>
+</section>
+<div class="workspace" id="subjects">
+<aside aria-labelledby="subjects-title"><h2 id="subjects-title">درس‌ها</h2>
+<nav aria-label="انتخاب درس"><a href="#quran" aria-current="true" data-subject="quran"><strong>علوم قرآنی</strong><small>۸ منبع</small></a>
 <a href="#tafsir" data-subject="tafsir"><strong>تفسیر</strong><small>۲ منبع</small></a>
 <a href="#arabic" data-subject="arabic"><strong>عربی</strong><small>۷ منبع</small></a>
 <a href="#hadith" data-subject="hadith"><strong>حدیث</strong><small>۶ منبع</small></a>
-<a href="#english" data-subject="english"><strong>انگلیسی</strong><small>۳ منبع</small></a></nav>
-<section id="quran" class="subject"><div class="section-head"><div><h2>علوم قرآنی</h2><p>وحی، نزول و تاریخ قرآن</p></div></div>
+<a href="#english" data-subject="english"><strong>انگلیسی</strong><small>۳ منبع</small></a></nav></aside>
+<div class="workspace-content">
+<section id="quran" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>علوم قرآنی</h2><p>وحی، نزول و تاریخ قرآن</p></div>
 <div class="training-grid" aria-label="تمرین‌های درس">
 <a class="training-card mock" href="practice.html?mode=mock&amp;lesson=quran"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=quran"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card study" href="practice.html?mode=study&amp;lesson=quran"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
 </div>
-<h3 class="book-heading">منابع درس</h3>
+<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
+<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
+<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
 <details><summary><span>البیان، فصل نسخ · سید ابوالقاسم خویی</span><small>۴ بخش</small></summary><ul><li><a href="bayan-naskh.html">مرکز مطالعه و پیشرفت شخصی</a></li>
 <li><a href="bayan-naskh-v440.html#coverage">جدول تطبیقی</a></li>
 <li><a href="bayan-naskh-v440.html#quiz">آزمون جامع</a></li>
@@ -147,13 +160,15 @@
 <li><a href="hojjati-history-hqt-017.html">HQT-017 | تاریخ قرآن حجتی</a></li>
 <li><a href="hojjati-history-hqt-018.html">HQT-018 | تاریخ قرآن حجتی</a></li></ul></details>
 </section>
-<section id="tafsir" class="subject"><div class="section-head"><div><h2>تفسیر</h2><p>مطالعهٔ آیات و دیدگاه مفسران</p></div></div>
+<section id="tafsir" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>تفسیر</h2><p>مطالعهٔ آیات و دیدگاه مفسران</p></div>
 <div class="training-grid" aria-label="تمرین‌های درس">
 <a class="training-card mock" href="practice.html?mode=mock&amp;lesson=tafsir"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=tafsir"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card study" href="practice.html?mode=study&amp;lesson=tafsir"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
 </div>
-<h3 class="book-heading">منابع درس</h3>
+<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
+<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
+<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
 <details><summary><span>المیزان · علامه طباطبایی</span><small>۵۷ بخش</small></summary><ul><li><a href="tafsir-sciences.html#v340">صفحه تخصصی تفسیر و آزمون</a></li>
 <li><a href="tafsir-sciences.html#v341">درس‌نامه و آزمون</a></li>
 <li><a href="tafsir-sciences.html#v342">درس‌نامه و آزمون</a></li>
@@ -307,7 +322,9 @@
 <a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=arabic"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card study" href="practice.html?mode=study&amp;lesson=arabic"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
 </div>
-<h3 class="book-heading">منابع درس</h3>
+<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
+<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
+<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
 <details><summary><span>شرح مبادی العربیة ۳</span><small>۱ بخش</small></summary><ul><li><a href="audit-122-123.html">درس‌نامه و تمرین‌ها</a></li></ul></details>
 <details><summary><span>مبادی العربیة ۴</span><small>۱ بخش</small></summary><ul><li><a href="mabadi4.html">درس‌نامه و تمرین‌ها</a></li></ul></details>
 <details><summary><span>خلاصهٔ صرف</span><small>۶ بخش</small></summary><ul><li><a href="arabic-sarf-001.html">SARF-001 | خلاصه صرف</a></li>
@@ -351,13 +368,15 @@
 <li><a href="arabic-verbs-verb-014.html">VERB-014 | فهرست افعال ۱۳۱–۱۴۰</a></li>
 <li><a href="arabic-verbs-verb-015.html">VERB-015 | فهرست افعال ۱۴۱–۱۵۰</a></li></ul></details>
 </section>
-<section id="hadith" class="subject"><div class="section-head"><div><h2>حدیث</h2><p>درایه، رجال و فهم حدیث</p></div></div>
+<section id="hadith" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>حدیث</h2><p>درایه، رجال و فهم حدیث</p></div>
 <div class="training-grid" aria-label="تمرین‌های درس">
 <a class="training-card mock" href="practice.html?mode=mock&amp;lesson=hadith"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=hadith"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card study" href="practice.html?mode=study&amp;lesson=hadith"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
 </div>
-<h3 class="book-heading">منابع درس</h3>
+<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
+<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
+<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
 <details><summary><span>تلخیص درایة‌الحدیث · شادی نفیسی</span><small>۷ بخش</small></summary><ul><li><a href="hadith-sciences.html#v274">مبانی و اصطلاحات</a></li>
 <li><a href="hadith-sciences.html#v275">حجیت و اقسام خبر</a></li>
 <li><a href="hadith-sciences.html#v276">طرق و اصطلاحات</a></li>
@@ -440,13 +459,15 @@
 <li><a href="hadith-diraya-v389.html">بخش 389 کتاب</a></li>
 <li><a href="hadith-diraya-v390.html">بخش 390 کتاب</a></li></ul></details>
 </section>
-<section id="english" class="subject"><div class="section-head"><div><h2>انگلیسی</h2><p>واژگان و خواندن متون تخصصی</p></div></div>
+<section id="english" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>انگلیسی</h2><p>واژگان و خواندن متون تخصصی</p></div>
 <div class="training-grid" aria-label="تمرین‌های درس">
 <a class="training-card mock" href="practice.html?mode=mock&amp;lesson=english"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=english"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
 <a class="training-card study" href="practice.html?mode=study&amp;lesson=english"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
 </div>
-<h3 class="book-heading">منابع درس</h3>
+<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
+<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
+<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
 <details><summary><span>فن ترجمهٔ انگلیسی</span><small>۱۲ بخش</small></summary><ul><li><a href="english-translation-en001.html">فن ترجمه انگلیسی EN-001</a></li>
 <li><a href="english-translation-en002.html">فن ترجمه انگلیسی EN-002</a></li>
 <li><a href="english-translation-en003.html">فن ترجمه انگلیسی EN-003</a></li>
@@ -500,7 +521,8 @@
 <li><a href="english-vocabulary-voc-en013.html">RMS VOC-EN-013</a></li>
 <li><a href="english-vocabulary-voc-en014.html">RMS VOC-EN-014</a></li></ul></details>
 </section>
-<footer><a href="practice.html">ابزارهای مطالعه و مرور</a><a href="exam-1405.html">آزمون ارشد ۱۴۰۵</a><a href="curriculum-roadmap.html">نقشهٔ منابع</a></footer>
+</div></div>
+<footer><span>آکادمی علوم قرآنی</span><a href="curriculum-roadmap.html">نقشهٔ منابع</a></footer>
 </main>
 <script>
 const subjects = [...document.querySelectorAll('.subject')];
@@ -508,9 +530,26 @@ function selectSubject() {
   const current = subjects.find(section => '#' + section.id === location.hash) || subjects[0];
   for (const section of subjects) section.hidden = section !== current;
   for (const link of document.querySelectorAll('[data-subject]')) {
-    if (link.dataset.subject === current.id) link.setAttribute('aria-current', 'page');
+    if (link.dataset.subject === current.id) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
   }
+}
+function normalizeText(text) {
+  return text.normalize('NFKC').toLowerCase().replace(/[يى]/g, 'ی').replace(/ك/g, 'ک')
+    .replace(/[\u064b-\u065f\u0670]/g, '').replace(/[\s\u200c]+/g, ' ').trim();
+}
+for (const section of subjects) {
+  const search = section.querySelector('.search input');
+  const empty = section.querySelector('.empty');
+  const sources = [...section.querySelectorAll(':scope > details')].map(element => ({
+    element, title: normalizeText(element.querySelector('summary').textContent)
+  }));
+  search.closest('label').hidden = false;
+  search.addEventListener('input', () => {
+    const query = normalizeText(search.value);
+    for (const source of sources) source.element.hidden = !source.title.includes(query);
+    empty.hidden = sources.some(source => !source.element.hidden);
+  });
 }
 selectSubject();
 window.addEventListener('hashchange', selectSubject);
