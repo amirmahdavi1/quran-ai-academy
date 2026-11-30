@@ -1,0 +1,724 @@
+{
+  "data": [
+    [
+      79,
+      "infamy",
+      "n",
+      "ˈɪnfəmi",
+      "بدنامی",
+      "disgrace",
+      "The fraud brought infamy.",
+      "غیرشمارا"
+    ],
+    [
+      79,
+      "ease",
+      "v",
+      "iːz",
+      "آسان یا آرام کردن",
+      "relieve",
+      "The change eased pressure.",
+      "ease pain"
+    ],
+    [
+      79,
+      "ease",
+      "n",
+      "iːz",
+      "آسانی یا آسایش",
+      "comfort",
+      "She reads with ease.",
+      "with ease"
+    ],
+    [
+      79,
+      "zeal",
+      "n",
+      "ziːl",
+      "شور و اشتیاق",
+      "enthusiasm",
+      "He studied with zeal.",
+      "zeal for"
+    ],
+    [
+      79,
+      "zealous",
+      "adj",
+      "ˈzeləs",
+      "مشتاق",
+      "enthusiastic",
+      "She is a zealous learner.",
+      "zealous about"
+    ],
+    [
+      79,
+      "practical",
+      "adj",
+      "ˈpræktɪkəl",
+      "عملی یا کاربردی",
+      "useful",
+      "We need a practical solution.",
+      "practical vs theoretical"
+    ],
+    [
+      79,
+      "impractical",
+      "adj",
+      "ɪmˈpræktɪkəl",
+      "غیرعملی",
+      "unworkable",
+      "The plan is impractical.",
+      "im- نفی"
+    ],
+    [
+      79,
+      "fake",
+      "v",
+      "feɪk",
+      "جعل یا وانمود کردن",
+      "fabricate",
+      "Someone faked the results.",
+      "fake a smile"
+    ],
+    [
+      79,
+      "fake",
+      "n",
+      "feɪk",
+      "چیز تقلبی",
+      "counterfeit",
+      "The painting is a fake.",
+      "شمارا"
+    ],
+    [
+      79,
+      "fake",
+      "adj",
+      "feɪk",
+      "جعلی",
+      "false",
+      "The account used a fake name.",
+      "fake vs genuine"
+    ],
+    [
+      79,
+      "margin",
+      "n",
+      "ˈmɑːdʒɪn",
+      "حاشیه یا اختلاف",
+      "edge",
+      "Write notes in the margin.",
+      "profit margin"
+    ],
+    [
+      79,
+      "marginal",
+      "adj",
+      "ˈmɑːdʒɪnəl",
+      "جزئی یا حاشیه‌ای",
+      "slight",
+      "The improvement was marginal.",
+      "marginal difference"
+    ],
+    [
+      79,
+      "conceal",
+      "v",
+      "kənˈsiːl",
+      "پنهان کردن",
+      "hide",
+      "He concealed the error.",
+      "conceal sth from sb"
+    ],
+    [
+      79,
+      "trait",
+      "n",
+      "treɪt",
+      "ویژگی",
+      "characteristic",
+      "Patience is a useful trait.",
+      "personality trait"
+    ],
+    [
+      79,
+      "waste",
+      "v",
+      "weɪst",
+      "هدر دادن",
+      "squander",
+      "Do not waste time.",
+      "waste time doing"
+    ],
+    [
+      79,
+      "waste",
+      "n",
+      "weɪst",
+      "اتلاف یا ضایعات",
+      "refuse",
+      "The factory reduces waste.",
+      "a waste of time"
+    ],
+    [
+      79,
+      "waste",
+      "adj",
+      "weɪst",
+      "باطله یا ضایعاتی",
+      "discarded",
+      "Recycle waste paper.",
+      "waste material"
+    ],
+    [
+      79,
+      "wasteful",
+      "adj",
+      "ˈweɪstfəl",
+      "اسراف‌آمیز",
+      "extravagant",
+      "The process is wasteful.",
+      "wasteful use"
+    ],
+    [
+      79,
+      "commence",
+      "v",
+      "kəˈmens",
+      "آغاز کردن یا شدن",
+      "begin",
+      "The course commences tomorrow.",
+      "رسمی"
+    ],
+    [
+      79,
+      "simultaneous",
+      "adj",
+      "ˌsɪməlˈteɪniəs",
+      "همزمان",
+      "concurrent",
+      "Two simultaneous events occurred.",
+      "simultaneous with"
+    ],
+    [
+      79,
+      "health care",
+      "n",
+      "ˈhelθ keə",
+      "مراقبت بهداشتی و درمانی",
+      "medical care",
+      "Health care requires resources.",
+      "healthcare املای دیگر"
+    ],
+    [
+      79,
+      "infer",
+      "v",
+      "ɪnˈfɜː",
+      "استنباط کردن",
+      "deduce",
+      "Infer the meaning from context.",
+      "infer from؛ imply دلالت کردن"
+    ],
+    [
+      79,
+      "inference",
+      "n",
+      "ˈɪnfərəns",
+      "استنباط",
+      "deduction",
+      "The inference was reasonable.",
+      "draw an inference"
+    ],
+    [
+      79,
+      "per capita",
+      "adj",
+      "pə ˈkæpɪtə",
+      "سرانه",
+      "per person",
+      "Per-capita income rose.",
+      "پیش از اسم غالباً خط تیره"
+    ],
+    [
+      79,
+      "per capita",
+      "adv",
+      "pə ˈkæpɪtə",
+      "به ازای هر نفر",
+      "per person",
+      "Consumption increased per capita.",
+      "قید مقدار"
+    ],
+    [
+      79,
+      "uncertainty",
+      "n",
+      "ʌnˈsɜːtənti",
+      "عدم قطعیت",
+      "doubt",
+      "There is uncertainty about the result.",
+      "uncertainty about"
+    ],
+    [
+      80,
+      "pacify",
+      "v",
+      "ˈpæsɪfaɪ",
+      "آرام کردن",
+      "soothe",
+      "She pacified the upset child.",
+      "pacify sb"
+    ],
+    [
+      80,
+      "pacific",
+      "adj",
+      "pəˈsɪfɪk",
+      "صلح‌جو یا آرام",
+      "peaceful",
+      "They sought a pacific settlement.",
+      "Pacific نام اقیانوس"
+    ],
+    [
+      80,
+      "revolve",
+      "v",
+      "rɪˈvɒlv",
+      "چرخیدن یا چرخاندن",
+      "rotate",
+      "The wheel revolves slowly.",
+      "revolve around"
+    ],
+    [
+      80,
+      "discard",
+      "v",
+      "dɪˈskɑːd",
+      "دور انداختن",
+      "dispose of",
+      "Discard the damaged sheet.",
+      "discard sth"
+    ],
+    [
+      80,
+      "intact",
+      "adj",
+      "ɪnˈtækt",
+      "سالم و دست‌نخورده",
+      "undamaged",
+      "The archive remained intact.",
+      "remain intact"
+    ],
+    [
+      80,
+      "bestow",
+      "v",
+      "bɪˈstəʊ",
+      "اعطا کردن",
+      "confer",
+      "The academy bestowed an honour on her.",
+      "bestow sth on/upon"
+    ],
+    [
+      80,
+      "extract",
+      "v",
+      "ɪkˈstrækt",
+      "استخراج کردن",
+      "remove",
+      "Extract data from the table.",
+      "تکیه دوم؛ extract from"
+    ],
+    [
+      80,
+      "extract",
+      "n",
+      "ˈekstrækt",
+      "گزیده یا عصاره",
+      "excerpt",
+      "Read a short extract.",
+      "تکیه اول"
+    ],
+    [
+      80,
+      "extraction",
+      "n",
+      "ɪkˈstrækʃən",
+      "استخراج",
+      "removal",
+      "The extraction took hours.",
+      "extraction of"
+    ],
+    [
+      80,
+      "prior",
+      "adj",
+      "ˈpraɪə",
+      "قبلی",
+      "previous",
+      "No prior knowledge is needed.",
+      "prior to قبل از"
+    ],
+    [
+      80,
+      "prior",
+      "n",
+      "ˈpraɪə",
+      "رئیس صومعه",
+      "monastic superior",
+      "The prior welcomed visitors.",
+      "معنای خاص مذهبی"
+    ],
+    [
+      80,
+      "circumvent",
+      "v",
+      "ˌsɜːkəmˈvent",
+      "دور زدن یا اجتناب از مانع",
+      "bypass",
+      "They circumvented the obstacle.",
+      "circumvent a restriction"
+    ],
+    [
+      80,
+      "reckon",
+      "v",
+      "ˈrekən",
+      "گمان یا حساب کردن",
+      "suppose",
+      "I reckon it will rain.",
+      "غیررسمی؛ reckon that"
+    ],
+    [
+      80,
+      "appeal",
+      "v",
+      "əˈpiːl",
+      "درخواست کردن یا جذاب بودن",
+      "attract",
+      "The idea appeals to readers.",
+      "appeal to sb for sth"
+    ],
+    [
+      80,
+      "appeal",
+      "n",
+      "əˈpiːl",
+      "درخواست یا جذابیت",
+      "plea",
+      "They issued an appeal for help.",
+      "appeal for"
+    ],
+    [
+      80,
+      "appealing",
+      "adj",
+      "əˈpiːlɪŋ",
+      "جذاب یا ملتمسانه",
+      "attractive",
+      "The design is appealing.",
+      "appealing to"
+    ],
+    [
+      80,
+      "deal",
+      "v",
+      "diːl",
+      "معامله یا رسیدگی کردن",
+      "handle",
+      "We deal with complaints.",
+      "deal–dealt–dealt"
+    ],
+    [
+      80,
+      "deal",
+      "n",
+      "diːl",
+      "معامله یا مقدار",
+      "agreement",
+      "They made a deal.",
+      "a great deal of"
+    ],
+    [
+      80,
+      "volatile",
+      "adj",
+      "ˈvɒlətaɪl",
+      "بی‌ثبات یا فرار",
+      "unstable",
+      "Prices remain volatile.",
+      "volatile market"
+    ],
+    [
+      80,
+      "mature",
+      "v",
+      "məˈtʃʊə",
+      "بالغ یا رسیده شدن",
+      "ripen",
+      "The fruit matures in summer.",
+      "mature into"
+    ],
+    [
+      80,
+      "mature",
+      "adj",
+      "məˈtʃʊə",
+      "بالغ یا رسیده",
+      "adult",
+      "She made a mature decision.",
+      "mature for one's age"
+    ],
+    [
+      80,
+      "status",
+      "n",
+      "ˈsteɪtəs",
+      "وضعیت یا جایگاه",
+      "standing",
+      "Check the status of the request.",
+      "legal status"
+    ],
+    [
+      81,
+      "ancestor",
+      "n",
+      "ˈænsestə",
+      "نیا یا جد",
+      "forebear",
+      "Her ancestors lived here.",
+      "متضاد descendant"
+    ],
+    [
+      81,
+      "ancestral",
+      "adj",
+      "ænˈsestrəl",
+      "اجدادی",
+      "inherited",
+      "They visited their ancestral home.",
+      "ancestor اسم"
+    ],
+    [
+      81,
+      "snore",
+      "v",
+      "snɔː",
+      "خروپف کردن",
+      "breathe noisily in sleep",
+      "He snored loudly.",
+      "snore فعل لازم"
+    ],
+    [
+      81,
+      "snore",
+      "n",
+      "snɔː",
+      "صدای خروپف",
+      "noisy breath",
+      "A loud snore woke me.",
+      "a snore"
+    ],
+    [
+      81,
+      "rely",
+      "v",
+      "rɪˈlaɪ",
+      "تکیه کردن",
+      "depend",
+      "We rely on evidence.",
+      "rely on"
+    ],
+    [
+      81,
+      "reliance",
+      "n",
+      "rɪˈlaɪəns",
+      "اتکا یا وابستگی",
+      "dependence",
+      "Reduce reliance on one source.",
+      "reliance on"
+    ],
+    [
+      81,
+      "hire",
+      "v",
+      "ˈhaɪə",
+      "استخدام یا اجاره کردن",
+      "employ",
+      "They hired a tutor.",
+      "hire a car بریتانیایی"
+    ],
+    [
+      81,
+      "hire",
+      "n",
+      "ˈhaɪə",
+      "اجاره",
+      "rental",
+      "The bicycle is for hire.",
+      "for hire"
+    ],
+    [
+      81,
+      "barrier",
+      "n",
+      "ˈbæriə",
+      "مانع",
+      "obstacle",
+      "Cost is a barrier to access.",
+      "barrier to"
+    ],
+    [
+      81,
+      "distress",
+      "v",
+      "dɪˈstres",
+      "پریشان کردن",
+      "upset",
+      "The news distressed her.",
+      "distressed صفت"
+    ],
+    [
+      81,
+      "distress",
+      "n",
+      "dɪˈstres",
+      "پریشانی",
+      "anguish",
+      "She was in distress.",
+      "in distress"
+    ],
+    [
+      81,
+      "transient",
+      "adj",
+      "ˈtrænziənt",
+      "گذرا",
+      "temporary",
+      "The effect is transient.",
+      "متضاد lasting"
+    ],
+    [
+      81,
+      "transient",
+      "n",
+      "ˈtrænziənt",
+      "فرد گذری یا موقت",
+      "temporary resident",
+      "The shelter serves transients.",
+      "لزوماً بی‌خانمان نیست"
+    ],
+    [
+      81,
+      "surmise",
+      "v",
+      "səˈmaɪz",
+      "حدس زدن",
+      "conjecture",
+      "I surmised that he was busy.",
+      "surmise that"
+    ],
+    [
+      81,
+      "surmise",
+      "n",
+      "səˈmaɪz",
+      "حدس",
+      "conjecture",
+      "The evidence confirmed her surmise.",
+      "a surmise"
+    ],
+    [
+      81,
+      "obligatory",
+      "adj",
+      "əˈblɪɡətəri",
+      "الزامی",
+      "mandatory",
+      "Attendance is obligatory.",
+      "obligatory for"
+    ],
+    [
+      81,
+      "allot",
+      "v",
+      "əˈlɒt",
+      "تخصیص دادن",
+      "allocate",
+      "Allot time to revision.",
+      "allot sth to sb؛ allotted"
+    ],
+    [
+      81,
+      "dormant",
+      "adj",
+      "ˈdɔːmənt",
+      "غیرفعال یا خفته",
+      "inactive",
+      "The seeds remain dormant.",
+      "dormant account"
+    ],
+    [
+      81,
+      "perfume",
+      "v",
+      "pəˈfjuːm",
+      "معطر کردن",
+      "scent",
+      "Flowers perfumed the room.",
+      "تکیه دوم"
+    ],
+    [
+      81,
+      "perfume",
+      "n",
+      "ˈpɜːfjuːm",
+      "عطر یا رایحه",
+      "fragrance",
+      "The perfume was delicate.",
+      "تکیه اول"
+    ],
+    [
+      81,
+      "verdict",
+      "n",
+      "ˈvɜːdɪkt",
+      "رأی یا نظر نهایی",
+      "judgement",
+      "The jury reached a verdict.",
+      "reach a verdict"
+    ],
+    [
+      81,
+      "murder",
+      "v",
+      "ˈmɜːdə",
+      "به قتل رساندن",
+      "kill unlawfully",
+      "The novel describes a plan to murder a king.",
+      "معنای حقوقی متمایز از kill"
+    ],
+    [
+      81,
+      "murder",
+      "n",
+      "ˈmɜːdə",
+      "قتل عمد",
+      "unlawful killing",
+      "The detective investigated a murder.",
+      "commit murder"
+    ],
+    [
+      81,
+      "murderer",
+      "n",
+      "ˈmɜːdərə",
+      "قاتل",
+      "killer",
+      "The story follows a convicted murderer.",
+      "murder اسم و فعل"
+    ]
+  ]
+}
