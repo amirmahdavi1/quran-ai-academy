@@ -1,0 +1,607 @@
+{
+  "data": [
+    [
+      42,
+      "laboratory",
+      "n",
+      "ləˈbɒrətri",
+      "آزمایشگاه",
+      "lab",
+      "The samples are in the laboratory.",
+      "lab کوتاه‌شده"
+    ],
+    [
+      42,
+      "secret",
+      "n",
+      "ˈsiːkrət",
+      "راز",
+      "confidential matter",
+      "Can you keep a secret?",
+      "keep a secret"
+    ],
+    [
+      42,
+      "secret",
+      "adj",
+      "ˈsiːkrət",
+      "پنهانی یا محرمانه",
+      "hidden",
+      "They held a secret meeting.",
+      "keep sth secret from sb"
+    ],
+    [
+      42,
+      "publish",
+      "v",
+      "ˈpʌblɪʃ",
+      "منتشر کردن",
+      "issue",
+      "The journal publishes research.",
+      "be published in"
+    ],
+    [
+      42,
+      "publication",
+      "n",
+      "ˌpʌblɪˈkeɪʃən",
+      "انتشار یا نشریه",
+      "issue",
+      "The publication appears monthly.",
+      "publication of"
+    ],
+    [
+      42,
+      "direct",
+      "v",
+      "dəˈrekt",
+      "هدایت یا کارگردانی کردن",
+      "guide",
+      "She directed our efforts towards research.",
+      "direct sth towards"
+    ],
+    [
+      42,
+      "direct",
+      "adj",
+      "dəˈrekt",
+      "مستقیم",
+      "straight",
+      "We have a direct connection.",
+      "direct contact"
+    ],
+    [
+      42,
+      "direct",
+      "adv",
+      "dəˈrekt",
+      "مستقیماً",
+      "directly",
+      "We flew direct to Rome.",
+      "directly کاربرد گسترده‌تر"
+    ],
+    [
+      42,
+      "direction",
+      "n",
+      "dəˈrekʃən",
+      "جهت یا مسیر",
+      "course",
+      "Walk in this direction.",
+      "directions دستور راهنما"
+    ],
+    [
+      42,
+      "behind",
+      "prep",
+      "bɪˈhaɪnd",
+      "پشت سر",
+      "at the back of",
+      "The garden is behind the house.",
+      "behind schedule عقب از برنامه"
+    ],
+    [
+      42,
+      "ashamed",
+      "adj",
+      "əˈʃeɪmd",
+      "شرمنده",
+      "embarrassed",
+      "He was ashamed of his behaviour.",
+      "ashamed of"
+    ],
+    [
+      42,
+      "unacceptable",
+      "adj",
+      "ˌʌnəkˈseptəbəl",
+      "غیرقابل قبول",
+      "intolerable",
+      "The delay is unacceptable.",
+      "un- نفی"
+    ],
+    [
+      42,
+      "main",
+      "adj",
+      "meɪn",
+      "اصلی یا عمده",
+      "principal",
+      "Identify the main idea.",
+      "mainly قید"
+    ],
+    [
+      42,
+      "hope",
+      "v",
+      "həʊp",
+      "امیدوار بودن",
+      "wish",
+      "I hope to finish soon.",
+      "hope to/that"
+    ],
+    [
+      42,
+      "hope",
+      "n",
+      "həʊp",
+      "امید",
+      "optimism",
+      "There is still hope.",
+      "hope for"
+    ],
+    [
+      42,
+      "design",
+      "v",
+      "dɪˈzaɪn",
+      "طراحی کردن",
+      "plan",
+      "They designed a new course.",
+      "designed for"
+    ],
+    [
+      42,
+      "design",
+      "n",
+      "dɪˈzaɪn",
+      "طرح یا طراحی",
+      "layout",
+      "The design is simple.",
+      "by design عمدی"
+    ],
+    [
+      42,
+      "public",
+      "adj",
+      "ˈpʌblɪk",
+      "عمومی",
+      "open",
+      "This is a public library.",
+      "public vs private"
+    ],
+    [
+      42,
+      "public",
+      "n",
+      "ˈpʌblɪk",
+      "عموم مردم",
+      "people",
+      "The museum is open to the public.",
+      "the public؛ in public"
+    ],
+    [
+      43,
+      "belong",
+      "v",
+      "bɪˈlɒŋ",
+      "تعلق داشتن",
+      "be owned by",
+      "This book belongs to me.",
+      "belong to؛ معمولاً استمراری نیست"
+    ],
+    [
+      43,
+      "belonging",
+      "n",
+      "bɪˈlɒŋɪŋ",
+      "احساس تعلق",
+      "affiliation",
+      "A sense of belonging matters.",
+      "belongings وسایل شخصی"
+    ],
+    [
+      43,
+      "giant",
+      "n",
+      "ˈdʒaɪənt",
+      "غول یا فرد برجسته",
+      "colossus",
+      "The company is an industry giant.",
+      "giant of"
+    ],
+    [
+      43,
+      "giant",
+      "adj",
+      "ˈdʒaɪənt",
+      "غول‌پیکر",
+      "huge",
+      "We saw a giant tree.",
+      "giant size"
+    ],
+    [
+      43,
+      "designer",
+      "n",
+      "dɪˈzaɪnə",
+      "طراح",
+      "creator",
+      "The designer revised the layout.",
+      "design فعل"
+    ],
+    [
+      43,
+      "task",
+      "n",
+      "tɑːsk",
+      "وظیفه یا کار",
+      "assignment",
+      "Complete the first task.",
+      "task of doing"
+    ],
+    [
+      43,
+      "perform",
+      "v",
+      "pəˈfɔːm",
+      "اجرا یا انجام دادن",
+      "carry out",
+      "The team performed well.",
+      "perform a task"
+    ],
+    [
+      43,
+      "performance",
+      "n",
+      "pəˈfɔːməns",
+      "اجرا یا عملکرد",
+      "achievement",
+      "Her performance improved.",
+      "performance in"
+    ],
+    [
+      43,
+      "tower",
+      "n",
+      "ˈtaʊə",
+      "برج",
+      "tall structure",
+      "The tower overlooks the town.",
+      "tower over فعل"
+    ],
+    [
+      43,
+      "exact",
+      "adj",
+      "ɪɡˈzækt",
+      "دقیق",
+      "precise",
+      "Give the exact date.",
+      "exactly قید"
+    ],
+    [
+      43,
+      "exactly",
+      "adv",
+      "ɪɡˈzæktli",
+      "دقیقاً",
+      "precisely",
+      "Tell me exactly what happened.",
+      "تأکید بر دقت"
+    ],
+    [
+      43,
+      "drug",
+      "v",
+      "drʌɡ",
+      "دارو دادن یا با دارو بی‌حال کردن",
+      "sedate",
+      "The animal was drugged before treatment.",
+      "معنا وابسته به بافت و نه همیشه درمان"
+    ],
+    [
+      43,
+      "drug",
+      "n",
+      "drʌɡ",
+      "دارو یا ماده مخدر",
+      "medication",
+      "The drug requires a prescription.",
+      "drug addiction معنای دیگر"
+    ],
+    [
+      43,
+      "absolute",
+      "adj",
+      "ˈæbsəluːt",
+      "مطلق یا کامل",
+      "complete",
+      "We need absolute certainty.",
+      "absolute proof"
+    ],
+    [
+      43,
+      "absolute",
+      "n",
+      "ˈæbsəluːt",
+      "امر مطلق",
+      "absolute principle",
+      "The philosopher questioned moral absolutes.",
+      "اسم شمارا در این کاربرد"
+    ],
+    [
+      43,
+      "absolutely",
+      "adv",
+      "ˈæbsəluːtli",
+      "کاملاً",
+      "completely",
+      "I am absolutely certain.",
+      "تشدید صفت"
+    ],
+    [
+      43,
+      "policy",
+      "n",
+      "ˈpɒləsi",
+      "خط‌مشی یا بیمه‌نامه",
+      "guideline",
+      "The school adopted a new policy.",
+      "insurance policy"
+    ],
+    [
+      43,
+      "opinion",
+      "n",
+      "əˈpɪnjən",
+      "نظر",
+      "view",
+      "In my opinion the text is clear.",
+      "opinion of/about"
+    ],
+    [
+      43,
+      "furniture",
+      "n",
+      "ˈfɜːnɪtʃə",
+      "اثاثیه یا مبلمان",
+      "furnishings",
+      "We bought some furniture.",
+      "غیرقابل شمارش؛ a piece of furniture"
+    ],
+    [
+      44,
+      "space",
+      "v",
+      "speɪs",
+      "فاصله دادن",
+      "separate",
+      "Space the exercises evenly.",
+      "space out"
+    ],
+    [
+      44,
+      "space",
+      "n",
+      "speɪs",
+      "فضا یا فاصله",
+      "room",
+      "There is enough space.",
+      "outer space؛ a space"
+    ],
+    [
+      44,
+      "spacecraft",
+      "n",
+      "ˈspeɪskrɑːft",
+      "فضاپیما",
+      "space vehicle",
+      "The spacecraft sent a signal.",
+      "مفرد و جمع هم‌شکل"
+    ],
+    [
+      44,
+      "circle",
+      "v",
+      "ˈsɜːkəl",
+      "دایره کشیدن یا دور زدن",
+      "encircle",
+      "Circle the correct answer.",
+      "circle around"
+    ],
+    [
+      44,
+      "circle",
+      "n",
+      "ˈsɜːkəl",
+      "دایره یا حلقه",
+      "ring",
+      "Draw a circle.",
+      "circle of friends"
+    ],
+    [
+      44,
+      "happiness",
+      "n",
+      "ˈhæpinəs",
+      "خوشبختی یا شادی",
+      "joy",
+      "Happiness matters.",
+      "happy صفت؛ y به i"
+    ],
+    [
+      44,
+      "happy",
+      "adj",
+      "ˈhæpi",
+      "خوشحال",
+      "pleased",
+      "She is happy with the result.",
+      "happy with/about"
+    ],
+    [
+      44,
+      "pilot",
+      "n",
+      "ˈpaɪlət",
+      "خلبان یا راهنمای کشتی",
+      "aviator",
+      "The pilot landed safely.",
+      "pilot study مطالعه مقدماتی"
+    ],
+    [
+      44,
+      "surprise",
+      "v",
+      "səˈpraɪz",
+      "غافلگیر کردن",
+      "astonish",
+      "The result surprised me.",
+      "surprise someone"
+    ],
+    [
+      44,
+      "surprise",
+      "n",
+      "səˈpraɪz",
+      "شگفتی یا غافلگیری",
+      "astonishment",
+      "It was a surprise.",
+      "in surprise"
+    ],
+    [
+      44,
+      "surprising",
+      "adj",
+      "səˈpraɪzɪŋ",
+      "شگفت‌آور",
+      "unexpected",
+      "The finding was surprising.",
+      "عامل تعجب"
+    ],
+    [
+      44,
+      "surprised",
+      "adj",
+      "səˈpraɪzd",
+      "متعجب",
+      "astonished",
+      "We were surprised by the news.",
+      "surprised at/by"
+    ],
+    [
+      44,
+      "department",
+      "n",
+      "dɪˈpɑːtmənt",
+      "بخش یا گروه",
+      "division",
+      "She works in the history department.",
+      "department of"
+    ],
+    [
+      44,
+      "human",
+      "n",
+      "ˈhjuːmən",
+      "انسان",
+      "person",
+      "Humans need water.",
+      "human being"
+    ],
+    [
+      44,
+      "human",
+      "adj",
+      "ˈhjuːmən",
+      "انسانی",
+      "human-related",
+      "The error was human.",
+      "human error"
+    ],
+    [
+      44,
+      "succeed",
+      "v",
+      "səkˈsiːd",
+      "موفق شدن یا جانشین شدن",
+      "achieve success",
+      "She succeeded in passing.",
+      "succeed in doing؛ succeed sb جانشینی"
+    ],
+    [
+      44,
+      "success",
+      "n",
+      "səkˈses",
+      "موفقیت",
+      "achievement",
+      "The project was a success.",
+      "without success"
+    ],
+    [
+      44,
+      "successful",
+      "adj",
+      "səkˈsesfəl",
+      "موفق",
+      "effective",
+      "The trial was successful.",
+      "successfully قید"
+    ],
+    [
+      44,
+      "furthermore",
+      "adv",
+      "ˌfɜːðəˈmɔː",
+      "علاوه بر این",
+      "moreover",
+      "Furthermore, the method is simple.",
+      "رابط افزایشی"
+    ],
+    [
+      44,
+      "instead",
+      "adv",
+      "ɪnˈsted",
+      "در عوض",
+      "alternatively",
+      "We stayed home instead.",
+      "instead of + اسم/ing"
+    ]
+  ],
+  "grammar": [
+    [
+      "like + ing و ago",
+      "like doing برای علاقه به فعالیت؛ like to do نیز ممکن است، به‌ویژه عادت یا انتخاب. ago بعد از مدت و معمولاً با گذشته ساده: I met her two years ago. before نسبت به زمان مرجع دیگر.",
+      "I met him three years ___.",
+      "ago",
+      "since|for|yet"
+    ],
+    [
+      "آینده با will",
+      "پیش‌بینی، پیشنهاد کمک، قول و تصمیم لحظه‌ای؛ will + فعل پایه. برای تصمیم قبلی going to یا ساخت‌های دیگر نیز ممکن است؛ قواعد کاربرد مطلق نیستند.",
+      "The phone is ringing. I ___ answer it.",
+      "will",
+      "am|have|did"
+    ],
+    [
+      "آینده با going to",
+      "be going to + فعل پایه؛ قصد قبلی و پیش‌بینی بر اساس نشانه فعلی. برای برنامه قطعی حال استمراری نیز ممکن است.",
+      "Look at those dark clouds. It is going to ___.",
+      "rain",
+      "rains|raining|rained"
+    ]
+  ]
+}
