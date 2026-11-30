@@ -1,0 +1,794 @@
+{
+  "data": [
+    [
+      114,
+      "rigid",
+      "adj",
+      "ˈrɪdʒɪd",
+      "سفت یا انعطاف‌ناپذیر",
+      "inflexible",
+      "The rules are too rigid.",
+      "rigidity"
+    ],
+    [
+      114,
+      "envy",
+      "v",
+      "ˈenvi",
+      "حسادت یا غبطه خوردن",
+      "be jealous of",
+      "I envy her patience.",
+      "envy sb sth"
+    ],
+    [
+      114,
+      "envy",
+      "n",
+      "ˈenvi",
+      "حسادت یا غبطه",
+      "jealousy",
+      "He watched with envy.",
+      "envy of"
+    ],
+    [
+      114,
+      "envious",
+      "adj",
+      "ˈenviəs",
+      "حسود",
+      "jealous",
+      "She was envious of his success.",
+      "envious of"
+    ],
+    [
+      114,
+      "necklace",
+      "n",
+      "ˈnekləs",
+      "گردنبند",
+      "neck ornament",
+      "She wore a necklace.",
+      "a pearl necklace"
+    ],
+    [
+      114,
+      "boss",
+      "v",
+      "bɒs",
+      "دستور دادن یا ریاست کردن",
+      "order around",
+      "He bosses people around.",
+      "boss sb around"
+    ],
+    [
+      114,
+      "boss",
+      "n",
+      "bɒs",
+      "رئیس",
+      "supervisor",
+      "Ask your boss for permission.",
+      "شمارا"
+    ],
+    [
+      114,
+      "boss",
+      "adj",
+      "bɒs",
+      "عالی یا جذاب",
+      "excellent",
+      "That is a boss jacket.",
+      "عامیانه و کم‌رواج"
+    ],
+    [
+      114,
+      "establish",
+      "v",
+      "ɪˈstæblɪʃ",
+      "تأسیس یا اثبات کردن",
+      "found",
+      "They established a library.",
+      "establish that"
+    ],
+    [
+      114,
+      "share",
+      "v",
+      "ʃeə",
+      "به اشتراک گذاشتن یا تقسیم کردن",
+      "divide",
+      "Share the notes with me.",
+      "share with"
+    ],
+    [
+      114,
+      "share",
+      "n",
+      "ʃeə",
+      "سهم",
+      "portion",
+      "She did her share of the work.",
+      "share of"
+    ],
+    [
+      114,
+      "ingredients",
+      "n",
+      "ɪnˈɡriːdiənts",
+      "مواد تشکیل‌دهنده",
+      "components",
+      "Check the ingredients.",
+      "مفرد ingredient"
+    ],
+    [
+      114,
+      "due to",
+      "prep",
+      "djuː tuː",
+      "به علت",
+      "because of",
+      "The event was delayed due to rain.",
+      "پس از آن گروه اسمی"
+    ],
+    [
+      114,
+      "address",
+      "v",
+      "əˈdres",
+      "خطاب کردن یا رسیدگی کردن",
+      "deal with",
+      "The essay addresses the problem.",
+      "address sth to sb"
+    ],
+    [
+      114,
+      "address",
+      "n",
+      "əˈdres",
+      "نشانی یا سخنرانی",
+      "location details",
+      "Write your address here.",
+      "an address to an audience"
+    ],
+    [
+      114,
+      "create",
+      "v",
+      "kriˈeɪt",
+      "ایجاد کردن",
+      "produce",
+      "Create a new document.",
+      "creation"
+    ],
+    [
+      114,
+      "creature",
+      "n",
+      "ˈkriːtʃə",
+      "موجود یا مخلوق",
+      "living being",
+      "Small creatures live in the pond.",
+      "creature با creation فرق دارد"
+    ],
+    [
+      114,
+      "energetic",
+      "adj",
+      "ˌenəˈdʒetɪk",
+      "پرانرژی",
+      "active",
+      "He is an energetic learner.",
+      "energy اسم"
+    ],
+    [
+      114,
+      "regulation",
+      "n",
+      "ˌreɡjəˈleɪʃən",
+      "مقرره یا تنظیم",
+      "rule",
+      "Read the safety regulations.",
+      "comply with regulations"
+    ],
+    [
+      114,
+      "regulation",
+      "adj",
+      "ˌreɡjəˈleɪʃən",
+      "مقرر یا مطابق مقررات",
+      "standard",
+      "They wore regulation uniforms.",
+      "پیش از اسم"
+    ],
+    [
+      114,
+      "elephant",
+      "n",
+      "ˈelɪfənt",
+      "فیل",
+      "large mammal",
+      "An elephant has a trunk.",
+      "plural elephants"
+    ],
+    [
+      114,
+      "occupy",
+      "v",
+      "ˈɒkjəpaɪ",
+      "اشغال یا مشغول کردن",
+      "take up",
+      "Books occupy the shelf.",
+      "occupy time"
+    ],
+    [
+      114,
+      "occupation",
+      "n",
+      "ˌɒkjəˈpeɪʃən",
+      "شغل یا اشغال",
+      "profession",
+      "State your occupation.",
+      "occupational"
+    ],
+    [
+      114,
+      "India",
+      "proper n",
+      "ˈɪndiə",
+      "هند",
+      "country in South Asia",
+      "She travelled to India.",
+      "اسم خاص بدون the"
+    ],
+    [
+      114,
+      "Indian",
+      "adj",
+      "ˈɪndiən",
+      "هندی",
+      "relating to India",
+      "We tried Indian food.",
+      "حرف اول بزرگ"
+    ],
+    [
+      114,
+      "Indian",
+      "n",
+      "ˈɪndiən",
+      "فرد هندی",
+      "person from India",
+      "An Indian joined the team.",
+      "اسم شخص؛ جمع Indians"
+    ],
+    [
+      114,
+      "absent",
+      "adj",
+      "ˈæbsənt",
+      "غایب",
+      "not present",
+      "He was absent from class.",
+      "absent from"
+    ],
+    [
+      115,
+      "mug",
+      "v",
+      "mʌɡ",
+      "زورگیری کردن یا ادا درآوردن",
+      "rob in public",
+      "The novel describes a man who mugs a passer-by.",
+      "mug for the camera ادا"
+    ],
+    [
+      115,
+      "mug",
+      "n",
+      "mʌɡ",
+      "لیوان دسته‌دار",
+      "cup",
+      "She filled her mug with tea.",
+      "a mug of"
+    ],
+    [
+      115,
+      "decade",
+      "n",
+      "ˈdekeɪd",
+      "دهه",
+      "ten-year period",
+      "The library opened a decade ago.",
+      "over the past decade"
+    ],
+    [
+      115,
+      "iron",
+      "v",
+      "ˈaɪən",
+      "اتو کردن",
+      "press",
+      "Iron the shirt carefully.",
+      "iron out حل کردن اختلاف"
+    ],
+    [
+      115,
+      "iron",
+      "n",
+      "ˈaɪən",
+      "آهن یا اتو",
+      "metal",
+      "Iron is a common metal.",
+      "an iron اتو"
+    ],
+    [
+      115,
+      "iron",
+      "adj",
+      "ˈaɪən",
+      "آهنین یا محکم",
+      "firm",
+      "She has an iron will.",
+      "پیش از اسم"
+    ],
+    [
+      115,
+      "zenith",
+      "n",
+      "ˈzenɪθ",
+      "اوج",
+      "apex",
+      "Her career reached its zenith.",
+      "nadir نقطه مقابل"
+    ],
+    [
+      115,
+      "wheel",
+      "v",
+      "wiːl",
+      "چرخاندن یا هل دادن",
+      "roll",
+      "He wheeled the bicycle inside.",
+      "wheel around"
+    ],
+    [
+      115,
+      "wheel",
+      "n",
+      "wiːl",
+      "چرخ یا فرمان",
+      "circular component",
+      "The wheel needs repair.",
+      "behind the wheel"
+    ],
+    [
+      115,
+      "unwise",
+      "adj",
+      "ʌnˈwaɪz",
+      "غیرعاقلانه",
+      "imprudent",
+      "It was an unwise choice.",
+      "wise متضاد"
+    ],
+    [
+      115,
+      "biology",
+      "n",
+      "baɪˈɒlədʒi",
+      "زیست‌شناسی",
+      "study of life",
+      "She studies biology.",
+      "biologist"
+    ],
+    [
+      115,
+      "biological",
+      "adj",
+      "ˌbaɪəˈlɒdʒɪkəl",
+      "زیستی",
+      "related to biology",
+      "The study examines biological processes.",
+      "biological parent"
+    ],
+    [
+      115,
+      "ladder",
+      "n",
+      "ˈlædə",
+      "نردبان",
+      "climbing frame",
+      "He climbed the ladder.",
+      "career ladder استعاری"
+    ],
+    [
+      115,
+      "facet",
+      "n",
+      "ˈfæsɪt",
+      "جنبه",
+      "aspect",
+      "Consider every facet of the issue.",
+      "facet of"
+    ],
+    [
+      115,
+      "whisper",
+      "v",
+      "ˈwɪspə",
+      "نجوا کردن",
+      "murmur",
+      "She whispered a word.",
+      "whisper to"
+    ],
+    [
+      115,
+      "whisper",
+      "n",
+      "ˈwɪspə",
+      "نجوا یا شایعه",
+      "murmur",
+      "He spoke in a whisper.",
+      "in a whisper"
+    ],
+    [
+      115,
+      "cage",
+      "v",
+      "keɪdʒ",
+      "در قفس گذاشتن",
+      "confine",
+      "The birds were caged temporarily.",
+      "cage sb/sth"
+    ],
+    [
+      115,
+      "cage",
+      "n",
+      "keɪdʒ",
+      "قفس",
+      "enclosure",
+      "The cage was empty.",
+      "in a cage"
+    ],
+    [
+      115,
+      "badge",
+      "n",
+      "bædʒ",
+      "نشان",
+      "emblem",
+      "Wear your name badge.",
+      "badge of honour"
+    ],
+    [
+      115,
+      "appease",
+      "v",
+      "əˈpiːz",
+      "آرام یا راضی کردن",
+      "pacify",
+      "The statement was intended to appease critics.",
+      "گاه بار منفی امتیاز دادن"
+    ],
+    [
+      115,
+      "appeasement",
+      "n",
+      "əˈpiːzmənt",
+      "دلجویی یا سیاست سازش",
+      "pacification",
+      "The essay discusses appeasement.",
+      "appeasement of"
+    ],
+    [
+      115,
+      "manner",
+      "n",
+      "ˈmænə",
+      "روش یا رفتار",
+      "way",
+      "She spoke in a calm manner.",
+      "manners آداب"
+    ],
+    [
+      115,
+      "dismiss",
+      "v",
+      "dɪsˈmɪs",
+      "رد کردن یا برکنار کردن",
+      "reject",
+      "The editor dismissed the objection.",
+      "dismiss sb from"
+    ],
+    [
+      115,
+      "dismissal",
+      "n",
+      "dɪsˈmɪsəl",
+      "برکناری یا رد",
+      "removal",
+      "The decision led to his dismissal.",
+      "dismissal of"
+    ],
+    [
+      115,
+      "scar",
+      "n",
+      "skɑː",
+      "جای زخم",
+      "mark",
+      "The cut left a scar.",
+      "scar from"
+    ],
+    [
+      115,
+      "candy",
+      "n",
+      "ˈkændi",
+      "آبنبات یا شیرینی",
+      "sweets",
+      "The shop sells candy.",
+      "آمریکایی"
+    ],
+    [
+      115,
+      "instant",
+      "adj",
+      "ˈɪnstənt",
+      "فوری",
+      "immediate",
+      "The message received an instant reply.",
+      "instantaneously"
+    ],
+    [
+      115,
+      "secretary",
+      "n",
+      "ˈsekrətəri",
+      "منشی یا دبیر",
+      "administrator",
+      "The secretary arranged a meeting.",
+      "secretary of"
+    ],
+    [
+      116,
+      "cooperate",
+      "v",
+      "kəʊˈɒpəreɪt",
+      "همکاری کردن",
+      "collaborate",
+      "The teams cooperate on research.",
+      "cooperate with"
+    ],
+    [
+      116,
+      "cooperation",
+      "n",
+      "kəʊˌɒpəˈreɪʃən",
+      "همکاری",
+      "collaboration",
+      "The task requires cooperation.",
+      "cooperation between"
+    ],
+    [
+      116,
+      "cooperative",
+      "adj",
+      "kəʊˈɒpərətɪv",
+      "همکار یا تعاونی",
+      "helpful",
+      "The students were cooperative.",
+      "co-operative املای دیگر"
+    ],
+    [
+      116,
+      "linger",
+      "v",
+      "ˈlɪŋɡə",
+      "ماندن بیش از انتظار",
+      "remain",
+      "The scent lingered in the room.",
+      "linger on"
+    ],
+    [
+      116,
+      "matter",
+      "v",
+      "ˈmætə",
+      "اهمیت داشتن",
+      "be important",
+      "Accuracy matters.",
+      "matter to"
+    ],
+    [
+      116,
+      "matter",
+      "n",
+      "ˈmætə",
+      "موضوع یا ماده",
+      "issue",
+      "We discussed the matter.",
+      "matter of"
+    ],
+    [
+      116,
+      "crucial",
+      "adj",
+      "ˈkruːʃəl",
+      "حیاتی",
+      "critical",
+      "Evidence is crucial to the argument.",
+      "crucial to/for"
+    ],
+    [
+      116,
+      "attain",
+      "v",
+      "əˈteɪn",
+      "دست یافتن",
+      "achieve",
+      "She attained her goal.",
+      "attain sth"
+    ],
+    [
+      116,
+      "attainable",
+      "adj",
+      "əˈteɪnəbəl",
+      "دست‌یافتنی",
+      "achievable",
+      "Set an attainable target.",
+      "unattainable"
+    ],
+    [
+      116,
+      "pupil",
+      "n",
+      "ˈpjuːpəl",
+      "شاگرد یا مردمک",
+      "student",
+      "Each pupil received a book.",
+      "pupil of the eye"
+    ],
+    [
+      116,
+      "stare",
+      "v",
+      "steə",
+      "خیره شدن",
+      "gaze",
+      "Do not stare at strangers.",
+      "stare at"
+    ],
+    [
+      116,
+      "stare",
+      "n",
+      "steə",
+      "نگاه خیره",
+      "fixed gaze",
+      "He gave her a puzzled stare.",
+      "a blank stare"
+    ],
+    [
+      116,
+      "fiasco",
+      "n",
+      "fiˈæskəʊ",
+      "شکست مفتضحانه",
+      "disaster",
+      "The event was a fiasco.",
+      "جمع fiascos/fiascoes"
+    ],
+    [
+      116,
+      "orbit",
+      "v",
+      "ˈɔːbɪt",
+      "در مدار چرخیدن",
+      "circle",
+      "The satellite orbits Earth.",
+      "orbit sth بدون around لازم نیست"
+    ],
+    [
+      116,
+      "orbit",
+      "n",
+      "ˈɔːbɪt",
+      "مدار",
+      "path around an object",
+      "The satellite entered orbit.",
+      "in orbit"
+    ],
+    [
+      116,
+      "poverty",
+      "n",
+      "ˈpɒvəti",
+      "فقر",
+      "deprivation",
+      "The project aims to reduce poverty.",
+      "in poverty"
+    ],
+    [
+      116,
+      "assume",
+      "v",
+      "əˈsjuːm",
+      "فرض کردن یا بر عهده گرفتن",
+      "suppose",
+      "Do not assume the claim is true.",
+      "assume responsibility"
+    ],
+    [
+      116,
+      "supposedly",
+      "adv",
+      "səˈpəʊzɪdli",
+      "ظاهراً یا به ادعای دیگران",
+      "allegedly",
+      "The text is supposedly ancient.",
+      "نشانه عدم قطعیت"
+    ],
+    [
+      116,
+      "assumption",
+      "n",
+      "əˈsʌmpʃən",
+      "فرض یا برعهده‌گیری",
+      "supposition",
+      "The argument rests on an assumption.",
+      "assumption that"
+    ],
+    [
+      116,
+      "gravity",
+      "n",
+      "ˈɡrævəti",
+      "گرانش یا وخامت",
+      "seriousness",
+      "They understood the gravity of the error.",
+      "gravity of"
+    ],
+    [
+      116,
+      "comment",
+      "v",
+      "ˈkɒment",
+      "اظهارنظر کردن",
+      "remark",
+      "She commented on the result.",
+      "comment on"
+    ],
+    [
+      116,
+      "comment",
+      "n",
+      "ˈkɒment",
+      "اظهارنظر",
+      "remark",
+      "He made a brief comment.",
+      "comment on"
+    ],
+    [
+      116,
+      "temperature",
+      "n",
+      "ˈtemprətʃə",
+      "دما",
+      "degree of heat",
+      "Measure the temperature of the room.",
+      "at a temperature of"
+    ],
+    [
+      116,
+      "urban",
+      "adj",
+      "ˈɜːbən",
+      "شهری",
+      "city-related",
+      "The study examines urban life.",
+      "rural متضاد"
+    ]
+  ]
+}
