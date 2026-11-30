@@ -1,0 +1,914 @@
+{
+  "data": [
+    [
+      132,
+      "require",
+      "v",
+      "rɪˈkwaɪə",
+      "نیاز داشتن یا ملزم کردن",
+      "need",
+      "The task requires patience.",
+      "require sb to do"
+    ],
+    [
+      132,
+      "requirement",
+      "n",
+      "rɪˈkwaɪəmənt",
+      "نیاز یا الزام",
+      "necessity",
+      "Check the entry requirements.",
+      "requirement for"
+    ],
+    [
+      132,
+      "circumstance",
+      "n",
+      "ˈsɜːkəmstəns",
+      "شرایط یا وضعیت",
+      "condition",
+      "We adapted to the circumstances.",
+      "under certain circumstances"
+    ],
+    [
+      132,
+      "greatness",
+      "n",
+      "ˈɡreɪtnəs",
+      "عظمت",
+      "eminence",
+      "The essay explores the poet's greatness.",
+      "great صفت"
+    ],
+    [
+      132,
+      "great",
+      "adj",
+      "ɡreɪt",
+      "بزرگ یا عالی",
+      "excellent",
+      "She made great progress.",
+      "a great deal of"
+    ],
+    [
+      132,
+      "cajole",
+      "v",
+      "kəˈdʒəʊl",
+      "با چرب‌زبانی راضی کردن",
+      "coax",
+      "He cajoled them into joining.",
+      "cajole sb into doing"
+    ],
+    [
+      132,
+      "tolerate",
+      "v",
+      "ˈtɒləreɪt",
+      "تحمل کردن",
+      "endure",
+      "She cannot tolerate loud noise.",
+      "tolerate doing"
+    ],
+    [
+      132,
+      "tolerance",
+      "n",
+      "ˈtɒlərəns",
+      "تحمل یا مدارا",
+      "acceptance",
+      "Tolerance is important in discussion.",
+      "tolerance of/for"
+    ],
+    [
+      132,
+      "tolerant",
+      "adj",
+      "ˈtɒlərənt",
+      "بردبار",
+      "accepting",
+      "Be tolerant of differences.",
+      "tolerant of"
+    ],
+    [
+      132,
+      "foolish",
+      "adj",
+      "ˈfuːlɪʃ",
+      "نسنجیده یا احمقانه",
+      "unwise",
+      "It was a foolish decision.",
+      "foolishly"
+    ],
+    [
+      132,
+      "prosper",
+      "v",
+      "ˈprɒspə",
+      "رونق یافتن",
+      "thrive",
+      "Small businesses prospered.",
+      "prosperity"
+    ],
+    [
+      132,
+      "prosperous",
+      "adj",
+      "ˈprɒspərəs",
+      "کامیاب یا مرفه",
+      "thriving",
+      "It is a prosperous town.",
+      "prosperous economy"
+    ],
+    [
+      132,
+      "harsh",
+      "adj",
+      "hɑːʃ",
+      "خشن یا نامساعد",
+      "severe",
+      "The plants survived harsh conditions.",
+      "harsh criticism"
+    ],
+    [
+      132,
+      "gift-wrap",
+      "v",
+      "ˈɡɪft ræp",
+      "کادوپیچ کردن",
+      "wrap as a gift",
+      "Could you gift-wrap the book?",
+      "gift-wrapped"
+    ],
+    [
+      132,
+      "gift wrap",
+      "n",
+      "ˈɡɪft ræp",
+      "کاغذ کادو",
+      "wrapping paper",
+      "We bought some gift wrap.",
+      "غیرشمارا"
+    ],
+    [
+      132,
+      "tomato",
+      "n",
+      "təˈmɑːtəʊ",
+      "گوجه‌فرنگی",
+      "tomato fruit",
+      "Slice the tomatoes.",
+      "جمع tomatoes"
+    ],
+    [
+      132,
+      "memorize",
+      "v",
+      "ˈmeməraɪz",
+      "حفظ کردن",
+      "learn by heart",
+      "Memorize the key terms.",
+      "memorise"
+    ],
+    [
+      132,
+      "memory",
+      "n",
+      "ˈmeməri",
+      "حافظه یا خاطره",
+      "recollection",
+      "She has a good memory for names.",
+      "memory of"
+    ],
+    [
+      132,
+      "memorial",
+      "n",
+      "məˈmɔːriəl",
+      "یادبود",
+      "commemorative monument",
+      "They built a memorial.",
+      "memorial to"
+    ],
+    [
+      132,
+      "extraordinary",
+      "adj",
+      "ɪkˈstrɔːdənəri",
+      "خارق‌العاده",
+      "exceptional",
+      "He showed extraordinary patience.",
+      "extraordinarily"
+    ],
+    [
+      132,
+      "portion out",
+      "phrasal v",
+      "ˈpɔːʃən aʊt",
+      "سهم‌بندی کردن",
+      "divide up",
+      "They portioned out the supplies.",
+      "portion out among"
+    ],
+    [
+      132,
+      "portion",
+      "n",
+      "ˈpɔːʃən",
+      "سهم یا بخش",
+      "part",
+      "A portion of the funds was saved.",
+      "portion of"
+    ],
+    [
+      132,
+      "conceive",
+      "v",
+      "kənˈsiːv",
+      "تصور کردن یا باردار شدن",
+      "imagine",
+      "Can you conceive of such a world?",
+      "conceive of؛ conceive a child"
+    ],
+    [
+      132,
+      "butter",
+      "v",
+      "ˈbʌtə",
+      "کره مالیدن",
+      "spread butter on",
+      "Butter the toast.",
+      "butter sth"
+    ],
+    [
+      132,
+      "butter",
+      "n",
+      "ˈbʌtə",
+      "کره",
+      "dairy fat",
+      "Add a little butter.",
+      "غیرشمارا"
+    ],
+    [
+      132,
+      "forehead",
+      "n",
+      "ˈfɔːhed",
+      "پیشانی",
+      "front of head",
+      "He wiped his forehead.",
+      "تلفظ /ˈfɒrɪd/ نیز رایج"
+    ],
+    [
+      132,
+      "discharge",
+      "v",
+      "dɪsˈtʃɑːdʒ",
+      "تخلیه یا ترخیص کردن یا ادا کردن",
+      "release",
+      "The hospital discharged the patient.",
+      "discharge duties"
+    ],
+    [
+      132,
+      "discharge",
+      "n",
+      "ˈdɪstʃɑːdʒ",
+      "تخلیه یا ترخیص",
+      "release",
+      "She received instructions before discharge.",
+      "discharge from"
+    ],
+    [
+      133,
+      "dependent",
+      "adj",
+      "dɪˈpendənt",
+      "وابسته",
+      "reliant",
+      "The result is dependent on several factors.",
+      "dependent on"
+    ],
+    [
+      133,
+      "dependant",
+      "n",
+      "dɪˈpendənt",
+      "فرد تحت تکفل",
+      "dependent person",
+      "The form asks about dependants.",
+      "dependent اسم در آمریکایی"
+    ],
+    [
+      133,
+      "century",
+      "n",
+      "ˈsentʃəri",
+      "قرن",
+      "hundred years",
+      "The building dates from the last century.",
+      "جمع centuries"
+    ],
+    [
+      133,
+      "race",
+      "v",
+      "reɪs",
+      "مسابقه دادن یا شتاب کردن",
+      "compete",
+      "They raced against each other.",
+      "race against"
+    ],
+    [
+      133,
+      "race",
+      "n",
+      "reɪs",
+      "مسابقه یا گروه نژادی",
+      "contest",
+      "She won the race.",
+      "race در بحث انسانی مفهوم اجتماعی پیچیده"
+    ],
+    [
+      133,
+      "racial",
+      "adj",
+      "ˈreɪʃəl",
+      "نژادی",
+      "relating to race",
+      "The policy opposes racial discrimination.",
+      "racial equality"
+    ],
+    [
+      133,
+      "delineate",
+      "v",
+      "dɪˈlɪnieɪt",
+      "ترسیم یا دقیق مشخص کردن",
+      "outline",
+      "Delineate the scope of the research.",
+      "delineate boundaries"
+    ],
+    [
+      133,
+      "delineation",
+      "n",
+      "dɪˌlɪniˈeɪʃən",
+      "ترسیم یا تعیین حدود",
+      "description",
+      "The plan needs a clear delineation of duties.",
+      "delineation of"
+    ],
+    [
+      133,
+      "prefer",
+      "v",
+      "prɪˈfɜː",
+      "ترجیح دادن",
+      "favour",
+      "I prefer tea to coffee.",
+      "prefer A to B؛ prefer doing/to do"
+    ],
+    [
+      133,
+      "preference",
+      "n",
+      "ˈprefərəns",
+      "ترجیح یا اولویت",
+      "liking",
+      "She has a preference for quiet rooms.",
+      "preference for"
+    ],
+    [
+      133,
+      "disease",
+      "n",
+      "dɪˈziːz",
+      "بیماری",
+      "illness",
+      "The article discusses infectious disease.",
+      "disease of"
+    ],
+    [
+      133,
+      "fist",
+      "n",
+      "fɪst",
+      "مشت",
+      "closed hand",
+      "He clenched his fist.",
+      "clench a fist"
+    ],
+    [
+      133,
+      "fistful",
+      "n",
+      "ˈfɪstfʊl",
+      "یک مشت",
+      "handful",
+      "She picked up a fistful of seeds.",
+      "fistful of"
+    ],
+    [
+      133,
+      "commission",
+      "n",
+      "kəˈmɪʃən",
+      "کمیسیون یا حق‌العمل",
+      "fee",
+      "The agent earns a commission.",
+      "commission on sales"
+    ],
+    [
+      133,
+      "massage",
+      "v",
+      "ˈmæsɑːʒ",
+      "ماساژ دادن",
+      "rub",
+      "She massaged her hands.",
+      "massage sth"
+    ],
+    [
+      133,
+      "massage",
+      "n",
+      "ˈmæsɑːʒ",
+      "ماساژ",
+      "rubbing treatment",
+      "He booked a massage.",
+      "a massage"
+    ],
+    [
+      133,
+      "headmaster",
+      "n",
+      "ˌhedˈmɑːstə",
+      "مدیر مدرسه",
+      "head teacher",
+      "The headmaster welcomed pupils.",
+      "headteacher خنثی‌تر"
+    ],
+    [
+      133,
+      "infect",
+      "v",
+      "ɪnˈfekt",
+      "آلوده یا مبتلا کردن",
+      "transmit disease to",
+      "The virus can infect cells.",
+      "infect with"
+    ],
+    [
+      133,
+      "infection",
+      "n",
+      "ɪnˈfekʃən",
+      "عفونت یا سرایت",
+      "contamination",
+      "The study examines infection rates.",
+      "infection with"
+    ],
+    [
+      133,
+      "infectious",
+      "adj",
+      "ɪnˈfekʃəs",
+      "مسری یا واگیر",
+      "contagious",
+      "Some diseases are infectious.",
+      "infectious laughter استعاری"
+    ],
+    [
+      133,
+      "flu",
+      "n",
+      "fluː",
+      "آنفلوآنزا",
+      "influenza",
+      "She missed class because of flu.",
+      "the flu"
+    ],
+    [
+      133,
+      "clap",
+      "v",
+      "klæp",
+      "کف زدن",
+      "applaud",
+      "The audience clapped loudly.",
+      "clapped"
+    ],
+    [
+      133,
+      "clap",
+      "n",
+      "klæp",
+      "کف زدن یا صدای ناگهانی",
+      "sharp sound",
+      "A clap of thunder startled us.",
+      "a clap of thunder"
+    ],
+    [
+      133,
+      "opera",
+      "n",
+      "ˈɒpərə",
+      "اپرا",
+      "musical drama",
+      "They went to the opera.",
+      "opera house"
+    ],
+    [
+      133,
+      "garage",
+      "v",
+      "ˈɡærɑːʒ",
+      "در گاراژ گذاشتن",
+      "store in a garage",
+      "They garaged the car overnight.",
+      "کاربرد فعل کم‌رواج"
+    ],
+    [
+      133,
+      "garage",
+      "n",
+      "ˈɡærɑːʒ",
+      "گاراژ یا تعمیرگاه",
+      "car shelter",
+      "The bicycle is in the garage.",
+      "تلفظ /ˈɡærɪdʒ/ نیز"
+    ],
+    [
+      133,
+      "nominate",
+      "v",
+      "ˈnɒmɪneɪt",
+      "نامزد یا معرفی کردن",
+      "put forward",
+      "They nominated her for an award.",
+      "nominate sb for"
+    ],
+    [
+      133,
+      "dive",
+      "v",
+      "daɪv",
+      "شیرجه زدن یا غواصی کردن",
+      "plunge",
+      "She dived into the pool.",
+      "dived/dove"
+    ],
+    [
+      133,
+      "dive",
+      "n",
+      "daɪv",
+      "شیرجه یا افت شدید",
+      "plunge",
+      "Sales took a dive.",
+      "take a dive"
+    ],
+    [
+      133,
+      "statue",
+      "n",
+      "ˈstætʃuː",
+      "مجسمه",
+      "sculpture",
+      "A statue stands in the garden.",
+      "statute قانون"
+    ],
+    [
+      133,
+      "isolate",
+      "v",
+      "ˈaɪsəleɪt",
+      "جدا یا منزوی کردن",
+      "separate",
+      "Isolate the relevant variables.",
+      "isolate A from B"
+    ],
+    [
+      133,
+      "isolation",
+      "n",
+      "ˌaɪsəˈleɪʃən",
+      "انزوا یا جداسازی",
+      "separation",
+      "The sample was studied in isolation.",
+      "in isolation"
+    ],
+    [
+      134,
+      "evaluate",
+      "v",
+      "ɪˈvæljueɪt",
+      "ارزیابی کردن",
+      "assess",
+      "Evaluate the evidence carefully.",
+      "evaluate effectiveness"
+    ],
+    [
+      134,
+      "evaluation",
+      "n",
+      "ɪˌvæljuˈeɪʃən",
+      "ارزیابی",
+      "assessment",
+      "The evaluation took a week.",
+      "evaluation of"
+    ],
+    [
+      134,
+      "fiber",
+      "n",
+      "ˈfaɪbə",
+      "الیاف یا فیبر",
+      "strand",
+      "The fabric contains natural fibers.",
+      "fibre بریتانیایی"
+    ],
+    [
+      134,
+      "dispose",
+      "v",
+      "dɪˈspəʊz",
+      "مرتب کردن یا دفع کردن",
+      "arrange",
+      "Dispose of waste responsibly.",
+      "dispose of برای دفع"
+    ],
+    [
+      134,
+      "disposal",
+      "n",
+      "dɪˈspəʊzəl",
+      "دفع یا واگذاری",
+      "removal",
+      "The rules cover waste disposal.",
+      "at one's disposal"
+    ],
+    [
+      134,
+      "disposed",
+      "adj",
+      "dɪˈspəʊzd",
+      "متمایل",
+      "inclined",
+      "She is disposed to agree.",
+      "disposed to do"
+    ],
+    [
+      134,
+      "needle",
+      "n",
+      "ˈniːdəl",
+      "سوزن",
+      "thin pointed tool",
+      "Thread the needle.",
+      "a needle"
+    ],
+    [
+      134,
+      "abuse",
+      "v",
+      "əˈbjuːz",
+      "سوءاستفاده یا بدرفتاری کردن",
+      "misuse",
+      "Do not abuse your authority.",
+      "پایان /z/"
+    ],
+    [
+      134,
+      "abuse",
+      "n",
+      "əˈbjuːs",
+      "سوءاستفاده یا بدرفتاری",
+      "misuse",
+      "The report documents an abuse of power.",
+      "پایان /s/"
+    ],
+    [
+      134,
+      "abusive",
+      "adj",
+      "əˈbjuːsɪv",
+      "توهین‌آمیز یا آزارگر",
+      "offensive",
+      "The message contained abusive language.",
+      "abusive behaviour"
+    ],
+    [
+      134,
+      "get rid",
+      "phrase",
+      "ɡet rɪd",
+      "خلاص شدن",
+      "remove",
+      "Get rid of duplicate files.",
+      "get rid of"
+    ],
+    [
+      134,
+      "feed",
+      "v",
+      "fiːd",
+      "غذا دادن یا تغذیه کردن",
+      "nourish",
+      "She feeds the birds.",
+      "feed–fed–fed"
+    ],
+    [
+      134,
+      "feed",
+      "n",
+      "fiːd",
+      "خوراک یا علوفه",
+      "animal food",
+      "The farm stores animal feed.",
+      "غیرشمارا در معنای علوفه"
+    ],
+    [
+      134,
+      "bright",
+      "adj",
+      "braɪt",
+      "درخشان یا باهوش",
+      "luminous",
+      "The room has bright lighting.",
+      "bright student"
+    ],
+    [
+      134,
+      "contradict",
+      "v",
+      "ˌkɒntrəˈdɪkt",
+      "نقض یا مخالفت کردن",
+      "conflict with",
+      "The findings contradict the claim.",
+      "مفعول مستقیم"
+    ],
+    [
+      134,
+      "contradiction",
+      "n",
+      "ˌkɒntrəˈdɪkʃən",
+      "تناقض",
+      "inconsistency",
+      "There is a contradiction in the report.",
+      "contradiction between"
+    ],
+    [
+      134,
+      "contradictory",
+      "adj",
+      "ˌkɒntrəˈdɪktəri",
+      "متناقض",
+      "inconsistent",
+      "The witnesses gave contradictory accounts.",
+      "contradictory statements"
+    ],
+    [
+      134,
+      "sociology",
+      "n",
+      "ˌsəʊsiˈɒlədʒi",
+      "جامعه‌شناسی",
+      "study of society",
+      "She studies sociology.",
+      "sociological"
+    ],
+    [
+      134,
+      "embrace",
+      "v",
+      "ɪmˈbreɪs",
+      "در آغوش گرفتن یا پذیرفتن",
+      "accept",
+      "The team embraced the new approach.",
+      "embrace an idea"
+    ],
+    [
+      134,
+      "embrace",
+      "n",
+      "ɪmˈbreɪs",
+      "آغوش",
+      "hug",
+      "They shared a warm embrace.",
+      "a warm embrace"
+    ],
+    [
+      134,
+      "collaborate",
+      "v",
+      "kəˈlæbəreɪt",
+      "همکاری کردن",
+      "cooperate",
+      "The scholars collaborated on a book.",
+      "collaborate with/on"
+    ],
+    [
+      134,
+      "arrow",
+      "n",
+      "ˈærəʊ",
+      "تیر یا پیکان",
+      "pointed projectile",
+      "An arrow indicates the exit.",
+      "arrow symbol"
+    ],
+    [
+      134,
+      "male",
+      "n",
+      "meɪl",
+      "فرد یا جانور مذکر",
+      "male individual",
+      "The male of this species is larger.",
+      "کاربرد انسانی در بافت علمی"
+    ],
+    [
+      134,
+      "male",
+      "adj",
+      "meɪl",
+      "مذکر یا نر",
+      "of male sex",
+      "The study included male participants.",
+      "female مقابل"
+    ],
+    [
+      134,
+      "terrific",
+      "adj",
+      "təˈrɪfɪk",
+      "عالی یا بسیار زیاد",
+      "excellent",
+      "She did a terrific job.",
+      "terrific amount"
+    ],
+    [
+      134,
+      "supply",
+      "v",
+      "səˈplaɪ",
+      "تأمین کردن",
+      "provide",
+      "The library supplies books to schools.",
+      "supply A with B"
+    ],
+    [
+      134,
+      "supply",
+      "n",
+      "səˈplaɪ",
+      "ذخیره یا تأمین یا ملزومات",
+      "stock",
+      "We have a week's supply of paper.",
+      "supplies ملزومات"
+    ],
+    [
+      134,
+      "pool",
+      "n",
+      "puːl",
+      "استخر یا برکه یا ذخیره مشترک",
+      "small body of water",
+      "The garden has a small pool.",
+      "pool of resources"
+    ],
+    [
+      134,
+      "ring",
+      "v",
+      "rɪŋ",
+      "زنگ زدن یا به صدا درآمدن",
+      "call",
+      "The telephone rang.",
+      "ring–rang–rung"
+    ],
+    [
+      134,
+      "ring",
+      "n",
+      "rɪŋ",
+      "حلقه یا انگشتر یا صدای زنگ",
+      "circle",
+      "She wore a silver ring.",
+      "a ring of"
+    ],
+    [
+      134,
+      "balcony",
+      "n",
+      "ˈbælkəni",
+      "بالکن",
+      "raised platform",
+      "The room has a balcony.",
+      "جمع balconies"
+    ]
+  ]
+}
