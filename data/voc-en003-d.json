@@ -1,0 +1,338 @@
+{
+  "data": [
+    [
+      35,
+      "continue",
+      "v",
+      "kənˈtɪnjuː",
+      "ادامه دادن",
+      "carry on",
+      "Continue reading.",
+      "continue doing/to do"
+    ],
+    [
+      35,
+      "plan",
+      "v",
+      "plæn",
+      "برنامه‌ریزی کردن",
+      "arrange",
+      "We plan to study.",
+      "plan to do"
+    ],
+    [
+      35,
+      "plan",
+      "n",
+      "plæn",
+      "برنامه یا طرح",
+      "scheme",
+      "Our plan is flexible.",
+      "make a plan"
+    ],
+    [
+      35,
+      "fly",
+      "v",
+      "flaɪ",
+      "پرواز کردن",
+      "travel by air",
+      "Birds fly south.",
+      "fly–flew–flown"
+    ],
+    [
+      35,
+      "fly",
+      "n",
+      "flaɪ",
+      "مگس",
+      "insect",
+      "A fly landed nearby.",
+      "جمع flies"
+    ],
+    [
+      35,
+      "fly",
+      "adj",
+      "flaɪ",
+      "شیک یا زرنگ عامیانه",
+      "stylish",
+      "He wore a fly jacket.",
+      "غیررسمی و وابسته به گویش"
+    ],
+    [
+      35,
+      "flight",
+      "n",
+      "flaɪt",
+      "پرواز",
+      "air journey",
+      "Our flight was delayed.",
+      "catch a flight"
+    ],
+    [
+      35,
+      "silly",
+      "adj",
+      "ˈsɪli",
+      "احمقانه یا نسنجیده",
+      "foolish",
+      "It was a silly mistake.",
+      "کاربرد اسمی محدود و عامیانه"
+    ],
+    [
+      35,
+      "cough",
+      "v",
+      "kɒf",
+      "سرفه کردن",
+      "hack",
+      "He coughed during class.",
+      "gh صدای f"
+    ],
+    [
+      35,
+      "cough",
+      "n",
+      "kɒf",
+      "سرفه",
+      "coughing",
+      "She had a dry cough.",
+      "a cough"
+    ],
+    [
+      35,
+      "suitable",
+      "adj",
+      "ˈsuːtəbəl",
+      "مناسب",
+      "appropriate",
+      "Choose a suitable example.",
+      "suitable for"
+    ],
+    [
+      35,
+      "value",
+      "v",
+      "ˈvæljuː",
+      "ارزش قائل شدن یا قیمت‌گذاری",
+      "appreciate",
+      "We value clear explanations.",
+      "value sth at a price"
+    ],
+    [
+      35,
+      "value",
+      "n",
+      "ˈvæljuː",
+      "ارزش یا مقدار",
+      "worth",
+      "The value increased.",
+      "numerical value"
+    ],
+    [
+      35,
+      "certainty",
+      "n",
+      "ˈsɜːtənti",
+      "قطعیت",
+      "assurance",
+      "We cannot say with certainty.",
+      "with certainty"
+    ],
+    [
+      35,
+      "clerk",
+      "n",
+      "klɑːk",
+      "کارمند یا فروشنده",
+      "office worker",
+      "The clerk checked the form.",
+      "آمریکایی /klɜːrk/"
+    ],
+    [
+      36,
+      "transport",
+      "v",
+      "trænˈspɔːt",
+      "حمل کردن",
+      "carry",
+      "They transported the books.",
+      "تکیه دوم"
+    ],
+    [
+      36,
+      "transport",
+      "n",
+      "ˈtrænspɔːt",
+      "حمل‌ونقل",
+      "transportation",
+      "Public transport is useful.",
+      "تکیه اول"
+    ],
+    [
+      36,
+      "advise",
+      "v",
+      "ədˈvaɪz",
+      "توصیه کردن",
+      "recommend",
+      "I advise you to read slowly.",
+      "advise sb to do؛ /z/"
+    ],
+    [
+      36,
+      "advisable",
+      "adj",
+      "ədˈvaɪzəbəl",
+      "قابل توصیه",
+      "prudent",
+      "It is advisable to check.",
+      "it is advisable to do"
+    ],
+    [
+      36,
+      "advice",
+      "n",
+      "ədˈvaɪs",
+      "نصیحت",
+      "guidance",
+      "She gave useful advice.",
+      "غیرقابل شمارش؛ /s/"
+    ],
+    [
+      36,
+      "heat",
+      "v",
+      "hiːt",
+      "گرم کردن",
+      "warm",
+      "Heat the water.",
+      "heat up"
+    ],
+    [
+      36,
+      "heat",
+      "n",
+      "hiːt",
+      "گرما",
+      "warmth",
+      "The heat was intense.",
+      "غیرقابل شمارش"
+    ],
+    [
+      36,
+      "depth",
+      "n",
+      "depθ",
+      "عمق",
+      "deepness",
+      "The depth varies.",
+      "in depth"
+    ],
+    [
+      36,
+      "deep",
+      "adj",
+      "diːp",
+      "عمیق",
+      "profound",
+      "She has a deep understanding.",
+      "deeply قید"
+    ],
+    [
+      36,
+      "permit",
+      "v",
+      "pəˈmɪt",
+      "اجازه دادن",
+      "allow",
+      "They permit students to leave.",
+      "permit sb to do؛ تکیه دوم"
+    ],
+    [
+      36,
+      "permit",
+      "n",
+      "ˈpɜːmɪt",
+      "مجوز",
+      "licence",
+      "You need a permit.",
+      "تکیه اول"
+    ],
+    [
+      36,
+      "permission",
+      "n",
+      "pəˈmɪʃən",
+      "اجازه",
+      "consent",
+      "Ask permission first.",
+      "غیرقابل شمارش"
+    ],
+    [
+      36,
+      "religion",
+      "n",
+      "rɪˈlɪdʒən",
+      "دین",
+      "faith",
+      "We study religion and culture.",
+      "a religion یک دین"
+    ],
+    [
+      36,
+      "religious",
+      "adj",
+      "rɪˈlɪdʒəs",
+      "دینی",
+      "faith-based",
+      "Read the religious text.",
+      "religious studies"
+    ],
+    [
+      36,
+      "measure",
+      "v",
+      "ˈmeʒə",
+      "اندازه گرفتن",
+      "assess",
+      "Measure the table.",
+      "measure effectiveness"
+    ],
+    [
+      36,
+      "measure",
+      "n",
+      "ˈmeʒə",
+      "اقدام یا مقیاس",
+      "step",
+      "They took safety measures.",
+      "take measures"
+    ],
+    [
+      36,
+      "measurement",
+      "n",
+      "ˈmeʒəmənt",
+      "اندازه‌گیری",
+      "dimension",
+      "Record each measurement.",
+      "فرایند یا نتیجه"
+    ]
+  ],
+  "grammar": [
+    [
+      "جمع‌های بی‌قاعده: knife/knives, life/lives, wife/wives, half/halves, wolf/wolves, man/men, woman/women, foot/feet, child/children, person/people, tooth/teeth, mouse/mice. همه f ها به ves تبدیل نمی‌شوند: roofs, chiefs.",
+      "Two ___ were playing.",
+      "children",
+      "childs|childes|child"
+    ],
+    [
+      "should/shouldn't برای توصیه، انتظار یا وظیفه ملایم؛ بعد از should فعل پایه. should have + pp برای گذشته و انتقاد از عمل انجام‌نشده در برخی بافت‌ها.",
+      "You should ___ the instructions.",
+      "read",
+      "reads|reading|to read"
+    ]
+  ]
+}
