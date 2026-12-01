@@ -92,12 +92,23 @@ function renderLibrary() {
   const book = $('books').value;
   const filtered = scoped().filter(item => {
     if (book && item.book !== book) return false;
-    const wordsInItem = normalize([item.book, item.title, ...item.topics].join(' '));
+    const aliases = item.path === 'hadith-understanding.html' ? 'روش فهم حدیث درسنامه فهم حدیث عبدالهادی مسعودی' : '';
+    const wordsInItem = normalize([item.book, item.title, aliases, ...item.topics].join(' '));
     return words.every(word => wordsInItem.includes(word));
   });
   const cards = $('cards');
   cards.replaceChildren();
   if (!filtered.length) cards.append(make('p', catalog.length ? 'منبعی با این فیلتر پیدا نشد.' : 'در حال دریافت فهرست منابع…'));
+  if (!book && !words.length && filtered.length) {
+    const chooser = make('div', undefined, 'filters');
+    for (const name of [...new Set(filtered.map(item => item.book))]) {
+      const button = make('button', name, 'secondary');
+      button.type = 'button';
+      button.onclick = () => { $('books').value = name; pageSize = 12; renderLibrary(); };
+      chooser.append(button);
+    }
+    cards.append(chooser);
+  }
   let lastBook = '';
   for (const item of filtered.slice(0, pageSize)) {
     if (item.book !== lastBook) {
