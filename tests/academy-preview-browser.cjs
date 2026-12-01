@@ -128,6 +128,27 @@ async function verifyWorkspace(browser, options) {
     await page.click('#send');
     await page.locator('#answer a[href="mizan-miz-001.html#unit-7"]').first().waitFor();
     assert.match(await page.locator('#answer').innerText(), /کوری/);
+    await page.evaluate(() => {
+      window.LanguageModel = {
+        availability: async () => 'available',
+        create: async () => ({
+          prompt: async () => JSON.stringify({answer: 'توضیح آموزشی آزمایشی', citations: [0]}),
+          destroy() {},
+        }),
+      };
+    });
+    await page.click('#send');
+    await page.getByText('توضیح آموزشی آزمایشی').waitFor();
+    assert.match(await page.locator('#answer > article').first().locator('a').getAttribute('href'), /[\w-]+\.(?:html|md)(?:#.*)?$/);
+    await page.evaluate(() => {
+      window.LanguageModel.create = async () => ({
+        prompt: async () => JSON.stringify({answer: 'ارجاع نامعتبر', citations: [999]}),
+        destroy() {},
+      });
+    });
+    await page.click('#send');
+    await page.locator('#answer a[href="mizan-miz-001.html#unit-7"]').first().waitFor();
+    assert.equal(await page.getByText('ارجاع نامعتبر').count(), 0);
     await page.fill('#question', 'مفهوم زززمصدرناشناخته');
     await page.click('#send');
     await page.getByText('در بخش‌های بررسی‌شده شاهد کافی پیدا نشد.', {exact: false}).waitFor();
@@ -174,7 +195,9 @@ async function main() {
       hasTouch: true,
     });
     await verifyWorkspace(browser, {viewport: {width: 1280, height: 900}});
-    await verifyWorkspace(browser, {viewport: {width: 320, height: 844}, isMobile: true, hasTouch: true});
+    for (const width of [360, 390]) {
+      await verifyWorkspace(browser, {viewport: {width, height: 844}, isMobile: true, hasTouch: true});
+    }
     console.log('Desktop and mobile: five banks, preserved progress, timer, study levels, theme, plan and source-grounded tutor passed');
   } finally {
     await browser.close();

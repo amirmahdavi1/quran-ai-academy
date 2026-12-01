@@ -1,4 +1,4 @@
-const CACHE = 'quran-academy-study-v4';
+const CACHE = 'quran-academy-study-v5';
 const SHELL = [
   './', './index.html', './academy-final-preview.html', './study-workspace.css',
   './study-workspace.js', './study-material.js', './study-glossary.js',
