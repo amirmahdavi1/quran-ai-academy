@@ -1,20 +1,15 @@
 const {chromium} = require('@playwright/test');
 const assert = require('node:assert/strict');
 
-const base = 'http://127.0.0.1:8765';
+const base = (process.env.ACADEMY_PREVIEW_URL || 'http://127.0.0.1:8765').replace(/\/$/, '');
 const subjects = [
   {id: 'hadith', name: 'حدیث', link: '#flash', anchor: 'flashcards'},
   {id: 'english', name: 'انگلیسی', link: '#exam', anchor: 'quiz-section'},
 ];
 
-async function main() {
-  const browser = await chromium.launch({headless: true});
+async function verifyPreview(browser, options) {
+  const page = await browser.newPage(options);
   try {
-    const page = await browser.newPage({
-      viewport: {width: 390, height: 844},
-      isMobile: true,
-      hasTouch: true,
-    });
     const errors = [];
     const sources = new Map();
     page.on('pageerror', error => errors.push(error.message));
@@ -39,8 +34,29 @@ async function main() {
       await page.click('#start');
       assert.equal(await page.locator('#quiz fieldset').count(), 20);
       await page.locator('#quiz input[type=radio]').first().click();
+      if (id === 'hadith') {
+        await page.evaluate(() => {
+          const write = Storage.prototype.setItem;
+          Storage.prototype.setItem = function (key, value) {
+            if (key === 'academy.central.v1') {
+              Storage.prototype.setItem = write;
+              throw new DOMException('Storage quota exceeded', 'QuotaExceededError');
+            }
+            return write.call(this, key, value);
+          };
+        });
+        await page.click('#grade');
+        assert.match(await page.locator('#status').innerText(), /ثبت ناموفق/);
+        assert.equal(await page.locator('#quiz fieldset p').count(), 0);
+        assert.ok(await page.locator('#grade').isEnabled());
+        const attempts = await page.evaluate(() =>
+          JSON.parse(localStorage.getItem('academy.central.v1')).attempts.length);
+        assert.equal(attempts, 0);
+      }
       await page.click('#grade');
       assert.match(await page.locator('#status').innerText(), /درصد/);
+      assert.equal(await page.locator('#quiz fieldset p').count(), 20);
+      assert.ok(await page.locator('#quiz input[type=radio]').first().isDisabled());
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2));
     }
 
@@ -62,7 +78,21 @@ async function main() {
         'academy-bank.html?subject=' + id + '#quiz-section');
     }
     assert.deepEqual(errors, []);
-    console.log('Mobile routes, 64 bank files, quiz, cards and persisted progress passed');
+  } finally {
+    await page.close();
+  }
+}
+
+async function main() {
+  const browser = await chromium.launch({headless: true, executablePath: process.env.ACADEMY_CHROMIUM});
+  try {
+    await verifyPreview(browser, {viewport: {width: 1280, height: 900}});
+    await verifyPreview(browser, {
+      viewport: {width: 320, height: 844},
+      isMobile: true,
+      hasTouch: true,
+    });
+    console.log('Desktop and mobile: 64 bank files, quiz, cards, storage retry and progress passed');
   } finally {
     await browser.close();
   }
