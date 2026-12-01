@@ -100,7 +100,7 @@ dialog article, .excerpt { border-top: 1px solid var(--line); padding: 12px 0; w
 dialog h3 { font-size: 16px; }
 #question-form { display: grid; gap: 7px; margin: 10px 0; }
 .bank { max-width: 865px; margin: auto; padding: 0 16px 24px; }
-.bank > main { display: grid; gap: 12px; }
+.bank > main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .bank fieldset { min-inline-size: 0; border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin: 12px 0; overflow-wrap: anywhere; }
 .bank fieldset label { display: block; }
 .bank label input { margin-inline-end: 7px; accent-color: var(--accent); }

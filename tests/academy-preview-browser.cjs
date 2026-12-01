@@ -28,6 +28,7 @@ async function verifyPreview(browser, options) {
       await page.waitForFunction(() => !document.querySelector('#start').disabled);
       assert.match(await page.locator('#status').innerText(), /؛ 0 فایل ناموفق$/);
 
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2));
       await page.click('#reveal');
       assert.ok(await page.locator('#back').isVisible());
       await page.click('#good');
@@ -57,7 +58,7 @@ async function verifyPreview(browser, options) {
       assert.match(await page.locator('#status').innerText(), /درصد/);
       assert.equal(await page.locator('#quiz fieldset p').count(), 20);
       assert.ok(await page.locator('#quiz input[type=radio]').first().isDisabled());
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2));
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2));
     }
 
     assert.equal(sources.size, 76);
@@ -96,7 +97,7 @@ async function verifyWorkspace(browser, options) {
     await page.goto(base);
     await page.waitForFunction(() => document.querySelectorAll('.resource').length > 0);
     assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
-    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2));
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2));
     if (process.env.ACADEMY_SCREENSHOT && !options.isMobile) {
       await page.screenshot({path: process.env.ACADEMY_SCREENSHOT});
     }
@@ -212,7 +213,7 @@ async function verifySourcePractice(browser) {
       await page.waitForFunction(() => !document.querySelector('#start').disabled);
       assert.equal(await page.locator('#source').inputValue(), source);
       assert.match(await page.locator('#status').innerText(), new RegExp('^[1-9]\\d* کارت، ' + questions + ' تست؛ 0 فایل ناموفق$'));
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2));
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2));
       if (firstKey === undefined) continue;
       await page.click('#start');
       assert.equal(await page.locator('fieldset').count(), questions);
