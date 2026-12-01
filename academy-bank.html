@@ -1,1 +1,46 @@
-<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>بانک آموزشی</title><style>body{font:16px/1.9 Tahoma;background:#eef3f1;color:#18312e;max-width:900px;margin:auto;padding:20px}section,fieldset{background:white;border:1px solid #dce5e3;border-radius:14px;padding:16px;margin:12px 0}label{display:block}button,select{font:inherit;padding:8px;margin:5px}a{color:#176b60}</style><a href="academy-final-preview.html">پیشخوان</a> | <a href="academy-learning.html">گزارش</a><h1>بانک آموزشی پنج درس</h1><select id="subject" aria-label="درس"><option value="quran">علوم قرآنی</option><option value="tafsir">تفسیر</option><option value="arabic">عربی</option><option value="hadith">حدیث</option><option value="english">انگلیسی</option></select><p id="status" role="status"></p><section id="flashcards"><h2>مرور فلش‌کارت</h2><p id="front"></p><p id="back" hidden></p><button id="reveal">نمایش پاسخ</button><button id="good">بلدم</button><button id="again">مرور مجدد</button></section><section id="quiz-section"><h2>آزمون ۲۰ سؤالی</h2><button id="start">شروع</button><div id="quiz"></div><button id="grade" disabled>تصحیح و ثبت نمره</button></section><script src="academy-learning-engine.js"></script><script src="academy-bank-sources.js"></script><script src="academy-bank.js"></script></html>
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تمرین و مرور | آکادمی قرآن</title>
+  <script src="academy-theme.js"></script>
+  <link rel="stylesheet" href="study-workspace.css">
+  <script defer src="academy-learning-engine.js"></script>
+  <script defer src="academy-bank-sources.js"></script>
+  <script defer src="itqan-package-parser.js"></script>
+  <script defer src="academy-bank.js"></script>
+</head>
+<body class="bank">
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">۞</span><strong>آکادمی قرآن</strong></a>
+  <button class="icon-button" id="theme" type="button"></button>
+</header>
+<main>
+  <div><h1>تمرین و مرور</h1><div class="actions bank-links"><a href="index.html">پیشخوان</a><a href="academy-learning.html">گزارش پیشرفت</a></div>
+    <label for="subject">درس</label>
+    <select id="subject">
+      <option value="quran">علوم قرآنی</option><option value="tafsir">تفسیر</option><option value="arabic">عربی</option><option value="hadith">حدیث</option><option value="english">انگلیسی</option>
+    </select>
+    <p id="status" role="status"></p>
+  </div>
+  <section class="surface" id="flashcards">
+    <h2>مرور فلش‌کارت</h2>
+    <p id="front"></p><p id="back" hidden></p><p><a id="card-source" hidden>منبع کارت ←</a></p>
+    <div class="actions"><button id="reveal" disabled>نمایش پاسخ</button><button id="good" disabled>بلدم</button><button id="again" disabled>مرور مجدد</button></div>
+  </section>
+  <section class="surface" id="quiz-section">
+    <h2>آزمون زمان‌دار</h2>
+    <div class="actions">
+      <label for="duration">زمان آزمون</label>
+      <select id="duration"><option value="10">۱۰ دقیقه</option><option value="20" selected>۲۰ دقیقه</option><option value="30">۳۰ دقیقه</option></select>
+      <button class="primary" id="start" disabled>شروع آزمون</button><span id="timer" dir="ltr" role="timer" hidden></span>
+    </div>
+    <p class="muted">تا ۲۰ سؤال از درس انتخاب‌شده</p>
+    <div id="quiz"></div>
+    <button id="grade" disabled>تصحیح و ثبت نمره</button>
+    <div id="analysis" aria-live="polite"></div>
+  </section>
+</main>
+</body>
+</html>

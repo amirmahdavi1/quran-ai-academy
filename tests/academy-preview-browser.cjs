@@ -14,7 +14,7 @@ async function verifyPreview(browser, options) {
     const sources = new Map();
     page.on('pageerror', error => errors.push(error.message));
     page.on('response', response => {
-      if (response.request().resourceType() === 'fetch') {
+      if (response.request().resourceType() === 'fetch' && /\.(html|md)$/.test(new URL(response.url()).pathname)) {
         sources.set(new URL(response.url()).pathname, response.status());
       }
     });
@@ -83,6 +83,87 @@ async function verifyPreview(browser, options) {
   }
 }
 
+async function verifyWorkspace(browser, options) {
+  const page = await browser.newPage({...options, serviceWorkers: 'block'});
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('academy.preview.completed')) {
+      localStorage.setItem('academy.preview.completed', JSON.stringify(['mizan-hub.html']));
+    }
+  });
+  try {
+    await page.goto(base);
+    await page.waitForFunction(() => document.querySelectorAll('.resource').length > 0);
+    assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2));
+    if (process.env.ACADEMY_SCREENSHOT && !options.isMobile) {
+      await page.screenshot({path: process.env.ACADEMY_SCREENSHOT});
+    }
+    await page.locator('#nav [data-subject=tafsir]').click();
+    await page.selectOption('#books', {label: 'المیزان'});
+    await page.fill('#search', 'عدم ملکه');
+    await page.getByRole('button', {name: /مطالعهٔ المیزان/}).first().click();
+    await page.locator('#chapter option').filter({hasText: 'عدم ملکه'}).waitFor({state: 'attached'});
+    const chapter = await page.locator('#chapter option').filter({hasText: 'عدم ملکه'}).getAttribute('value');
+    await page.selectOption('#chapter', chapter);
+    for (const level of ['0', '1', '2']) {
+      await page.selectOption('#level', level);
+      assert.equal(await page.locator('#lesson article').count(), 1);
+      assert.match(await page.locator('#lesson article a').getAttribute('href'), /mizan-miz-001.html#unit-7/);
+    }
+    await page.click('#complete');
+    await page.locator('#reader [aria-label=بستن]').click();
+    await page.locator('#period [data-days="1"]').click();
+    assert.match(await page.locator('#progress').innerText(), /۱ منبع مطالعه‌شده/);
+    for (const days of ['7', '30']) {
+      await page.locator('#period [data-days="' + days + '"]').click();
+      assert.match(await page.locator('#progress').innerText(), /۱ منبع مطالعه‌شده/);
+    }
+    await page.selectOption('#minutes', '60');
+    assert.match(await page.locator('#plan').innerText(), /۳۰ دقیقه/);
+
+    await page.locator(options.isMobile ? '#quick-ask' : '#ask').click();
+    await page.fill('#question', 'عدم ملکه در سوره ملک چیست؟');
+    await page.click('#send');
+    await page.locator('#answer a[href="mizan-miz-001.html#unit-7"]').first().waitFor();
+    assert.match(await page.locator('#answer').innerText(), /کوری/);
+    await page.fill('#question', 'مفهوم زززمصدرناشناخته');
+    await page.click('#send');
+    await page.getByText('در بخش‌های بررسی‌شده شاهد کافی پیدا نشد.', {exact: false}).waitFor();
+    await page.locator('#tutor [aria-label=بستن]').click();
+    await page.click('#theme');
+    const theme = await page.locator('html').getAttribute('data-theme');
+    await page.reload();
+    assert.equal(await page.locator('html').getAttribute('data-theme'), theme);
+    assert.equal(await page.locator('#minutes').inputValue(), '60');
+    const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('academy.preview.completed')));
+    assert.deepEqual(saved, ['mizan-hub.html', 'mizan-miz-001.html']);
+
+    for (const subject of ['quran', 'tafsir', 'arabic']) {
+      await page.goto(base + '/academy-bank.html?subject=' + subject);
+      await page.waitForFunction(() => !document.querySelector('#start').disabled);
+      const status = await page.locator('#status').innerText();
+      assert.match(status, /^[1-9]\d* کارت، [1-9]\d* تست؛ 0 فایل ناموفق$/, subject);
+    }
+    await page.clock.install();
+    await page.selectOption('#duration', '10');
+    await page.click('#start');
+    await page.locator('#quiz input').first().check();
+    assert.ok(await page.locator('#timer').isVisible());
+    await page.clock.fastForward(601000);
+    assert.match(await page.locator('#status').innerText(), /درصد/);
+    assert.ok(await page.locator('#analysis a').count());
+    const attempt = await page.evaluate(() => JSON.parse(localStorage.getItem('academy.central.v1')).attempts.at(-1));
+    assert.equal(attempt.subject, 'arabic');
+    assert.equal(attempt.blank, 19);
+    assert.ok(attempt.missed.every(item => item.id && item.source));
+    assert.deepEqual(errors, []);
+  } finally {
+    await page.close();
+  }
+}
+
 async function main() {
   const browser = await chromium.launch({headless: true, executablePath: process.env.ACADEMY_CHROMIUM});
   try {
@@ -92,7 +173,9 @@ async function main() {
       isMobile: true,
       hasTouch: true,
     });
-    console.log('Desktop and mobile: 64 bank files, quiz, cards, storage retry and progress passed');
+    await verifyWorkspace(browser, {viewport: {width: 1280, height: 900}});
+    await verifyWorkspace(browser, {viewport: {width: 320, height: 844}, isMobile: true, hasTouch: true});
+    console.log('Desktop and mobile: five banks, preserved progress, timer, study levels, theme, plan and source-grounded tutor passed');
   } finally {
     await browser.close();
   }

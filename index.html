@@ -1,558 +1,96 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#123d3e"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
-<title>کتابخانهٔ درس‌ها | آکادمی علوم قرآنی</title>
-<link rel="stylesheet" href="academy-library.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#153b34">
+<title>آکادمی قرآن | فضای مطالعه</title>
+<link rel="icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<script src="academy-theme.js"></script>
+<link rel="stylesheet" href="study-workspace.css">
+<script defer src="academy-learning-engine.js"></script>
+<script type="module" src="study-workspace.js"></script>
 </head>
 <body>
-<header class="site-header"><div class="wrap mast">
-<a class="brand" href="index.html"><span aria-hidden="true">❖</span> آکادمی علوم قرآنی</a>
-<div class="mast-links"><a href="exam-1405.html">کنکور ۱۴۰۵</a><a href="practice.html">پیشخوان و کارنامه</a></div>
-</div></header>
-<main class="wrap">
-<section class="hero" aria-labelledby="page-title">
-<div class="hero-copy"><p>آمادگی کارشناسی ارشد علوم قرآن و حدیث</p>
-<h1 id="page-title">مطالعه و تمرین</h1>
-<a class="hero-link" href="#subjects">انتخاب درس <span aria-hidden="true">↓</span></a></div>
-<div class="hero-ornament" aria-hidden="true"></div>
-</section>
-<div class="workspace" id="subjects">
-<aside aria-labelledby="subjects-title"><h2 id="subjects-title">درس‌ها</h2>
-<nav aria-label="انتخاب درس"><a href="#quran" aria-current="true" data-subject="quran"><strong>علوم قرآنی</strong><small>۸ منبع</small></a>
-<a href="#tafsir" data-subject="tafsir"><strong>تفسیر</strong><small>۲ منبع</small></a>
-<a href="#arabic" data-subject="arabic"><strong>عربی</strong><small>۷ منبع</small></a>
-<a href="#hadith" data-subject="hadith"><strong>حدیث</strong><small>۶ منبع</small></a>
-<a href="#english" data-subject="english"><strong>انگلیسی</strong><small>۳ منبع</small></a></nav></aside>
-<div class="workspace-content">
-<section id="quran" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>علوم قرآنی</h2><p>وحی، نزول و تاریخ قرآن</p></div>
-<div class="training-grid" aria-label="تمرین‌های درس">
-<a class="training-card mock" href="practice.html?mode=mock&amp;lesson=quran"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=quran"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card study" href="practice.html?mode=study&amp;lesson=quran"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">۞</span><strong>آکادمی قرآن</strong></a>
+  <div class="actions"><a class="quiet" href="academy-library-legacy.html">کتابخانهٔ قبلی</a><button class="icon-button" id="theme" type="button"></button></div>
+</header>
+<div class="workspace">
+  <aside class="sidebar">
+    <h2>کتابخانه</h2>
+    <nav id="nav" aria-label="درس‌ها"></nav>
+  </aside>
+  <main id="main">
+    <div class="hero">
+      <div class="hero-art" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="eyebrow">فضای مطالعهٔ شخصی</p>
+      <h1 id="heading">پیشخوان مطالعه</h1>
+      <p>درس بخوانید، مرور کنید و برای آزمون آماده شوید.</p>
+      <a id="continue" class="primary" href="#library">رفتن به کتابخانه <span aria-hidden="true">←</span></a>
+    </div>
+    <div class="mobile-tools" aria-label="دسترسی سریع">
+      <a id="quick-ask" href="#tutor"><span aria-hidden="true">✦</span> استاد منابع</a>
+      <a id="quick-flash" href="academy-bank.html#flashcards"><span aria-hidden="true">▤</span> فلش‌کارت</a>
+      <a id="quick-exam" href="academy-bank.html#quiz-section"><span aria-hidden="true">◷</span> آزمون</a>
+    </div>
+    <section class="surface" id="library" aria-labelledby="library-heading">
+      <div class="section-head"><h2 id="library-heading">منابع آموزشی</h2><span class="muted" id="count" role="status"></span></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="جست‌وجوی کتاب، فصل یا موضوع" aria-label="جست‌وجوی کتاب، فصل یا موضوع">
+        <select id="books" aria-label="کتاب"><option value="">همهٔ کتاب‌ها</option></select>
+      </div>
+      <div id="cards"></div>
+      <button class="secondary" id="more" type="button" hidden>منابع بیشتر</button>
+    </section>
+  </main>
+  <aside class="studio" aria-label="ابزارهای مطالعه">
+    <section class="surface">
+      <h2>ابزارهای مطالعه</h2>
+      <a class="tool" id="ask" href="#tutor"><span class="tool-icon violet">✦</span><span><strong>استاد منابع</strong><small>پاسخ و مثال با ارجاع</small></span><span aria-hidden="true">‹</span></a>
+      <a class="tool" id="flash" href="academy-bank.html#flashcards"><span class="tool-icon mint">▤</span><span><strong>فلش‌کارت</strong><small>مرور فاصله‌دار</small></span><span aria-hidden="true">‹</span></a>
+      <a class="tool" id="exam" href="academy-bank.html#quiz-section"><span class="tool-icon amber">◷</span><span><strong>آزمون زمان‌دار</strong><small>پاسخ تشریحی و نقاط ضعف</small></span><span aria-hidden="true">‹</span></a>
+      <a class="tool" href="exam-1405.html"><span class="tool-icon sky">☷</span><span><strong>آزمون جامع ۱۴۰۵</strong></span><span aria-hidden="true">‹</span></a>
+    </section>
+    <section class="surface" aria-labelledby="report-heading">
+      <h2 id="report-heading">پیشرفت مطالعه</h2>
+      <div class="segments" id="period" aria-label="بازهٔ گزارش">
+        <button data-days="1" aria-pressed="false">روز</button><button data-days="7" aria-pressed="true">هفته</button><button data-days="30" aria-pressed="false">ماه</button>
+      </div>
+      <div id="progress" aria-live="polite"></div>
+      <a href="academy-learning.html">گزارش تفکیکی درس‌ها ←</a>
+    </section>
+    <section class="surface" aria-labelledby="plan-heading">
+      <h2 id="plan-heading">برنامهٔ مطالعه</h2>
+      <label for="minutes">زمان روزانه</label>
+      <select id="minutes"><option value="20">۲۰ دقیقه</option><option value="40">۴۰ دقیقه</option><option value="60">۶۰ دقیقه</option><option value="90">۹۰ دقیقه</option></select>
+      <ol id="plan"></ol>
+    </section>
+  </aside>
 </div>
-<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
-<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
-<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
-<details><summary><span>البیان، فصل نسخ · سید ابوالقاسم خویی</span><small>۴ بخش</small></summary><ul><li><a href="bayan-naskh.html">مرکز مطالعه و پیشرفت شخصی</a></li>
-<li><a href="bayan-naskh-v440.html#coverage">جدول تطبیقی</a></li>
-<li><a href="bayan-naskh-v440.html#quiz">آزمون جامع</a></li>
-<li><a href="bayan-naskh-v440.html#audit">ممیزی</a></li></ul></details>
-<details><summary><span>الاتقان · جلال‌الدین سیوطی</span><small>۵ بخش</small></summary><ul><li><a href="itqan-persian.html">الاتقان فارسی — ۲۵ بسته، درس، مرور هوشمند و آزمون <span id="itqan-persian-mini"></span></a></li><li><a href="itqan-selected.html">مرکز ۱۸ مبحث و ثبت پیشرفت مطالعه</a></li>
-<li><a href="itqan-v428.html#exam">آزمون جامع ۶۷ سؤال</a></li>
-<li><a href="itqan-majaz-supplement-v523.html#v523">درس تکمیلی</a></li>
-<li><a href="itqan-v412.html#v412">درس اصلی</a></li></ul></details>
-<details><summary><span>علوم قرآنی · محمدهادی معرفت</span><small>۵۹ بخش</small></summary><ul><li><a href="quran-sciences.html#v214">نسخه ۲۱۴: صفحات ۱–۱۰، مقدمه و پیشینه</a></li>
-<li><a href="quran-sciences.html#v215">نسخه ۲۱۵: صفحات ۱۱–۲۰، وحی</a></li>
-<li><a href="quran-sciences.html#v216">نسخه ۲۱۶: صفحات ۲۱–۳۰، اقسام و امکان وحی</a></li>
-<li><a href="quran-sciences.html#v217">نسخه ۲۱۷: صفحات ۳۱–۴۰، نقد ورقه و غرانیق</a></li>
-<li><a href="quran-sciences.html#v218">نسخه ۲۱۸: صفحات ۴۱–۵۰، امّی و کاتبان وحی</a></li>
-<li><a href="quran-sciences.html#v219">نسخه ۲۱۹: صفحات ۵۱–۶۰، زبان وحی</a></li>
-<li><a href="quran-sciences.html#v220">نسخه ۲۲۰: صفحات ۶۱–۷۰، لفظ و معنای وحی</a></li>
-<li><a href="quran-sciences.html#v221">نسخه ۲۲۱: صفحات ۷۱–۸۰، آغاز نزول قرآن</a></li>
-<li><a href="quran-sciences.html#v222">نسخه ۲۲۲: صفحات ۸۱–۹۰، نظریه‌های نزول</a></li>
-<li><a href="quran-sciences.html#v223">نسخه ۲۲۳: صفحات ۹۱–۱۰۰، نخستین و آخرین نزول و مکی/مدنی</a></li>
-<li><a href="quran-sciences.html#v224">نسخه ۲۲۴: صفحات ۱۰۱–۱۱۰، قرائن مکی و مدنی و نقد شبهات</a></li>
-<li><a href="quran-sciences.html#v225">نسخه ۲۲۵: صفحات ۱۱۱–۱۲۰، ترتیب نزول و سوره‌های اختلافی</a></li>
-<li><a href="quran-sciences.html#v226">نسخه ۲۲۶: صفحات ۱۲۱–۱۳۰، آیات استثنایی و اسباب نزول</a></li>
-<li><a href="quran-sciences.html#v227">نسخه ۲۲۷: صفحات ۱۳۱–۱۴۰، اعتبار اسباب نزول و اسامی قرآن</a></li>
-<li><a href="quran-sciences.html#v228">نسخه ۲۲۸: صفحات ۱۴۱–۱۵۰، نام‌گذاری سوره‌ها و شمار آیات</a></li>
-<li><a href="quran-sciences.html#v229">نسخه ۲۲۹: صفحات ۱۵۱–۱۶۰، جدول آیات و جمع قرآن</a></li>
-<li><a href="quran-sciences.html#v230">نسخه ۲۳۰: صفحات ۱۶۱–۱۷۰، مصاحف صحابه</a></li>
-<li><a href="quran-sciences.html#v231">نسخه ۲۳۱: صفحات ۱۷۱–۱۸۰، کمیته یکسان‌سازی مصاحف</a></li>
-<li><a href="quran-sciences.html#v232">نسخه ۲۳۲: صفحات ۱۸۱–۱۹۰، مراحل توحید و سرگذشت مصاحف</a></li>
-<li><a href="quran-sciences.html#v233">نسخه ۲۳۳: صفحات ۱۹۱–۲۰۰، رسم‌الخط عثمانی</a></li>
-<li><a href="quran-sciences.html#v234">نسخه ۲۳۴: صفحات ۲۰۱–۲۱۰، مناقشه توقیفی بودن رسم</a></li>
-<li><a href="quran-sciences.html#v235">نسخه ۲۳۵: صفحات ۲۱۱–۲۲۰، تاریخ خط و اعجام</a></li>
-<li><a href="quran-sciences.html#v236">نسخه ۲۳۶: صفحات ۲۲۱–۲۳۰، ضبط و تاریخ چاپ قرآن</a></li>
-<li><a href="quran-sciences.html#v237">نسخه ۲۳۷: صفحات ۲۳۱–۲۴۰، قراء سبعه و عوامل اختلاف</a></li>
-<li><a href="quran-sciences.html#v238">نسخه ۲۳۸: صفحات ۲۴۱–۲۵۰، قراء چهارده‌گانه و تواتر</a></li>
-<li><a href="quran-sciences.html#v239">نسخه ۲۳۹: صفحات ۲۵۱–۲۶۰، نقد تواتر و حدیث احرف سبعه</a></li>
-<li><a href="quran-sciences.html#v240">نسخه ۲۴۰: صفحات ۲۶۱–۲۷۰، تفسیر احرف سبعه و حفظ الفاظ</a></li>
-<li><a href="quran-sciences.html#v241">نسخه ۲۴۱: صفحات ۲۷۱–۲۸۰، معیار قرائت صحیح و روایات اهل بیت</a></li>
-<li><a href="quran-sciences.html#v242">نسخه ۲۴۲: صفحات ۲۸۱–۲۹۰، تدوین قرائات و انحصار سبعه</a></li>
-<li><a href="quran-sciences.html#v243">نسخه ۲۴۳: صفحات ۲۹۱–۳۰۰، نقد انحصار قرائات و ویژگی‌های روایت حفص</a></li>
-<li><a href="quran-sciences.html#v244">نسخه ۲۴۴: صفحات ۳۰۱–۳۱۰، ویژگی حفص و حجیت فقهی قرائات</a></li>
-<li><a href="quran-sciences.html#v245">نسخه ۲۴۵: صفحات ۳۱۱–۳۲۰، مبانی و اقسام نسخ</a></li>
-<li><a href="quran-sciences.html#v246">نسخه ۲۴۶: صفحات ۳۲۱–۳۳۰، نقد نسخ تلاوت و نمونه‌های نسخ حکم</a></li>
-<li><a href="quran-sciences.html#v247">نسخه ۲۴۷: صفحات ۳۳۱–۳۴۰، نسخ مشروط و آغاز محکم و متشابه</a></li>
-<li><a href="quran-sciences.html#v248">نسخه ۲۴۸: صفحات ۳۴۱–۳۵۰، محکم، متشابه، تأویل و انواع تشابه</a></li>
-<li><a href="quran-sciences.html#v249">نسخه ۲۴۹: صفحات ۳۵۱–۳۶۰، نقد تفاسیر متشابه و حکمت تشابه</a></li>
-<li><a href="quran-sciences.html#v250">نسخه ۲۵۰: صفحات ۳۶۱–۳۷۰، علم به تأویل و صفات الهی</a></li>
-<li><a href="quran-sciences.html#v251">نسخه ۲۵۱: صفحات ۳۷۱–۳۸۰، عینیت صفات و نفی تحیز</a></li>
-<li><a href="quran-sciences.html#v252">نسخه ۲۵۲: صفحات ۳۸۱–۳۹۰، رؤیت و جبر و اختیار</a></li>
-<li><a href="quran-sciences.html#v253">نسخه ۲۵۳: صفحات ۳۹۱–۴۰۰، خذلان و آغاز وجوه و نظائر</a></li>
-<li><a href="quran-sciences.html#v254">نسخه ۲۵۴: صفحات ۴۰۱–۴۱۰، اقسام وجوه و نظائر</a></li>
-<li><a href="quran-sciences.html#v255">نسخه ۲۵۵: صفحات ۴۱۱–۴۲۰، آغاز اعجاز قرآن</a></li>
-<li><a href="quran-sciences-part2.html#v256">نسخه ۲۵۶: صفحات ۴۲۱–۴۳۰، تشخیص اعجاز و بلاغت</a></li>
-<li><a href="quran-sciences-part2.html#v257">نسخه ۲۵۷: صفحات ۴۳۱–۴۴۰، وجوه اعجاز و صرفه</a></li>
-<li><a href="quran-sciences-part2.html#v258">نسخه ۲۵۸: صفحات ۴۴۱–۴۵۰، تحدی و ابعاد اعجاز</a></li>
-<li><a href="quran-sciences-part2.html#v259">نسخه ۲۵۹: صفحات ۴۵۱–۴۶۰، گزینش واژه، قصاص و نظم‌آهنگ</a></li>
-<li><a href="quran-sciences-part2.html#v260">نسخه ۲۶۰: صفحات ۴۶۱–۴۷۰، نظم‌آهنگ درونی و فواصل</a></li>
-<li><a href="quran-sciences-part2.html#v261">نسخه ۲۶۱: صفحات ۴۷۱–۴۸۰، ترتیل و غنا</a></li>
-<li><a href="quran-sciences-part2.html#v262">نسخه ۲۶۲: صفحات ۴۸۱–۴۹۰، آرای فقیهان و وحدت موضوعی</a></li>
-<li><a href="quran-sciences-part2.html#v263">نسخه ۲۶۳: صفحات ۴۹۱–۵۰۰، وحدت سیاق، تشبیه و اعجاز علمی</a></li>
-<li><a href="quran-sciences-part2.html#v264">نسخه ۲۶۴: صفحات ۵۰۱–۵۱۰، ضوابط اعجاز علمی و رتق و فتق</a></li>
-<li><a href="quran-sciences-part2.html#v265">نسخه ۲۶۵: صفحات ۵۱۱–۵۲۰، تنفس، آب، جو و آغاز اعجاز تشریعی</a></li>
-<li><a href="quran-sciences-part2.html#v266">نسخه ۲۶۶: صفحات ۵۲۱–۵۳۰، معارف و احکام، صفات و انبیا</a></li>
-<li><a href="quran-sciences-part2.html#v267">نسخه ۲۶۷: صفحات ۵۳۱–۵۴۰، تزکیه و آغاز دفع شبهه تحریف</a></li>
-<li><a href="quran-sciences-part2.html#v268">نسخه ۲۶۸: صفحات ۵۴۱–۵۵۰، دلایل نفی تحریف و آرای علما</a></li>
-<li><a href="quran-sciences-part2.html#v269">نسخه ۲۶۹: صفحات ۵۵۱–۵۶۰، نقد روایات و الفرقان</a></li>
-<li><a href="quran-sciences-part2.html#v270">نسخه ۲۷۰: صفحات ۵۶۱–۵۷۰، روایات امامیه و فصل الخطاب</a></li>
-<li><a href="quran-sciences-part2.html#v271">نسخه ۲۷۱: صفحات ۵۷۱–۵۸۰، پایان فصل تحریف</a></li>
-<li><a href="quran-sciences-part2.html#marefat-final">نسخه ۲۷۲: پیمایش ۵۸۴/۵۸۴ و ممیزی ساختاری نهایی</a></li></ul></details>
-<details><summary><span>اسباب‌النزول · سید محمدباقر حجتی</span><small>۱۴ بخش</small></summary><ul><li><a href="asbab-nuzul-v484.html#v484">نسخه ۴۸۴ — آغاز اسباب نزول حجتی</a></li>
-<li><a href="asbab-nuzul-v485.html#v485">نسخه ۴۸۵ — پایان هل أتی، عبس و آغاز مسجد ضرار</a></li>
-<li><a href="asbab-nuzul-v486.html#v486">نسخه ۴۸۶ — پرسش‌ها، استفهام و فواید اسباب نزول</a></li>
-<li><a href="asbab-nuzul-v487.html#v487">نسخه ۴۸۷ — فواید چهارم تا آغاز ششم اسباب نزول</a></li>
-<li><a href="asbab-nuzul-v488.html#v488">نسخه ۴۸۸ — پایان فواید، عموم لفظ، لعان و افک</a></li>
-<li><a href="asbab-nuzul-v489.html#v489">نسخه ۴۸۹ — پایان آیات افک و نقد روایات</a></li>
-<li><a href="asbab-nuzul-v490.html#v490">نسخه ۴۹۰ — پایان نقد افک، عموم لفظ و الاتقی</a></li>
-<li><a href="asbab-nuzul-v491.html#v491">نسخه ۴۹۱ — ابوالدحداح، شبیه سبب و مصادر</a></li>
-<li><a href="asbab-nuzul-v492.html#v492">نسخه ۴۹۲ — تعابیر و ترجیح اسباب متعدد</a></li>
-<li><a href="asbab-nuzul-v493.html#v493">نسخه ۴۹۳ — ترجیح روایات قبله و اسراء، حقیقت روح</a></li>
-<li><a href="asbab-nuzul-v494.html#v494">نسخه ۴۹۴ — لعان، استغفار و تکرار نزول</a></li>
-<li><a href="asbab-nuzul-v495.html#v495">نسخه ۴۹۵ — تلاوت و نزول، قدر، جبرئیل و وحدت سبب</a></li>
-<li><a href="asbab-nuzul-v496.html#v496">نسخه ۴۹۶ — نساء۳۲، عذر جهاد و آغاز توبه۷۴</a></li>
-<li><a href="asbab-nuzul-v497.html#v497">نسخه ۴۹۷ — پایان اسباب نزول حجتی</a></li></ul></details>
-<details><summary><span>تلخیص تاریخ قرآن حجتی</span><small>۱ بخش</small></summary><ul><li><a href="quran-history-hojjati-v498.html#v498">نسخه ۴۹۸ — خلاصه تاریخ قرآن حجتی</a></li></ul></details>
-<details><summary><span>تلخیص تاریخ قرآن رامیار</span><small>۱۰ بخش</small></summary><ul><li><a href="quran-history-ramyar-v499.html#v499">نسخه ۴۹۹ — آغاز تلخیص تاریخ قرآن رامیار</a></li>
-<li><a href="quran-history-ramyar-v500.html#v500">نسخه ۵۰۰ — چگونگی وحی، حدیث قدسی و نقد غرانیق</a></li>
-<li><a href="quran-history-ramyar-v501.html#v501">نسخه ۵۰۱ — سهوالنبی، نبوت و رسالت، مراحل نزول</a></li>
-<li><a href="quran-history-ramyar-v502.html#v502">نسخه ۵۰۲ — نزول تدریجی، تألیف نبوی و آغاز جمع ابوبکر</a></li>
-<li><a href="quran-history-ramyar-v503.html#v503">نسخه ۵۰۳ — جمع ابوبکر، مصاحف شخصی، عمر و اتحاد مصاحف عثمان</a></li>
-<li><a href="quran-history-ramyar-v504.html#v504">نسخه ۵۰۴ — پایان اتحاد مصاحف، امی بودن و رسم المصحف</a></li>
-<li><a href="quran-history-ramyar-v505.html#v505">نسخه ۵۰۵ — اعجام، آیه‌ها و سوره‌ها</a></li>
-<li><a href="quran-history-ramyar-v506.html#v506">نسخه ۵۰۶ — مکی و مدنی، سبب نزول و آغاز ترجمه</a></li>
-<li><a href="quran-history-ramyar-v507.html#v507">نسخه ۵۰۷ — پایان ترجمه و پیوست آزمون</a></li>
-<li><a href="quran-history-ramyar-v508.html#v508">آزمون کامل حجتی و پایان منبع</a></li></ul></details>
-<details><summary><span>تاریخ قرآن · محمود رامیار</span><small>۱۴ بخش</small></summary><ul><li><a href="quran-history-ramyar-original-v509.html#v509">افزوده‌های اصل</a></li>
-<li><a href="quran-history-ramyar-original-v510.html#v510">نسخه ۵۱۰ — اصل رامیار، افزوده‌های نام‌های قرآن</a></li>
-<li><a href="quran-history-ramyar-original-v511.html#v511">نسخه ۵۱۱ — اصل رامیار، کاربردهای قرآن، فرقان و کتاب</a></li>
-<li><a href="quran-history-ramyar-original-v512.html#v512">نسخه ۵۱۲ — اصل رامیار، پایان نام‌ها و آغاز وحی</a></li>
-<li><a href="quran-history-ramyar-original-v513.html#v513">نسخه ۵۱۳ — اصل رامیار، حنیفیت و رؤیای صادقه</a></li>
-<li><a href="quran-history-ramyar-original-v514.html#v514">نسخه ۵۱۴ — اصل رامیار، تاریخ بعثت و جبرئیل</a></li>
-<li><a href="quran-history-ramyar-original-v515.html#v515">نسخه ۵۱۵ — اصل رامیار، جبرئیل و بازگشت از حرا</a></li>
-<li><a href="quran-history-ramyar-original-v516.html#v516">نسخه ۵۱۶ — اصل رامیار، ورقه و فترت وحی</a></li>
-<li><a href="quran-history-ramyar-original-v517.html#v517">نسخه ۵۱۷ — اصل رامیار، نبوت و وحی تطبیقی</a></li>
-<li><a href="quran-history-ramyar-original-v518.html#v518">نسخه ۵۱۸ — اصل رامیار، شهادت بر وحی و حدیث قدسی</a></li>
-<li><a href="quran-history-ramyar-original-v519.html#v519">نسخه ۵۱۹ — اصل رامیار، الهام و زمینه نقد غرانیق</a></li>
-<li><a href="quran-history-ramyar-original-v520.html#v520">نسخه ۵۲۰ — اصل رامیار، در مدار وحی و الهام</a></li>
-<li><a href="quran-history-ramyar-original-v521.html#v521">نسخه ۵۲۱ — اصل رامیار، نقد دعوی اقتباس و آغاز در مدار وحی</a></li>
-<li><a href="quran-history-ramyar-original-v522.html#v522">چاپی۱۱۷–۱۲۵</a></li></ul></details>
-<details><summary><span>تاریخ قرآن · سید محمدباقر حجتی</span><small>۱۸ بخش</small></summary><ul><li><a href="hojjati-academy.html"><strong>ورود به کتابخانه کامل حجتی — ۴۶ بسته، فلش‌کارت و آزمون</strong></a></li><li><a href="hojjati-history-hqt-001.html">HQT-001 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-002.html">HQT-002 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-003.html">HQT-003 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-004.html">HQT-004 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-005.html">HQT-005 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-006.html">HQT-006 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-007.html">HQT-007 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-008.html">HQT-008 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-009.html">HQT-009 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-010.html">HQT-010 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-011.html">HQT-011 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-012.html">HQT-012 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-013.html">HQT-013 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-014.html">HQT-014 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-015.html">HQT-015 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-016.html">HQT-016 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-017.html">HQT-017 | تاریخ قرآن حجتی</a></li>
-<li><a href="hojjati-history-hqt-018.html">HQT-018 | تاریخ قرآن حجتی</a></li></ul></details>
-</section>
-<section id="tafsir" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>تفسیر</h2><p>مطالعهٔ آیات و دیدگاه مفسران</p></div>
-<div class="training-grid" aria-label="تمرین‌های درس">
-<a class="training-card mock" href="practice.html?mode=mock&amp;lesson=tafsir"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=tafsir"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card study" href="practice.html?mode=study&amp;lesson=tafsir"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
-</div>
-<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
-<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
-<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
-<details><summary><span>المیزان · علامه طباطبایی</span><small>۵۷ بخش</small></summary><ul><li><a href="tafsir-sciences.html#v340">صفحه تخصصی تفسیر و آزمون</a></li>
-<li><a href="tafsir-sciences.html#v341">درس‌نامه و آزمون</a></li>
-<li><a href="tafsir-sciences.html#v342">درس‌نامه و آزمون</a></li>
-<li><a href="tafsir-sciences.html#v343">نسخه ۳۴۳ — پایان سوره ق و آغاز ذاریات</a></li>
-<li><a href="tafsir-sciences.html#v343-audit">ماتریس ۴۵ آیه ق</a></li>
-<li><a href="tafsir-sciences.html#v344">نسخه ۳۴۴ — تقوا، توحید ربوبی و رزق در ذاریات</a></li>
-<li><a href="tafsir-sciences.html#v345">نسخه ۳۴۵ — قصص انبیا و توحید در ذاریات</a></li>
-<li><a href="tafsir-sciences.html#v346">نسخه ۳۴۶ — غرض خلقت، پایان ذاریات و آغاز طور</a></li>
-<li><a href="tafsir-sciences.html#v346-audit">ماتریس۶۰ آیه</a></li>
-<li><a href="tafsir-sciences.html#v347">نسخه ۳۴۷ — طور، سوگندها و جزا</a></li>
-<li><a href="tafsir-sciences.html#v348">نسخه ۳۴۸ — طور، خانواده و نبوت</a></li>
-<li><a href="tafsir-sciences.html#v349">نسخه ۳۴۹ — پایان طور و آغاز نجم</a></li>
-<li><a href="tafsir-sciences.html#v349-audit">ممیزی۴۹ آیه</a></li>
-<li><a href="tafsir-sciences.html#v350">نسخه ۳۵۰ — نجم، وحی و رؤیت قلبی</a></li>
-<li><a href="tafsir-sciences.html#v351">نسخه ۳۵۱ — نجم، معراج، شفاعت و معرفت</a></li>
-<li><a href="tafsir-sciences.html#v352">نسخه ۳۵۲ — نجم، سعی، اختیار و ربوبیت</a></li>
-<li><a href="tafsir-sciences.html#v353">نسخه ۳۵۳ — پایان نجم و آغاز قمر</a></li>
-<li><a href="tafsir-sciences.html#v353-audit">ماتریس نجم</a></li>
-<li><a href="tafsir-sciences.html#v354">نسخه ۳۵۴ — قمر، معجزه و اشکالات</a></li>
-<li><a href="tafsir-sciences.html#v355">نسخه ۳۵۵ — قمر، نوح و عاد، سعادت و نحوست ایام</a></li>
-<li><a href="tafsir-sciences.html#v356">نسخه ۳۵۶ — قمر، نجوم، طیره و ثمود</a></li>
-<li><a href="tafsir-sciences.html#v357">نسخه ۳۵۷ — پایان قصص قمر و قدر</a></li>
-<li><a href="tafsir-sciences.html#v450">نسخه ۴۵۰ — ادامه المیزان، پایان قمر و آغاز الرحمن</a></li>
-<li><a href="tafsir-sciences.html#v451">نسخه ۴۵۱ — الرحمن، بیان، میزان و فنا</a></li>
-<li><a href="tafsir-sciences.html#v452">نسخه ۴۵۲ — الرحمن، حساب و خوف مقام</a></li>
-<li><a href="tafsir-sciences.html#v453">نسخه ۴۵۳ — پایان الرحمن و آغاز واقعه</a></li>
-<li><a href="tafsir-sciences.html#v454">نسخه ۴۵۴ — واقعه، سابقون و مقربان</a></li>
-<li><a href="tafsir-sciences.html#v455">نسخه ۴۵۵ — واقعه، اصحاب یمین و شمال و نقد نسخ</a></li>
-<li><a href="tafsir-sciences.html#v456">نسخه ۴۵۶ — واقعه، برهان معاد و ربوبیت</a></li>
-<li><a href="tafsir-sciences.html#v457">نسخه ۴۵۷ — پایان واقعه و آغاز حدید</a></li>
-<li><a href="tafsir-sciences.html#v458">نسخه ۴۵۸ — حدید، انفاق و توحید</a></li>
-<li><a href="tafsir-sciences.html#v459">نسخه ۴۵۹ — حدید، ایمان و انفاق و نور قیامت</a></li>
-<li><a href="tafsir-sciences.html#v460">نسخه ۴۶۰ — حدید، نفاق، خشوع، صدیقین و دنیا</a></li>
-<li><a href="tafsir-sciences.html#v461">نسخه ۴۶۱ — حدید، دنیا، تقدیر و قسط</a></li>
-<li><a href="tafsir-sciences.html#v462">نسخه ۴۶۲ — پایان حدید و آغاز مجادله</a></li>
-<li><a href="tafsir-sciences.html#v463">نسخه ۴۶۳ — مجادله، ظهار و نجوا</a></li>
-<li><a href="tafsir-sciences.html#v464">نسخه ۴۶۴ — مجادله، علم، صدقه نجوا و حزب الله</a></li>
-<li><a href="tafsir-sciences.html#v465">نسخه ۴۶۵ — پایان مجادله، آغاز حشر و فیء</a></li>
-<li><a href="tafsir-sciences.html#v466">نسخه ۴۶۶ — حشر، فیء، ایثار و نفاق</a></li>
-<li><a href="tafsir-sciences.html#v467">نسخه ۴۶۷ — حشر، تمثیل‌ها و محاسبه نفس</a></li>
-<li><a href="tafsir-sciences.html#v468">نسخه ۴۶۸ — پایان حشر و آغاز ممتحنه</a></li>
-<li><a href="tafsir-sciences.html#v469">نسخه ۴۶۹ — ممتحنه، اسوه ابراهیم و عدالت</a></li>
-<li><a href="tafsir-sciences.html#v470">نسخه ۴۷۰ — ممتحنه، مهاجرت، بیعت و نکاح</a></li>
-<li><a href="tafsir-sciences.html#v471">نسخه ۴۷۱ — پایان ممتحنه و صف، زیغ و بشارت احمد</a></li>
-<li><a href="tafsir-sciences.html#v472">نسخه ۴۷۲ — پایان صف و آغاز جمعه، نور و تجارت</a></li>
-<li><a href="tafsir-sciences.html#v473">نسخه ۴۷۳ — جمعه، بعثت، تعلیم و تزکیه</a></li>
-<li><a href="tafsir-sciences.html#v474">نسخه ۴۷۴ — پایان جمعه و تعلیم حکمت</a></li>
-<li><a href="tafsir-sciences.html#v475">نسخه ۴۷۵ — منافقون، کذب مخبری و عزت</a></li>
-<li><a href="tafsir-sciences.html#v476">نسخه ۴۷۶ — پایان منافقون و آغاز تغابن</a></li>
-<li><a href="tafsir-sciences.html#v477">نسخه ۴۷۷ — تغابن، معاد و یوم التغابن</a></li>
-<li><a href="tafsir-sciences.html#v478">نسخه ۴۷۸ — تغابن، اذن و تقوا</a></li>
-<li><a href="tafsir-sciences.html#v479">نسخه ۴۷۹ — پایان تغابن و آغاز طلاق</a></li>
-<li><a href="tafsir-sciences.html#v480">نسخه ۴۸۰ — طلاق، نفقه و حساب شدید</a></li>
-<li><a href="tafsir-sciences.html#v481">نسخه ۴۸۱ — پایان طلاق و آغاز تحریم</a></li>
-<li><a href="tafsir-sciences.html#v482">نسخه ۴۸۲ — تحریم، تجسم اعمال و توبه نصوح</a></li>
-<li><a href="tafsir-sciences.html#v483">نسخه ۴۸۳ — پایان تحریم و منبع ق تا تحریم</a></li>
-<li><a href="mizan-miz-001.html">المیزان MIZ-001 | ملک</a></li></ul></details>
-<details><summary><span>مجمع‌البیان · فضل بن حسن طبرسی</span><small>۸۹ بخش</small></summary><ul><li><a href="majma-study-hub.html"><strong>ورود به کتابخانه کامل مجمع‌البیان — مطالعه، مرور و آزمون</strong></a></li><li><a href="majma-albayan-v524.html#v524">درس اصلی مجمع</a></li>
-<li><a href="majma-albayan-v525.html#v525">نسخه۵۲۵ — مجمع‌البیان، ق۸–۱۱ و آغاز اصحاب رس</a></li>
-<li><a href="majma-albayan-v526.html#v526">نسخه۵۲۶ — مجمع‌البیان، تکمیل ق۱۲–۲۰</a></li>
-<li><a href="majma-albayan-v527.html#v527">نسخه۵۲۷ — مجمع‌البیان، ق۲۱–۲۹ و آغاز ق۳۰</a></li>
-<li><a href="majma-albayan-v528.html#v528">نسخه۵۲۸ — مجمع‌البیان، تکمیل ق۳۰–۳۶ و آغاز ق۳۷</a></li>
-<li><a href="majma-albayan-v529.html#v529">نسخه۵۲۹ — مجمع‌البیان، ق۳۷–۴۴ و آغاز ق۴۵</a></li>
-<li><a href="majma-albayan-v530.html#v530">نسخه۵۳۰ — پایان ق و آغاز ذاریات</a></li>
-<li><a href="majma-albayan-v531.html#v531">نسخه۵۳۱ — ذاریات۸–۱۹</a></li>
-<li><a href="majma-albayan-v532.html#v532">نسخه۵۳۲ — تکمیل محروم، ذاریات۲۰–۲۸ و آغاز۲۹</a></li>
-<li><a href="majma-albayan-v533.html#v533">نسخه۵۳۳ — ذاریات۲۹–۴۴ و آغاز۴۵</a></li>
-<li><a href="majma-albayan-v534.html#v534">نسخه۵۳۴ — ذاریات۴۵–۵۵ و آغاز۵۶</a></li>
-<li><a href="majma-albayan-v535.html#v535">نسخه۵۳۵ — پایان ذاریات و آغاز طور</a></li>
-<li><a href="majma-albayan-v536.html#v536">نسخه۵۳۶ — طور۹–۲۰ و آغاز۲۱</a></li>
-<li><a href="majma-albayan-v537.html#v537">نسخه۵۳۷ — تکمیل طور۲۱–۳۱ و آغاز۳۲</a></li>
-<li><a href="majma-albayan-v538.html#v538">نسخه۵۳۸ — طور۳۲–۴۷ و آغاز۴۸</a></li>
-<li><a href="majma-albayan-v539.html#v539">نسخه۵۳۹ — پایان طور و آغاز نجم</a></li>
-<li><a href="majma-albayan-v540.html#v540">نسخه۵۴۰ — تکمیل نجم۱–۱۰ و مقدمات۱۱–۲۰</a></li>
-<li><a href="majma-albayan-v541.html#v541">نسخه۵۴۱ — رؤیت، سدره و نقد شرک</a></li>
-<li><a href="majma-albayan-v542.html#v542">نسخه۵۴۲ — شفاعت، ظن و علم</a></li>
-<li><a href="majma-albayan-v543.html#v543">نسخه۵۴۳ — لمم، علم خدا و مسئولیت فردی</a></li>
-<li><a href="majma-albayan-v544.html#v544">نسخه۵۴۴ — سعی، نیابت، قرائت و ربوبیت</a></li>
-<li><a href="majma-albayan-v545.html#v545">نسخه۵۴۵ — پایان نجم و محدوده منتخب جلد۲۳</a></li>
-<li><a href="majma-albayan-v546.html#v546">نسخه۵۴۶ — آغاز قمر در جلد۲۴</a></li>
-<li><a href="majma-albayan-v547.html#v547">نسخه۵۴۷ — قمر۲–۱۰ و دعای نوح</a></li>
-<li><a href="majma-albayan-v548.html#v548">نسخه۵۴۸ — قمر۱۱–۲۱، نوح و عاد</a></li>
-<li><a href="majma-albayan-v549.html#v549">نسخه۵۴۹ — ثمود و آغاز لوط در قمر</a></li>
-<li><a href="majma-albayan-v550.html#v550">نسخه۵۵۰ — لوط، فرعون و قدر</a></li>
-<li><a href="majma-albayan-v551.html#v551">نسخه۵۵۱ — پایان قمر و آغاز الرحمن</a></li>
-<li><a href="majma-albayan-v552.html#v552">نسخه۵۵۲ — الرحمن۲–۱۳؛ تعلیم، بیان و میزان</a></li>
-<li><a href="majma-albayan-v553.html#v553">نسخه۵۵۳ — الرحمن۱۴–۲۲؛ خلقت و بحرین</a></li>
-<li><a href="majma-albayan-v554.html#v554">نسخه۵۵۴ — الرحمن۲۲–۳۰؛ فنا، وجه رب و شأن</a></li>
-<li><a href="majma-albayan-v555.html#v555">نسخه۵۵۵ — الرحمن۳۱–۳۵؛ ثقلان و سلطان</a></li>
-<li><a href="majma-albayan-v556.html#v556">نسخه۵۵۶ — الرحمن۳۵–۵۰؛ قیامت و دو بهشت</a></li>
-<li><a href="majma-albayan-v557.html#v557">نسخه۵۵۷ — الرحمن۵۰–۶۲؛ احسان و مراتب بهشت</a></li>
-<li><a href="majma-albayan-v558.html#v558">نسخه۵۵۸ — پایان الرحمن و آغاز واقعه</a></li>
-<li><a href="majma-albayan-v559.html#v559">نسخه۵۵۹ — واقعه۱–۱۴؛ سه گروه و سابقون</a></li>
-<li><a href="majma-albayan-v560.html#v560">نسخه۵۶۰ — واقعه۱۴–۲۶؛ نعمت‌های مقربان</a></li>
-<li><a href="majma-albayan-v561.html#v561">نسخه۵۶۱ — واقعه۲۷–۴۰؛ اصحاب یمین</a></li>
-<li><a href="majma-albayan-v562.html#v562">نسخه۵۶۲ — واقعه۴۱–۵۶؛ اصحاب شمال و آغاز احتجاج</a></li>
-<li><a href="majma-albayan-v563.html#v563">نسخه۵۶۳ — واقعه۵۷–۷۴ و آغاز۷۵–۸۷</a></li>
-<li><a href="majma-albayan-v564.html#v564">نسخه۵۶۴ — واقعه۷۵–۸۷ و مقدمات۸۸–۹۶</a></li>
-<li><a href="majma-albayan-v565.html#v565">نسخه۵۶۵ — پایان واقعه و آغاز حدید</a></li>
-<li><a href="majma-albayan-v566.html#v566">نسخه۵۶۶ — حدید۲–۹ و آغاز۱۰</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v566.md">متن آموزشی نسخهٔ ۵۶۶ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v567.md">متن آموزشی نسخهٔ ۵۶۷ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v568.md">متن آموزشی نسخهٔ ۵۶۸ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v569.md">متن آموزشی نسخهٔ ۵۶۹ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v570.md">متن آموزشی نسخهٔ ۵۷۰ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v571.md">متن آموزشی نسخهٔ ۵۷۱ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v572.md">متن آموزشی نسخهٔ ۵۷۲ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v573.md">متن آموزشی نسخهٔ ۵۷۳ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v574.md">متن آموزشی نسخهٔ ۵۷۴ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v575.md">متن آموزشی نسخهٔ ۵۷۵ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v576.md">متن آموزشی نسخهٔ ۵۷۶ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v577.md">متن آموزشی نسخهٔ ۵۷۷ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v578.md">متن آموزشی نسخهٔ ۵۷۸ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v579.md">متن آموزشی نسخهٔ ۵۷۹ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v580.md">متن آموزشی نسخهٔ ۵۸۰ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v581.md">متن آموزشی نسخهٔ ۵۸۱ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v582.md">متن آموزشی نسخهٔ ۵۸۲ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v583.md">متن آموزشی نسخهٔ ۵۸۳ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v584.md">متن آموزشی نسخهٔ ۵۸۴ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v585.md">متن آموزشی نسخهٔ ۵۸۵ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v586.md">متن آموزشی نسخهٔ ۵۸۶ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v587.md">متن آموزشی نسخهٔ ۵۸۷ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v588.md">متن آموزشی نسخهٔ ۵۸۸ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v589.md">متن آموزشی نسخهٔ ۵۸۹ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v590.md">متن آموزشی نسخهٔ ۵۹۰ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v591.md">متن آموزشی نسخهٔ ۵۹۱ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v592.md">متن آموزشی نسخهٔ ۵۹۲ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v593.md">متن آموزشی نسخهٔ ۵۹۳ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v594.md">متن آموزشی نسخهٔ ۵۹۴ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v595.md">متن آموزشی نسخهٔ ۵۹۵ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v596.md">متن آموزشی نسخهٔ ۵۹۶ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v597.md">متن آموزشی نسخهٔ ۵۹۷ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v598.md">متن آموزشی نسخهٔ ۵۹۸ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v599.md">متن آموزشی نسخهٔ ۵۹۹ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v600.md">متن آموزشی نسخهٔ ۶۰۰ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v601.md">متن آموزشی نسخهٔ ۶۰۱ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v602.md">متن آموزشی نسخهٔ ۶۰۲ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v603.md">متن آموزشی نسخهٔ ۶۰۳ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v604.md">متن آموزشی نسخهٔ ۶۰۴ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v605.md">متن آموزشی نسخهٔ ۶۰۵ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v606.md">متن آموزشی نسخهٔ ۶۰۶ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v607.md">متن آموزشی نسخهٔ ۶۰۷ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v608.md">متن آموزشی نسخهٔ ۶۰۸ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v609.md">متن آموزشی نسخهٔ ۶۰۹ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v610.md">متن آموزشی نسخهٔ ۶۱۰ در گیت‌هاب</a></li>
-<li><a href="https://github.com/amirmahdavi1/quran-ai-academy/blob/parallel-tafsir-majma/docs/tafsir/majma/v611.md">متن آموزشی نسخهٔ ۶۱۱ در گیت‌هاب</a></li></ul></details>
-</section>
-<section id="arabic" class="subject"><div class="section-head"><div><h2>عربی</h2><p>صرف، نحو و فنون ترجمه</p></div><a href="arabic-hub.html">پیشخوان عربی</a></div>
-<div class="training-grid" aria-label="تمرین‌های درس">
-<a class="training-card mock" href="practice.html?mode=mock&amp;lesson=arabic"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=arabic"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card study" href="practice.html?mode=study&amp;lesson=arabic"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
-</div>
-<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
-<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
-<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
-<details><summary><span>شرح مبادی العربیة ۳</span><small>۱ بخش</small></summary><ul><li><a href="audit-122-123.html">درس‌نامه و تمرین‌ها</a></li></ul></details>
-<details><summary><span>مبادی العربیة ۴</span><small>۱ بخش</small></summary><ul><li><a href="mabadi4.html">درس‌نامه و تمرین‌ها</a></li></ul></details>
-<details><summary><span>خلاصهٔ صرف</span><small>۶ بخش</small></summary><ul><li><a href="arabic-sarf-001.html">SARF-001 | خلاصه صرف</a></li>
-<li><a href="arabic-sarf-002.html">SARF-002 | خلاصه صرف</a></li>
-<li><a href="arabic-sarf-003.html">SARF-003 | خلاصه صرف</a></li>
-<li><a href="arabic-sarf-004.html">SARF-004 | خلاصه صرف</a></li>
-<li><a href="arabic-sarf-005.html">SARF-005 | خلاصه صرف</a></li>
-<li><a href="arabic-sarf-006.html">SARF-006 | پایان خلاصه صرف</a></li></ul></details>
-<details><summary><span>مکمل صرف و نحو</span><small>۱۲ بخش</small></summary><ul><li><a href="arabic-complement-001.html">COMP-001 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-002.html">COMP-002 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-003.html">COMP-003 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-004.html">COMP-004 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-005.html">COMP-005 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-006.html">COMP-006 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-007.html">COMP-007 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-008.html">COMP-008 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-009.html">COMP-009 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-010.html">COMP-010 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-011.html">COMP-011 | مکمل صرف و نحو</a></li>
-<li><a href="arabic-complement-012.html">COMP-012 | پایان پیمایش مکمل صرف و نحو</a></li></ul></details>
-<details><summary><span>فنون ترجمهٔ عربی</span><small>۳ بخش</small></summary><ul><li><a href="arabic-translation-ar001.html">فنون ترجمه عربی AR-001</a></li>
-<li><a href="arabic-translation-ar002.html">فنون ترجمه عربی AR-002</a></li>
-<li><a href="arabic-translation-ar003.html">فنون ترجمه عربی AR-003</a></li></ul></details>
-<details><summary><span>اعراب‌گذاری</span><small>۱ بخش</small></summary><ul><li><a href="arabic-vocalization-voc001.html">اعراب‌گذاری VOC-001</a></li></ul></details>
-<details><summary><span>۸۰۰۰ فعل عربی</span><small>۱۸ بخش</small></summary><ul><li><a href="arabic-verbs-comp-001.html">VERB-COMP-001</a></li>
-<li><a href="arabic-verbs-comp-002.html">VERB-COMP-002</a></li>
-<li><a href="arabic-verbs-comp-003.html">VERB-COMP-003</a></li>
-<li><a href="arabic-verbs-verb-001.html">VERB-001 | ۸۰۰۰ فعل عربی</a></li>
-<li><a href="arabic-verbs-verb-002.html">VERB-002 افعال معتل</a></li>
-<li><a href="arabic-verbs-verb-003.html">VERB-003 | افعال مهموز</a></li>
-<li><a href="arabic-verbs-verb-004.html">VERB-004 | مثال و لفیف و تفعیل</a></li>
-<li><a href="arabic-verbs-verb-005.html">VERB-005 | ثلاثی مزید</a></li>
-<li><a href="arabic-verbs-verb-006.html">VERB-006 | رباعی و ابواب مزید</a></li>
-<li><a href="arabic-verbs-verb-007.html">VERB-007 | افتعال و استفعال</a></li>
-<li><a href="arabic-verbs-verb-008.html">VERB-008 | گزیده فهرست افعال</a></li>
-<li><a href="arabic-verbs-verb-009.html">VERB-009 | فهرست افعال ۸۱–۹۰</a></li>
-<li><a href="arabic-verbs-verb-010.html">VERB-010 | فهرست افعال ۹۱–۱۰۰</a></li>
-<li><a href="arabic-verbs-verb-011.html">VERB-011 | فهرست افعال ۱۰۱–۱۱۰</a></li>
-<li><a href="arabic-verbs-verb-012.html">VERB-012 | فهرست افعال ۱۱۱–۱۲۰</a></li>
-<li><a href="arabic-verbs-verb-013.html">VERB-013 | فهرست افعال ۱۲۱–۱۳۰</a></li>
-<li><a href="arabic-verbs-verb-014.html">VERB-014 | فهرست افعال ۱۳۱–۱۴۰</a></li>
-<li><a href="arabic-verbs-verb-015.html">VERB-015 | فهرست افعال ۱۴۱–۱۵۰</a></li></ul></details>
-</section>
-<section id="hadith" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>حدیث</h2><p>درایه، رجال و فهم حدیث</p></div>
-<div class="training-grid" aria-label="تمرین‌های درس">
-<a class="training-card mock" href="practice.html?mode=mock&amp;lesson=hadith"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=hadith"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card study" href="practice.html?mode=study&amp;lesson=hadith"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
-</div>
-<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
-<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
-<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
-<details><summary><span>تلخیص درایة‌الحدیث · شادی نفیسی</span><small>۷ بخش</small></summary><ul><li><a href="hadith-sciences.html#v274">مبانی و اصطلاحات</a></li>
-<li><a href="hadith-sciences.html#v275">حجیت و اقسام خبر</a></li>
-<li><a href="hadith-sciences.html#v276">طرق و اصطلاحات</a></li>
-<li><a href="hadith-sciences.html#v299">نسخه ۲۹۹ — اتصال و انقطاع سند، تدلیس و ساختار سند</a></li>
-<li><a href="hadith-sciences.html#v300">نسخه ۳۰۰ — اختلاف نقل سند و متن، تعارض و مؤیدات حدیث</a></li>
-<li><a href="hadith-sciences.html#v301">نسخه ۳۰۱ — پذیرش خبر، طرق تحمل و گونه‌های کتاب حدیث</a></li>
-<li><a href="hadith-sciences.html#v302">نسخه ۳۰۲ — پایان پیمایش تلخیص درایه و ممیزی</a></li></ul></details>
-<details><summary><span>تاریخ عمومی حدیث · مجید معارف</span><small>۲۲ بخش</small></summary><ul><li><a href="hadith-sciences.html#v277">نسخه ۲۷۷ — آغاز تاریخ عمومی حدیث مجید معارف</a></li>
-<li><a href="hadith-sciences.html#v278">نسخه ۲۷۸ — تدوین در عصر عباسی، موطأ و مسند</a></li>
-<li><a href="hadith-sciences.html#v279">نسخه ۲۷۹ — مسند احمد، صحاح سته و صحیح بخاری</a></li>
-<li><a href="hadith-sciences.html#v280">نسخه ۲۸۰ — صحیح مسلم، ملاک‌ها و نقد صحیحین، سنن</a></li>
-<li><a href="hadith-sciences.html#v281">نسخه ۲۸۱ — ترمذی، نسائی، تأخیر تدوین و آغاز تاریخ حدیث شیعه</a></li>
-<li><a href="hadith-sciences.html#v282">نسخه ۲۸۲ — دوره‌بندی حدیث شیعه، قرن اول و کتاب جامعه</a></li>
-<li><a href="hadith-sciences.html#v283">نسخه ۲۸۳ — نهج‌البلاغه، صحیفه سجادیه و آغاز عصر صادقین</a></li>
-<li><a href="hadith-sciences.html#v284">نسخه ۲۸۴ — عصر صادقین، تقدم فرهنگ، مجالس و شاگردان</a></li>
-<li><a href="hadith-sciences.html#v285">نسخه ۲۸۵ — راویان فقیه، اصحاب اجماع و تلقی حدیث</a></li>
-<li><a href="hadith-sciences.html#v286">نسخه ۲۸۶ — کتابت حدیث، اصل و کتاب، اصول اربعمائه</a></li>
-<li><a href="hadith-sciences.html#v287">نسخه ۲۸۷ — اصول باقی‌مانده، قواعد فقهی و آغاز اصالت حدیث شیعه</a></li>
-<li><a href="hadith-sciences.html#v288">نسخه ۲۸۸ — استناد به سنت نبوی و بررسی عنصر تقیه</a></li>
-<li><a href="hadith-sciences.html#v289">نسخه ۲۸۹ — پیامدهای تقیه، رفع تعارض و مواجهه با غلات</a></li>
-<li><a href="hadith-sciences.html#v290">نسخه ۲۹۰ — جعل حدیث، صیانت لفظ و معنا و آغاز عصر شکل‌گیری فقه و حدیث</a></li>
-<li><a href="hadith-sciences.html#v291">نسخه ۲۹۱ — راویان پس از صادقین، مسائل، مکتوبات و توقیعات</a></li>
-<li><a href="hadith-sciences.html#v292">نسخه ۲۹۲ — مراکز حدیث شیعه، مبادله و اختلاف حوزه‌ها</a></li>
-<li><a href="hadith-sciences.html#v293">نسخه ۲۹۳ — تحمل حدیث، امانت علمی و نقد رجالی</a></li>
-<li><a href="hadith-sciences.html#v294">نسخه ۲۹۴ — منابع چهارگانه رجال و پیدایش جوامع حدیثی</a></li>
-<li><a href="hadith-sciences.html#v295">نسخه ۲۹۵ — الکافی؛ مشایخ، ساختار، نقد سند و متن و مآخذ</a></li>
-<li><a href="hadith-sciences.html#v296">نسخه ۲۹۶ — شیخ صدوق و من لا یحضره الفقیه</a></li>
-<li><a href="hadith-sciences.html#v297">نسخه ۲۹۷ — شیخ طوسی و تهذیب الأحکام</a></li>
-<li><a href="hadith-sciences.html#v298">نسخه ۲۹۸ — الاستبصار و ممیزی نهایی فایل</a></li></ul></details>
-<details><summary><span>مقدمهٔ معجم رجال الحدیث · سید ابوالقاسم خویی</span><small>۳ بخش</small></summary><ul><li><a href="rijal-sciences.html#v308">نسخه ۳۰۸ — مبانی علم رجال و توثیق</a></li>
-<li><a href="rijal-sciences.html#v309">نسخه ۳۰۹ — اصحاب اجماع و نقد توثیقات عمومی</a></li>
-<li><a href="rijal-sciences.html#v310">نسخه ۳۱۰ — پایان تلخیص رجال و ممیزی جامع</a></li></ul></details>
-<details><summary><span>خلاصهٔ تاریخ حدیث معارف</span><small>۲ بخش</small></summary><ul><li><a href="hadith-history-supplement.html#v311">درس مکمل و آزمون</a></li>
-<li><a href="hadith-history-supplement.html#v312">نسخه ۳۱۲ — پایان مکمل تاریخ حدیث شیعه</a></li></ul></details>
-<details><summary><span>درسنامهٔ فهم حدیث · عبدالهادی مسعودی</span><small>۲۶ بخش</small></summary><ul><li><a href="hadith-understanding.html#v313">درس مقدماتی و آزمون</a></li>
-<li><a href="hadith-understanding.html#v314">نقشه کامل و راهنمای مطالعه</a></li>
-<li><a href="hadith-understanding.html#v315">نسخه ۳۱۵ — پیشگفتار و تعریف فقه الحدیث</a></li>
-<li><a href="hadith-understanding.html#v316">نسخه ۳۱۶ — جایگاه، ضرورت و نقد متن حدیث</a></li>
-<li><a href="hadith-understanding.html#v317">نسخه ۳۱۷ — پایان درس نخست و آغاز پیشینه</a></li>
-<li><a href="hadith-understanding.html#v318">نسخه ۳۱۸ — جوامع اولیه و شکوفایی دوباره فقه الحدیث</a></li>
-<li><a href="hadith-understanding.html#v319">نسخه ۳۱۹ — شروح حدیثی و جوامع متأخر</a></li>
-<li><a href="hadith-understanding.html#v320">نسخه ۳۲۰ — پایان پیشینه و آغاز سیر فهم حدیث</a></li>
-<li><a href="hadith-understanding.html#v321">نسخه ۳۲۱ — پیش‌نیازهای فهم و آغاز مفردات</a></li>
-<li><a href="hadith-understanding.html#v322">نسخه ۳۲۲ — لغت‌شناسی و غریب‌الحدیث</a></li>
-<li><a href="hadith-understanding.html#v323">نسخه ۳۲۳ — ممیزی مفردات و فهم ترکیبات</a></li>
-<li><a href="hadith-understanding.html#v324">نسخه ۳۲۴ — پایان ترکیبات و گردآوری قرینه‌ها</a></li>
-<li><a href="hadith-understanding.html#v325">نسخه ۳۲۵ — سؤال راوی و آغاز اسباب ورود حدیث</a></li>
-<li><a href="hadith-understanding.html#v326">نسخه ۳۲۶ — پایان نمونه‌های شیعه و آغاز نمونه‌های اهل سنت</a></li>
-<li><a href="hadith-understanding.html#v327">نسخه ۳۲۷ — ممیزی اسباب ورود و آغاز خانواده حدیث</a></li>
-<li><a href="hadith-understanding.html#v328">نسخه ۳۲۸ — فواید خانواده حدیث و آغاز بازیابی</a></li>
-<li><a href="hadith-understanding.html#v329">نسخه ۳۲۹ — جست‌وجوی رایانه‌ای و خانواده بزرگ حدیث</a></li>
-<li><a href="hadith-understanding.html#v330">نسخه ۳۳۰ — احادیث معارض و شش روش بررسی</a></li>
-<li><a href="hadith-understanding.html#v331">نسخه ۳۳۱ — ممیزی تعارض و بهره‌گیری از دستاوردهای بشری</a></li>
-<li><a href="hadith-understanding.html#v332">نسخه ۳۳۲ — ممیزی دستاوردهای بشری و موانع فهم متن</a></li>
-<li><a href="hadith-understanding.html#v333">نسخه ۳۳۳ — پایان موانع متن و آغاز موانع مقصود</a></li>
-<li><a href="hadith-understanding.html#v334">نسخه ۳۳۴ — پایان درس۱۵ و آغاز پیوست منابع لغت</a></li>
-<li><a href="hadith-understanding.html#v335">نسخه ۳۳۵ — منابع لغت و غریب‌الحدیث و کتابنامه</a></li>
-<li><a href="hadith-understanding.html#v336">نسخه ۳۳۶ — نمایه کتابنامه و اولویت آموزشی علوم حدیث</a></li>
-<li><a href="hadith-understanding.html#v337">نسخه ۳۳۷ — تکمیل نمایه کتابنامه فهم حدیث</a></li>
-<li><a href="hadith-understanding.html#v338">آزمون جامع و شکاف‌ها</a></li></ul></details>
-<details><summary><span>درایة‌الحدیث · شادی نفیسی</span><small>۲۱ بخش</small></summary><ul><li><a href="hadith-diraya-v371.html">بخش 371 کتاب</a></li>
-<li><a href="hadith-diraya-v372.html">بخش 372 کتاب</a></li>
-<li><a href="hadith-diraya-v373.html">بخش 373 کتاب</a></li>
-<li><a href="hadith-diraya-v374.html">بخش 374 کتاب</a></li>
-<li><a href="hadith-diraya-v366-p87.html">بخش 366 کتاب</a></li>
-<li><a href="hadith-diraya-v375.html">بخش 375 کتاب</a></li>
-<li><a href="hadith-diraya-v376.html">بخش 376 کتاب</a></li>
-<li><a href="hadith-diraya-v377.html">بخش 377 کتاب</a></li>
-<li><a href="hadith-diraya-v378.html">بخش 378 کتاب</a></li>
-<li><a href="hadith-diraya-v379.html">بخش 379 کتاب</a></li>
-<li><a href="hadith-diraya-v380.html">بخش 380 کتاب</a></li>
-<li><a href="hadith-diraya-v381.html">بخش 381 کتاب</a></li>
-<li><a href="hadith-diraya-v382.html">بخش 382 کتاب</a></li>
-<li><a href="hadith-diraya-v383.html">بخش 383 کتاب</a></li>
-<li><a href="hadith-diraya-v384.html">بخش 384 کتاب</a></li>
-<li><a href="hadith-diraya-v385.html">بخش 385 کتاب</a></li>
-<li><a href="hadith-diraya-v386.html">بخش 386 کتاب</a></li>
-<li><a href="hadith-diraya-v387.html">بخش 387 کتاب</a></li>
-<li><a href="hadith-diraya-v388.html">بخش 388 کتاب</a></li>
-<li><a href="hadith-diraya-v389.html">بخش 389 کتاب</a></li>
-<li><a href="hadith-diraya-v390.html">بخش 390 کتاب</a></li></ul></details>
-</section>
-<section id="english" class="subject"><div class="section-head"><p>درس انتخاب‌شده</p><h2>انگلیسی</h2><p>واژگان و خواندن متون تخصصی</p></div>
-<div class="training-grid" aria-label="تمرین‌های درس">
-<a class="training-card mock" href="practice.html?mode=mock&amp;lesson=english"><span class="training-icon" aria-hidden="true">◷</span><span><strong>آزمون زمان‌دار</strong><small>تنظیم زمان و دریافت کارنامه</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card reviewcards" href="practice.html?mode=reviewcards&amp;lesson=english"><span class="training-icon" aria-hidden="true">▤</span><span><strong>فلش‌کارت</strong><small>یادآوری پاسخ و مرور دوباره</small></span><b aria-hidden="true">←</b></a>
-<a class="training-card study" href="practice.html?mode=study&amp;lesson=english"><span class="training-icon" aria-hidden="true">؟</span><span><strong>نمونه‌سؤال</strong><small>تمرین با پاسخ تشریحی</small></span><b aria-hidden="true">←</b></a>
-</div>
-<div class="resources-head"><h3 class="book-heading">منابع درس</h3>
-<label class="search" hidden><span class="visually-hidden">جست‌وجوی منابع</span><input type="search" placeholder="جست‌وجوی منابع"></label></div>
-<p class="empty" role="status" hidden>منبعی با این عبارت پیدا نشد.</p>
-<details><summary><span>فن ترجمهٔ انگلیسی</span><small>۱۲ بخش</small></summary><ul><li><a href="english-translation-en001.html">فن ترجمه انگلیسی EN-001</a></li>
-<li><a href="english-translation-en002.html">فن ترجمه انگلیسی EN-002</a></li>
-<li><a href="english-translation-en003.html">فن ترجمه انگلیسی EN-003</a></li>
-<li><a href="english-translation-en004.html">فن ترجمه انگلیسی EN-004</a></li>
-<li><a href="english-translation-en005.html">فن ترجمه انگلیسی EN-005</a></li>
-<li><a href="english-translation-en006.html">فن ترجمه انگلیسی EN-006</a></li>
-<li><a href="english-translation-en007.html">فن ترجمه انگلیسی EN-007</a></li>
-<li><a href="english-translation-en008.html">فن ترجمه انگلیسی EN-008</a></li>
-<li><a href="english-translation-en009.html">فن ترجمه انگلیسی EN-009</a></li>
-<li><a href="english-translation-en010.html">فن ترجمه انگلیسی EN-010</a></li>
-<li><a href="english-translation-en011.html">فن ترجمه انگلیسی EN-011</a></li>
-<li><a href="english-translation-en012.html">فن ترجمه انگلیسی EN-012</a></li></ul></details>
-<details><summary><span>مدخل‌های انگلیسی دائرةالمعارف قرآن</span><small>۲۶ بخش</small></summary><ul><li><a href="english-encyclopedia-ec001.html">زبان تخصصی دائرةالمعارف EC-001</a></li>
-<li><a href="english-encyclopedia-ec002.html">زبان تخصصی دائرةالمعارف EC-002</a></li>
-<li><a href="english-encyclopedia-ec003.html">زبان تخصصی دائرةالمعارف EC-003</a></li>
-<li><a href="english-encyclopedia-ec004.html">زبان تخصصی دائرةالمعارف EC-004</a></li>
-<li><a href="english-encyclopedia-ec005.html">زبان تخصصی دائرةالمعارف EC-005</a></li>
-<li><a href="english-encyclopedia-ec006.html">زبان تخصصی دائرةالمعارف EC-006</a></li>
-<li><a href="english-encyclopedia-ec007.html">زبان تخصصی دائرةالمعارف EC-007</a></li>
-<li><a href="english-encyclopedia-ec008.html">زبان تخصصی دائرةالمعارف EC-008</a></li>
-<li><a href="english-encyclopedia-ec009.html">زبان تخصصی دائرةالمعارف EC-009</a></li>
-<li><a href="english-encyclopedia-ec010.html">زبان تخصصی دائرةالمعارف EC-010</a></li>
-<li><a href="english-encyclopedia-ec011.html">زبان تخصصی دائرةالمعارف EC-011</a></li>
-<li><a href="english-encyclopedia-ec012.html">زبان تخصصی دائرةالمعارف EC-012</a></li>
-<li><a href="english-encyclopedia-ec013.html">زبان تخصصی دائرةالمعارف EC-013</a></li>
-<li><a href="english-encyclopedia-ec014.html">زبان تخصصی دائرةالمعارف EC-014</a></li>
-<li><a href="english-encyclopedia-ec015.html">زبان تخصصی دائرةالمعارف EC-015</a></li>
-<li><a href="english-encyclopedia-ec016.html">زبان تخصصی دائرةالمعارف EC-016</a></li>
-<li><a href="english-encyclopedia-ec017.html">زبان تخصصی دائرةالمعارف EC-017</a></li>
-<li><a href="english-encyclopedia-ec018.html">زبان تخصصی دائرةالمعارف EC-018</a></li>
-<li><a href="english-encyclopedia-ec019.html">زبان تخصصی دائرةالمعارف EC-019</a></li>
-<li><a href="english-encyclopedia-ec020.html">زبان تخصصی دائرةالمعارف EC-020</a></li>
-<li><a href="english-encyclopedia-ec021.html">زبان تخصصی دائرةالمعارف EC-021</a></li>
-<li><a href="english-encyclopedia-ec022.html">زبان تخصصی دائرةالمعارف EC-022</a></li>
-<li><a href="english-encyclopedia-ec023.html">زبان تخصصی دائرةالمعارف EC-023</a></li>
-<li><a href="english-encyclopedia-ec024.html">زبان تخصصی دائرةالمعارف EC-024</a></li>
-<li><a href="english-encyclopedia-ec025.html">زبان تخصصی دائرةالمعارف EC-025</a></li>
-<li><a href="english-encyclopedia.html">فهرست و پیشرفت مطالعه</a></li></ul></details>
-<details><summary><span>مرجع لغات عمومی RMS</span><small>۱۴ بخش</small></summary><ul><li><a href="english-vocabulary-voc-en001.html">لغات عمومی RMS — VOC-EN-001</a></li>
-<li><a href="english-vocabulary-voc-en002.html">RMS VOC-EN-002</a></li>
-<li><a href="english-vocabulary-voc-en003.html">RMS VOC-EN-003</a></li>
-<li><a href="english-vocabulary-voc-en004.html">RMS VOC-EN-004</a></li>
-<li><a href="english-vocabulary-voc-en005.html">RMS VOC-EN-005</a></li>
-<li><a href="english-vocabulary-voc-en006.html">RMS VOC-EN-006</a></li>
-<li><a href="english-vocabulary-voc-en007.html">RMS VOC-EN-007</a></li>
-<li><a href="english-vocabulary-voc-en008.html">RMS VOC-EN-008</a></li>
-<li><a href="english-vocabulary-voc-en009.html">RMS VOC-EN-009</a></li>
-<li><a href="english-vocabulary-voc-en010.html">RMS VOC-EN-010</a></li>
-<li><a href="english-vocabulary-voc-en011.html">RMS VOC-EN-011</a></li>
-<li><a href="english-vocabulary-voc-en012.html">RMS VOC-EN-012</a></li>
-<li><a href="english-vocabulary-voc-en013.html">RMS VOC-EN-013</a></li>
-<li><a href="english-vocabulary-voc-en014.html">RMS VOC-EN-014</a></li></ul></details>
-</section>
-</div></div>
-<footer><span>آکادمی علوم قرآنی</span><a href="curriculum-roadmap.html">نقشهٔ منابع</a></footer>
-<section style="margin:24px auto;padding:20px;border:1px solid #cbded3;border-radius:16px;max-width:960px"><h2>فهم آسان و رفع اشکال</h2><p>برای توضیح ساده‌تر، مثال بیشتر و تدریس مرحله‌ای مطالب دشوار.</p><a href="easy-learning.html">ورود به ابزار فهم آسان</a></section></main>
-<script>
-const subjects = [...document.querySelectorAll('.subject')];
-function selectSubject() {
-  const current = subjects.find(section => '#' + section.id === location.hash) || subjects[0];
-  for (const section of subjects) section.hidden = section !== current;
-  for (const link of document.querySelectorAll('[data-subject]')) {
-    if (link.dataset.subject === current.id) link.setAttribute('aria-current', 'true');
-    else link.removeAttribute('aria-current');
-  }
-}
-function normalizeText(text) {
-  return text.normalize('NFKC').toLowerCase().replace(/[يى]/g, 'ی').replace(/ك/g, 'ک')
-    .replace(/[\u064b-\u065f\u0670]/g, '').replace(/[\s\u200c]+/g, ' ').trim();
-}
-for (const section of subjects) {
-  const search = section.querySelector('.search input');
-  const empty = section.querySelector('.empty');
-  const sources = [...section.querySelectorAll(':scope > details')].map(element => ({
-    element, title: normalizeText(element.querySelector('summary').textContent)
-  }));
-  search.closest('label').hidden = false;
-  search.addEventListener('input', () => {
-    const query = normalizeText(search.value);
-    for (const source of sources) source.element.hidden = !source.title.includes(query);
-    empty.hidden = sources.some(source => !source.element.hidden);
-  });
-}
-selectSubject();
-window.addEventListener('hashchange', selectSubject);
-if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(() => {});
-</script>
-<script>(()=>{const n=document.getElementById('itqan-persian-mini');function refresh(){try{const s=JSON.parse(localStorage.getItem('quranAcademy.itqan.persian.v1')||'{}');const count=Object.values(s.read||{}).filter(Boolean).length;n.textContent=' · مطالعه: '+count.toLocaleString('fa-IR')+' از ۷۵ سطح'}catch{n.textContent=''}}refresh();window.addEventListener('storage',refresh);window.addEventListener('focus',refresh)})();</script></body></html>
+<dialog id="reader" aria-labelledby="reader-title">
+  <div class="dialog-head"><h2 id="reader-title">درس‌نامه</h2><form method="dialog"><button type="submit" aria-label="بستن">×</button></form></div>
+  <p id="reader-meta" class="muted"></p>
+  <div class="filters">
+    <select id="chapter" aria-label="فصل و موضوع"><option value="">همهٔ موضوع‌ها</option></select>
+    <select id="level" aria-label="سطح مطالعه"><option value="0">مقدماتی</option><option value="1">متوسط</option><option value="2">پیشرفته</option></select>
+  </div>
+  <div id="lesson" aria-live="polite"></div>
+  <div class="actions"><a id="original" class="secondary">باز کردن نسخهٔ کامل منبع</a><button id="complete" class="secondary" type="button">ثبت مطالعه</button></div>
+</dialog>
+<dialog id="tutor" aria-labelledby="tutor-title">
+  <div class="dialog-head"><h2 id="tutor-title">استاد منابع</h2><form method="dialog"><button type="submit" aria-label="بستن">×</button></form></div>
+  <form id="question-form">
+    <label for="question">پرسش یا اصطلاح</label>
+    <input id="question" required maxlength="240" placeholder="مثلاً عدم ملکه در سورهٔ ملک">
+    <label for="scope">دامنهٔ جست‌وجو</label><select id="scope"></select>
+    <label for="answer-level">سطح پاسخ</label>
+    <select id="answer-level"><option value="0">مقدماتی</option><option value="1">متوسط</option><option value="2">پیشرفته</option></select>
+    <button class="primary" id="send" type="submit">جست‌وجوی پاسخ</button>
+  </form>
+  <div id="answer" aria-live="polite"></div>
+</dialog>
+<noscript><p><a href="academy-library-legacy.html">باز کردن کتابخانهٔ قبلی</a></p></noscript>
+</body>
+</html>

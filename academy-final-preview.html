@@ -1,13 +1,96 @@
 <!doctype html>
-<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>آکادمی قرآن | فضای مطالعه</title><style>
-:root{color-scheme:light;--bg:#eef2f5;--panel:#fff;--ink:#18312e;--muted:#647773;--line:#dce5e3;--accent:#176b60;--soft:#e2f2ec}html[data-theme=dark]{color-scheme:dark;--bg:#101a1d;--panel:#19272b;--ink:#e5efed;--muted:#a4b9b5;--line:#34474a;--accent:#83d5bf;--soft:#263e3d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 Tahoma,Arial,sans-serif}button,input,a{font:inherit}button,a{cursor:pointer}a{color:var(--accent);text-decoration:none}button,input{border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);padding:10px}button:hover,a:hover{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}header{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:12px}header strong{font-size:21px}.layout{display:grid;grid-template-columns:240px minmax(0,1fr) 250px;gap:14px;padding:0 18px 24px;max-width:1600px;margin:auto}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:20px;min-width:0}nav button{display:block;width:100%;text-align:right;margin:6px 0;border:0}nav button[aria-pressed=true]{background:var(--soft);color:var(--accent);font-weight:bold}small,p{color:var(--muted)}h1{font-size:28px;margin:0}h2{font-size:17px}input{width:100%;margin:16px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.resource{border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}.resource a{font-weight:bold}.resource button{align-self:start;font-size:12px}.tool{display:block;border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}.tool strong{display:block}.bar{height:9px;background:var(--line);border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;background:var(--accent)}@media(max-width:1000px){.layout{grid-template-columns:190px minmax(0,1fr)}.studio{grid-column:1/-1}}@media(max-width:640px){.layout{display:flex;flex-direction:column;padding:0 10px 16px}nav{display:flex;overflow:auto;gap:5px}nav button{white-space:nowrap;width:auto}header{padding:12px}.panel{padding:15px}h1{font-size:23px}}
-</style></head><body><header><strong>◈ آکادمی قرآن</strong><button id="theme" aria-label="تغییر تم">روشن / تاریک</button></header><div class="layout"><aside class="panel"><h2>کتابخانه</h2><nav id="nav" aria-label="درس‌ها"></nav><hr><a href="index.html">تمام منابع قبلی</a></aside><main class="panel"><small>فضای یادگیری شخصی</small><h1 id="heading">همه منابع</h1><p>منبع موردنظر را انتخاب کنید و مطالعه را ادامه دهید.</p><input id="search" type="search" placeholder="جست‌وجوی نام منابع..." aria-label="جستجوی منابع"><div class="cards" id="cards"></div></main><aside class="panel studio"><h2>ابزارهای یادگیری</h2><a class="tool" href="academy-bank.html"><strong>بانک آموزشی پنج درس</strong><small>فلش‌کارت و آزمون خودکار</small></a><a class="tool" href="academy-learning.html"><strong>مرور و گزارش مرکزی</strong></a><a class="tool" id="study"><strong>درس‌نامه</strong><small>مطالعه هدفمند</small></a><a class="tool" id="flash"><strong>فلش‌کارت</strong><small>مرور و بازیابی فعال</small></a><a class="tool" id="exam"><strong>آزمون</strong><small>سنجش دانش</small></a><a class="tool" href="exam-1405.html"><strong>آزمون جامع</strong></a><h2>پیشرفت مطالعه</h2><p id="progress"></p><div class="bar"><span id="fill"></span></div><small>بر اساس علامت‌گذاری دستی منابع در این پیشخوان؛ نه نمرات آزمون.</small></aside></div><script>
-const subjects={all:'همه منابع',quran:'علوم قرآنی',tafsir:'تفسیر',hadith:'حدیث',arabic:'عربی',english:'انگلیسی'};
-const resources=[['quran','الاتقان','itqan-selected.html'],['quran','تاریخ قرآن حجتی','hojjati-academy.html'],['quran','علوم قرآنی معرفت','quran-sciences.html'],['quran','البیان؛ نسخ','bayan-naskh.html'],['quran','تمام منابع علوم قرآنی','index.html#quran'],['tafsir','مجمع‌البیان','majma-study-hub.html'],['tafsir','المیزان','mizan-hub.html'],['hadith','علوم حدیث و رجال','hadith-final-hub.html'],['arabic','صرف، نحو و ترجمه','arabic-hub.html'],['arabic','تمام منابع عربی','index.html#arabic'],['english','دائرةالمعارف','english-encyclopedia.html'],['english','واژگان انگلیسی','english-vocabulary-voc-en001.html'],['english','تمام منابع انگلیسی','index.html#english']];
-const $=id=>document.getElementById(id);function read(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}let done=new Set(read('academy.preview.completed',[])),active='all';document.documentElement.dataset.theme=read('academy.preview.theme','light');$('theme').onclick=()=>{let t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;save('academy.preview.theme',t)};
-function render(){ $('heading').textContent=subjects[active];$('nav').replaceChildren();Object.entries(subjects).forEach(([k,v])=>{let b=document.createElement('button');b.textContent=v;b.setAttribute('aria-pressed',String(k===active));b.onclick=()=>{active=k;render()};$('nav').append(b)});$('cards').replaceChildren();let list=resources.filter(r=>(active==='all'||r[0]===active)&&r[1].includes($('search').value.trim()));for(const [s,t,url] of list){let c=document.createElement('article');c.className='resource';let a=document.createElement('a');a.href=url;a.textContent=t;let label=document.createElement('small');label.textContent=subjects[s];let b=document.createElement('button');b.textContent=done.has(url)?'✓ مطالعه شد':'علامت‌گذاری مطالعه';b.setAttribute('aria-pressed',String(done.has(url)));b.onclick=()=>{done.has(url)?done.delete(url):done.add(url);save('academy.preview.completed',[...done]);render()};c.append(label,a,b);$('cards').append(c)}if(!list.length)$('cards').textContent='منبعی یافت نشد.';const hasBank=active!=='all';
-for(const [id,mode,anchor] of [['study','study'],['flash','reviewcards','flashcards'],['exam','mock','quiz-section']]){
-  const practice=active==='all'?'practice.html':'practice.html?mode='+mode+'&lesson='+active;
-  $(id).href=anchor?'academy-bank.html'+(hasBank?'?subject='+active:'')+'#'+anchor:practice;
-}let n=resources.filter(r=>done.has(r[2])).length;$('progress').textContent=n+' از '+resources.length+' منبع علامت‌گذاری شده';$('fill').style.width=(100*n/resources.length)+'%'}$('search').oninput=render;render();
-</script></body></html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#153b34">
+<title>آکادمی قرآن | فضای مطالعه</title>
+<link rel="icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<script src="academy-theme.js"></script>
+<link rel="stylesheet" href="study-workspace.css">
+<script defer src="academy-learning-engine.js"></script>
+<script type="module" src="study-workspace.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">۞</span><strong>آکادمی قرآن</strong></a>
+  <div class="actions"><a class="quiet" href="academy-library-legacy.html">کتابخانهٔ قبلی</a><button class="icon-button" id="theme" type="button"></button></div>
+</header>
+<div class="workspace">
+  <aside class="sidebar">
+    <h2>کتابخانه</h2>
+    <nav id="nav" aria-label="درس‌ها"></nav>
+  </aside>
+  <main id="main">
+    <div class="hero">
+      <div class="hero-art" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="eyebrow">فضای مطالعهٔ شخصی</p>
+      <h1 id="heading">پیشخوان مطالعه</h1>
+      <p>درس بخوانید، مرور کنید و برای آزمون آماده شوید.</p>
+      <a id="continue" class="primary" href="#library">رفتن به کتابخانه <span aria-hidden="true">←</span></a>
+    </div>
+    <div class="mobile-tools" aria-label="دسترسی سریع">
+      <a id="quick-ask" href="#tutor"><span aria-hidden="true">✦</span> استاد منابع</a>
+      <a id="quick-flash" href="academy-bank.html#flashcards"><span aria-hidden="true">▤</span> فلش‌کارت</a>
+      <a id="quick-exam" href="academy-bank.html#quiz-section"><span aria-hidden="true">◷</span> آزمون</a>
+    </div>
+    <section class="surface" id="library" aria-labelledby="library-heading">
+      <div class="section-head"><h2 id="library-heading">منابع آموزشی</h2><span class="muted" id="count" role="status"></span></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="جست‌وجوی کتاب، فصل یا موضوع" aria-label="جست‌وجوی کتاب، فصل یا موضوع">
+        <select id="books" aria-label="کتاب"><option value="">همهٔ کتاب‌ها</option></select>
+      </div>
+      <div id="cards"></div>
+      <button class="secondary" id="more" type="button" hidden>منابع بیشتر</button>
+    </section>
+  </main>
+  <aside class="studio" aria-label="ابزارهای مطالعه">
+    <section class="surface">
+      <h2>ابزارهای مطالعه</h2>
+      <a class="tool" id="ask" href="#tutor"><span class="tool-icon violet">✦</span><span><strong>استاد منابع</strong><small>پاسخ و مثال با ارجاع</small></span><span aria-hidden="true">‹</span></a>
+      <a class="tool" id="flash" href="academy-bank.html#flashcards"><span class="tool-icon mint">▤</span><span><strong>فلش‌کارت</strong><small>مرور فاصله‌دار</small></span><span aria-hidden="true">‹</span></a>
+      <a class="tool" id="exam" href="academy-bank.html#quiz-section"><span class="tool-icon amber">◷</span><span><strong>آزمون زمان‌دار</strong><small>پاسخ تشریحی و نقاط ضعف</small></span><span aria-hidden="true">‹</span></a>
+      <a class="tool" href="exam-1405.html"><span class="tool-icon sky">☷</span><span><strong>آزمون جامع ۱۴۰۵</strong></span><span aria-hidden="true">‹</span></a>
+    </section>
+    <section class="surface" aria-labelledby="report-heading">
+      <h2 id="report-heading">پیشرفت مطالعه</h2>
+      <div class="segments" id="period" aria-label="بازهٔ گزارش">
+        <button data-days="1" aria-pressed="false">روز</button><button data-days="7" aria-pressed="true">هفته</button><button data-days="30" aria-pressed="false">ماه</button>
+      </div>
+      <div id="progress" aria-live="polite"></div>
+      <a href="academy-learning.html">گزارش تفکیکی درس‌ها ←</a>
+    </section>
+    <section class="surface" aria-labelledby="plan-heading">
+      <h2 id="plan-heading">برنامهٔ مطالعه</h2>
+      <label for="minutes">زمان روزانه</label>
+      <select id="minutes"><option value="20">۲۰ دقیقه</option><option value="40">۴۰ دقیقه</option><option value="60">۶۰ دقیقه</option><option value="90">۹۰ دقیقه</option></select>
+      <ol id="plan"></ol>
+    </section>
+  </aside>
+</div>
+<dialog id="reader" aria-labelledby="reader-title">
+  <div class="dialog-head"><h2 id="reader-title">درس‌نامه</h2><form method="dialog"><button type="submit" aria-label="بستن">×</button></form></div>
+  <p id="reader-meta" class="muted"></p>
+  <div class="filters">
+    <select id="chapter" aria-label="فصل و موضوع"><option value="">همهٔ موضوع‌ها</option></select>
+    <select id="level" aria-label="سطح مطالعه"><option value="0">مقدماتی</option><option value="1">متوسط</option><option value="2">پیشرفته</option></select>
+  </div>
+  <div id="lesson" aria-live="polite"></div>
+  <div class="actions"><a id="original" class="secondary">باز کردن نسخهٔ کامل منبع</a><button id="complete" class="secondary" type="button">ثبت مطالعه</button></div>
+</dialog>
+<dialog id="tutor" aria-labelledby="tutor-title">
+  <div class="dialog-head"><h2 id="tutor-title">استاد منابع</h2><form method="dialog"><button type="submit" aria-label="بستن">×</button></form></div>
+  <form id="question-form">
+    <label for="question">پرسش یا اصطلاح</label>
+    <input id="question" required maxlength="240" placeholder="مثلاً عدم ملکه در سورهٔ ملک">
+    <label for="scope">دامنهٔ جست‌وجو</label><select id="scope"></select>
+    <label for="answer-level">سطح پاسخ</label>
+    <select id="answer-level"><option value="0">مقدماتی</option><option value="1">متوسط</option><option value="2">پیشرفته</option></select>
+    <button class="primary" id="send" type="submit">جست‌وجوی پاسخ</button>
+  </form>
+  <div id="answer" aria-live="polite"></div>
+</dialog>
+<noscript><p><a href="academy-library-legacy.html">باز کردن کتابخانهٔ قبلی</a></p></noscript>
+</body>
+</html>
