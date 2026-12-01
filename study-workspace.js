@@ -32,6 +32,7 @@ function option(value, text) {
   return new Option(text, value);
 }
 
+const practicePaths = new Set((globalThis.AcademyBankSources ?? []).map(source => source.path));
 let catalog = [];
 let active = initialHash !== 'all' && Object.hasOwn(subjects, initialHash) ? initialHash : 'all';
 let pageSize = 12;
@@ -141,7 +142,7 @@ function renderProgress() {
     $('exam').href, weakItem ? () => openReader(weakItem) : null);
   const continuation = $('continue');
   continuation.textContent = recent ? 'ادامهٔ مطالعه ←' : 'رفتن به کتابخانه ←';
-  continuation.onclick = recent ? event => { event.preventDefault(); openReader(recent); } : null;
+  continuation.onclick = recent ? event => { event.preventDefault(); openReader(recent, true); } : null;
 }
 $('period').onclick = event => {
   const button = event.target.closest('[data-days]');
@@ -162,20 +163,25 @@ window.addEventListener('pageshow', () => {
   renderProgress();
 });
 
-async function openReader(item) {
+async function openReader(item, resume = false) {
   const token = ++opened;
   current = item;
   currentUnits = [];
   $('reader-title').textContent = item.title;
   $('reader-meta').textContent = subjects[item.subject] + ' · ' + item.book;
   $('original').href = item.path;
+  $('source-practice').hidden = !practicePaths.has(item.path);
+  $('source-practice').href = 'academy-bank.html?' +
+    new URLSearchParams({subject: item.subject, source: item.path});
   $('complete').textContent = done.has(item.path) ? '✓ مطالعه ثبت شده' : 'ثبت مطالعه';
   $('complete').disabled = done.has(item.path);
   $('chapter').replaceChildren(option('', 'همهٔ موضوع‌ها'));
   $('chapter').disabled = $('level').disabled = true;
   $('lesson').textContent = 'در حال بارگذاری درس‌نامه…';
   if (!$('reader').open) $('reader').showModal();
+  const savedPosition = resume && settings.last === item.path ? settings.position : null;
   settings.last = item.path;
+  settings.position = savedPosition;
   try { write(settingsKey, settings); } catch {}
   renderProgress();
   try {
@@ -185,6 +191,12 @@ async function openReader(item) {
     $('chapter').append(...units.map((unit, i) => option(String(i), unit.title)));
     $('chapter').disabled = !units.length;
     $('level').disabled = !units.some(unit => unit.rows.some(row => row.level !== null));
+    if (savedPosition) {
+      if (Number.isInteger(savedPosition.chapter) && units[savedPosition.chapter]) {
+        $('chapter').value = String(savedPosition.chapter);
+      }
+      if ([0, 1, 2].includes(savedPosition.level)) $('level').value = String(savedPosition.level);
+    }
     renderLesson();
   } catch {
     if (token === opened) $('lesson').textContent = 'بارگذاری درس‌نامه ناموفق بود. می‌توانید نسخهٔ کامل منبع را باز کنید.';
@@ -201,14 +213,21 @@ function renderLesson() {
     if (!rows.length) continue;
     const article = make('article');
     article.append(make('h3', unit.title));
-    for (const row of rows.slice(0, chapter === '' ? 4 : 24)) article.append(make('p', row.text));
+    for (const row of (chapter === '' ? rows.slice(0, 4) : rows)) article.append(make('p', row.text));
     article.append(link('ارجاع به بخش اصلی ←', sourceUrl(current, unit)));
     content.append(article);
   }
   if (!content.children.length) content.textContent = 'برای این سطح، متن جداگانه‌ای در این بخش ثبت نشده است. نسخهٔ کامل یا سطح دیگری را باز کنید.';
   if (chapter === '' && currentUnits.length > 12) content.append(make('p', 'برای بخش‌های بیشتر، موضوع را از فهرست بالا انتخاب کنید.', 'muted'));
 }
-$('chapter').onchange = $('level').onchange = renderLesson;
+$('chapter').onchange = $('level').onchange = () => {
+  settings.position = {
+    chapter: $('chapter').value === '' ? null : Number($('chapter').value),
+    level: Number($('level').value),
+  };
+  try { write(settingsKey, settings); } catch {}
+  renderLesson();
+};
 $('complete').onclick = () => {
   if (!current || done.has(current.path)) return;
   const nextDone = [...new Set(read(completedKey, [])), current.path];

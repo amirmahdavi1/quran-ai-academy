@@ -104,6 +104,7 @@ dialog h3 { font-size: 16px; }
 .bank fieldset { min-inline-size: 0; border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin: 12px 0; overflow-wrap: anywhere; }
 .bank fieldset label { display: block; }
 .bank label input { margin-inline-end: 7px; accent-color: var(--accent); }
+.bank #source { max-inline-size: 100%; }
 .bank .bank-links { margin-bottom: 8px; }
 #timer { font-variant-numeric: tabular-nums; font-weight: bold; }
 @media (max-width: 1040px) {

@@ -23,8 +23,9 @@ function markdownUnits(raw, title) {
   const units = [];
   let section;
   for (const line of raw.split('\n').slice(1)) {
-    if (line.startsWith('## ')) {
-      const name = line.slice(3).trim();
+    const heading = line.match(/^#{2,5}\s+(.+)/);
+    if (heading) {
+      const name = heading[1].trim();
       section = exercise.test(name) ? null : {title: name, rows: []};
       if (section) units.push(section);
     } else if (line.trim()) {
@@ -33,8 +34,8 @@ function markdownUnits(raw, title) {
         units.push(section);
       }
       if (section) {
-        const text = line.replace(/^[-*]\s+|\*\*/g, '').trim();
-        section.rows.push({text, level: levelOf(text), example: EXAMPLE.test(text)});
+        const text = line.replace(/^\s*(?:[-*]\s+|[۰-۹٠-٩0-9]+[.)،]\s*)|\*\*/g, '').trim();
+        section.rows.push({text, level: levelOf(text) ?? levelOf(section.title), example: EXAMPLE.test(text)});
       }
     }
   }

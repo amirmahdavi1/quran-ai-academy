@@ -10,6 +10,7 @@
 <script src="academy-theme.js"></script>
 <link rel="stylesheet" href="study-workspace.css">
 <script defer src="academy-learning-engine.js"></script>
+<script defer src="academy-bank-sources.js"></script>
 <script type="module" src="study-workspace.js"></script>
 </head>
 <body>
@@ -77,7 +78,7 @@
     <select id="level" aria-label="سطح مطالعه"><option value="0">مقدماتی</option><option value="1">متوسط</option><option value="2">پیشرفته</option></select>
   </div>
   <div id="lesson" aria-live="polite"></div>
-  <div class="actions"><a id="original" class="secondary">باز کردن نسخهٔ کامل منبع</a><button id="complete" class="secondary" type="button">ثبت مطالعه</button></div>
+  <div class="actions"><a id="original" class="secondary">باز کردن نسخهٔ کامل منبع</a><a id="source-practice" class="secondary" hidden>تمرین این منبع</a><button id="complete" class="secondary" type="button">ثبت مطالعه</button></div>
 </dialog>
 <dialog id="tutor" aria-labelledby="tutor-title">
   <div class="dialog-head"><h2 id="tutor-title">استاد منابع</h2><form method="dialog"><button type="submit" aria-label="بستن">×</button></form></div>

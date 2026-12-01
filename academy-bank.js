@@ -21,6 +21,51 @@ const clean=x=>x?.textContent.trim()||'';function readArray(src,name){let m=new 
 function majmaMarkdown(raw,path,subject){const cards=[],bank=[],f={v:path};function addMarkdown(f,raw){f.body=raw;f.title=raw.split('\n')[0].replace(/^#\s*/,'');let sections=raw.split(/^##\s+/m);let cs=sections.find(x=>/^فلش/.test(x))||'';cs.split('\n').slice(1).forEach((l,i)=>{l=l.replace(/^\s*(?:[-*]\s*|[۰-۹0-9]+[.)،]?\s*)/,'');let m=l.match(/^(.+?[؟?])\s*(?:[—–:-]\s*)?(.+)$/);if(m)cards.push({id:f.v+':'+i,v:f.v,q:m[1],a:m[2]})});let ts=sections.find(x=>/^(?:بانک تست|آزمون|تست)/.test(x))||'';ts.split('\n').slice(1).forEach(l=>{let m=l.match(/^\s*[۰-۹0-9]+[.)،]?\s*(.*?)\s+الف[):.]?\s*(.*?)\s*[؛;]?\s+ب[):.]?\s*(.*?)\s*[؛;]?\s+ج[):.]?\s*(.*?)\s*[؛;]?\s+د[):.]?\s*(.*?)\s*[.،؛;]\s*(?:پاسخ\s*[:：]?\s*)?(الف|ب|ج|د)(?:\s*[؛;:.—–-]\s*(.*))?$/);if(m){let o=m.slice(2,6).map(x=>x.trim().replace(/[؛;]$/,''));let k=['الف','ب','ج','د'].indexOf(m[6]);if(o.every(Boolean)&&new Set(o).size===4)bank.push({v:f.v,q:m[1],o,k,e:m[7]||'کلید ثبت‌شده در منبع'})}})}
 addMarkdown(f,raw);return {cards:cards.map(c=>({id:c.id,subject,front:c.q,back:c.a})),questions:bank.map((q,i)=>({id:path+':q'+i,subject,prompt:q.q,key:String(q.k),opts:q.o.map((text,i)=>({text,value:String(i)})),explanation:q.e}))}}
 function majmaArrays(d,path,subject){const src=[...d.scripts].map(x=>x.textContent).join('\n');try{const a=readArray(src,'d')||readArray(src,'data')||readArray(src,'cards')||readArray(src,'items'),q=readArray(src,'qs');if(!a||!q)return null;return {cards:a.filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string').map(([front,back,e],i)=>({id:path+':c'+i,subject,front,back:back+(e?' — '+e:'')})),questions:q.filter(x=>Array.isArray(x)&&Array.isArray(x[1])&&Number.isInteger(x[2])&&x[2]>=0&&x[2]<x[1].length).map(([prompt,o,k,explanation],i)=>({id:path+':q'+i,subject,prompt,key:String(k),opts:o.map((text,i)=>({text,value:String(i)})),explanation}))}}catch{return null}}
+function itqanQuizKey(doc,path){
+  const version=Number(path.match(/^itqan-v(\d+)\.html$/)?.[1]);
+  // Versions 392–414 store the key in their own grading scripts.
+  if(version>=392&&version<=403){
+    const keys=readArray([...doc.scripts].map(script=>script.textContent).join('\n'),'keys')||[];
+    return index=>Number.isInteger(keys[index])?String(keys[index]):undefined;
+  }
+  if(version===404||version===405)return index=>String(index%4);
+  if(version>=406&&version<=414)return ()=> '0';
+  return ()=>undefined;
+}
+
+function parseFieldsets(doc,path,subject){
+  const legacyKey=itqanQuizKey(doc,path);
+  const legacyMajma=/^majma-albayan-v(?:539|54\d|550)\.html$/.test(path);
+  const majmaKeys=legacyMajma ? readArray([...doc.scripts].map(script=>script.textContent).join('\n'),'key')||[] : [];
+  const selector=legacyMajma?'#quiz fieldset':/^itqan-v(?:39[2-9]|40[0-9]|41[0-4])\.html$/.test(path)
+    ?'fieldset':'fieldset[data-key],fieldset[data-correct],fieldset[data-answer]';
+  return [...doc.querySelectorAll(selector)].flatMap((field,i)=>{
+    const legacyIndex=Number(field.querySelector('input[type=radio]')?.name.match(/^q(\d+)$/)?.[1]);
+    const key=field.dataset.key??field.dataset.correct??field.dataset.answer??
+      (Number.isInteger(majmaKeys[i])?String(majmaKeys[i]):undefined)??
+      (Number.isInteger(legacyIndex)?legacyKey(legacyIndex):undefined);
+    const opts=[...field.querySelectorAll('label')].flatMap(label=>{
+      const input=label.querySelector('input[type=radio]');
+      const text=clean(label);
+      return input&&text?[{value:input.value,text}]:[];
+    });
+    const prompt=clean(field.querySelector('legend'));
+    if(!prompt||opts.length<2||opts.filter(option=>option.value===key).length!==1)return [];
+    const feedback=field.querySelector('details,.feedback')?.cloneNode(true);
+    feedback?.querySelector('summary')?.remove();
+    return [{id:path+':q'+i,subject,prompt,key,opts,explanation:clean(feedback)}];
+  });
+}
+
+function shuffle(rows){
+  const items=[...rows];
+  for(let i=items.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [items[i],items[j]]=[items[j],items[i]];
+  }
+  return items;
+}
+
 function parse(html,path,subject){if(path.startsWith('docs/itqan/')){
   const id=path.split('/').at(-1).replace(/\.md$/,'');
   const data=window.parseItqanPackage(html,id);
@@ -43,7 +88,8 @@ if(path.endsWith('.md'))return majmaMarkdown(html,path,subject);const d=new DOMP
   });
   return {cards,questions};
 }
-const questions=[...d.querySelectorAll('fieldset[data-key],fieldset[data-correct],fieldset[data-answer]')].map((x,i)=>({id:path+':q'+i,subject,prompt:clean(x.querySelector('legend')),key:x.dataset.key??x.dataset.correct??x.dataset.answer,opts:[...x.querySelectorAll('label')].map(l=>({value:l.querySelector('input[type=radio]')?.value,text:clean(l)})).filter(o=>o.value!==undefined),explanation:clean(x.querySelector('details,.feedback'))})).filter(q=>q.prompt&&q.opts.length>=2&&q.opts.filter(o=>o.value===q.key).length===1);return {cards,questions}}function next(){const saved={...engine.importedItqanCards(),...engine.state().cards},now=Date.now();current=cards.find(c=>saved[c.subject+':'+c.id]?.due<=now)||cards.find(c=>!saved[c.subject+':'+c.id]);$('front').textContent=current?.front||'مرور موعددار یا کارت جدید موجود نیست';$('back').textContent=current?.back||'';$('back').hidden=true;$('card-source').hidden=true;$('reveal').disabled=!current;$('good').disabled=$('again').disabled=true}async function load(){const token=++generation,subject=$('subject').value;
+return {cards,questions:parseFieldsets(d,path,subject)};}
+function next(){const saved={...engine.importedItqanCards(),...engine.state().cards},now=Date.now();current=cards.find(c=>saved[c.subject+':'+c.id]?.due<=now)||cards.find(c=>!saved[c.subject+':'+c.id]);$('front').textContent=current?.front||'مرور موعددار یا کارت جدید موجود نیست';$('back').textContent=current?.back||'';$('back').hidden=true;$('card-source').hidden=true;$('reveal').disabled=!current;$('good').disabled=$('again').disabled=true}async function load(){const token=++generation,subject=$('subject').value;
 pendingLoad?.abort();
 const controller=new AbortController();
 pendingLoad=controller;
@@ -51,13 +97,13 @@ stopTimer();
 $('timer').hidden=true;
 $('analysis').replaceChildren();
 $('duration').disabled=false;
-cards=[];questions=[];session=[];current=null;$('front').textContent='در حال بارگذاری';$('back').hidden=true;$('reveal').disabled=$('good').disabled=$('again').disabled=true;$('quiz').replaceChildren();$('grade').disabled=true;$('start').disabled=true;$('status').textContent='در حال بارگذاری';let failures=0;const sources=AcademyBankSources.filter(x=>x.subject===subject);for(let i=0;i<sources.length;i+=4){const results=await Promise.all(sources.slice(i,i+4).map(async s=>{try{const r=await fetch(s.path,{signal:controller.signal});if(!r.ok)throw Error(r.status);const html=await r.text();if(!html.trim())throw Error('Empty source');const parsed=parse(html,s.path,s.subject);if(!parsed.cards.length&&!parsed.questions.length)throw Error('No supported learning items');for(const item of [...parsed.cards,...parsed.questions])item.source=s.path;return parsed}catch{return null}}));if(token!==generation)return;for(const r of results){if(!r){failures++;continue}cards.push(...r.cards);questions.push(...r.questions)}if(!current&&cards.length)next()}$('status').textContent=cards.length+' کارت، '+questions.length+' تست؛ '+failures+' فایل ناموفق';$('start').disabled=!questions.length;next()}$('reveal').onclick=()=>{if(current){$('back').hidden=false;$('card-source').href=current.source;$('card-source').hidden=false;$('good').disabled=$('again').disabled=false}};for(const [id,known] of [['good',true],['again',false]])$(id).onclick=()=>{try{if(current){engine.review(current.subject,current.id,known);next()}}catch(e){$('status').textContent=e.message}};$('start').onclick=()=>{
+cards=[];questions=[];session=[];current=null;$('front').textContent='در حال بارگذاری';$('back').hidden=true;$('card-source').hidden=true;$('reveal').disabled=$('good').disabled=$('again').disabled=true;$('quiz').replaceChildren();$('grade').disabled=true;$('start').disabled=true;$('status').textContent='در حال بارگذاری';let failures=0;const sources=AcademyBankSources.filter(x=>x.subject===subject&&(!$('source').value||x.path===$('source').value));for(let i=0;i<sources.length;i+=4){const results=await Promise.all(sources.slice(i,i+4).map(async s=>{try{const r=await fetch(s.path,{signal:controller.signal});if(!r.ok)throw Error(r.status);const html=await r.text();if(!html.trim())throw Error('Empty source');const parsed=parse(html,s.path,s.subject);if(!parsed.cards.length&&!parsed.questions.length)throw Error('No supported learning items');for(const item of [...parsed.cards,...parsed.questions])item.source=s.path;return parsed}catch{return null}}));if(token!==generation)return;for(const r of results){if(!r){failures++;continue}cards.push(...r.cards);questions.push(...r.questions)}if(!current&&cards.length)next()}$('status').textContent=cards.length+' کارت، '+questions.length+' تست؛ '+failures+' فایل ناموفق';$('start').disabled=!questions.length;next()}$('reveal').onclick=()=>{if(current){$('back').hidden=false;$('card-source').href=current.source;$('card-source').hidden=false;$('good').disabled=$('again').disabled=false}};for(const [id,known] of [['good',true],['again',false]])$(id).onclick=()=>{try{if(current){engine.review(current.subject,current.id,known);next()}}catch(e){$('status').textContent=e.message}};$('start').onclick=()=>{
   if(session.length)return;
   $('start').disabled=true;
   $('duration').disabled=true;
-  $('subject').disabled=true;
+  $('subject').disabled=$('source').disabled=true;
   $('analysis').replaceChildren();
-  session=questions.slice();for(let i=session.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[session[i],session[j]]=[session[j],session[i]]}session=session.slice(0,20);$('quiz').replaceChildren();session.forEach((q,i)=>{const f=document.createElement('fieldset'),l=document.createElement('legend');l.textContent=q.prompt;f.append(l);q.opts.forEach(o=>{const label=document.createElement('label'),r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=o.value;label.append(r,document.createTextNode(o.text));f.append(label)});$('quiz').append(f)});$('grade').disabled=!session.length;
+  session=shuffle(questions).slice(0,20);$('quiz').replaceChildren();session.forEach((q,i)=>{const f=document.createElement('fieldset'),l=document.createElement('legend');l.textContent=q.prompt;f.append(l);shuffle(q.opts).forEach(o=>{const label=document.createElement('label'),r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=o.value;label.append(r,document.createTextNode(o.text));f.append(label)});$('quiz').append(f)});$('grade').disabled=!session.length;
   $('timer').hidden=false;
   deadline=Date.now()+Number($('duration').value)*60000;
   ticker=setInterval(updateTimer,250);
@@ -123,7 +169,7 @@ function grade(){
   }
   session=[];
   $('grade').disabled=true;
-  $('subject').disabled=false;
+  $('subject').disabled=$('source').disabled=false;
   $('duration').disabled=false;
   $('start').disabled=false;
   $('timer').hidden=true;
@@ -134,6 +180,28 @@ const requestedSubject=new URLSearchParams(location.search).get('subject');
 if ([...subjectSelect.options].some(option=>option.value===requestedSubject)) {
   subjectSelect.value=requestedSubject;
 }
-subjectSelect.onchange=load;
+const sourceSelect=$('source');
+function setSources(catalog){
+  const titles=new Map(catalog.map(item=>[item.path,item.book+' · '+item.title]));
+  const paths=AcademyBankSources.filter(item=>item.subject===subjectSelect.value);
+  sourceSelect.replaceChildren(new Option('همهٔ منابع این درس',''),
+    ...paths.map(item=>new Option(titles.get(item.path)||item.path,item.path)));
+}
+const catalogReady=fetch('study-catalog.json').then(response=>response.ok?response.json():[]).catch(()=>[]);
+let catalog=[];
+setSources(catalog);
+catalogReady.then(items=>{
+  catalog=items;
+  const selected=sourceSelect.value;
+  setSources(catalog);
+  sourceSelect.value=selected;
+});
+const requestedSource=new URLSearchParams(location.search).get('source');
+if([...sourceSelect.options].some(option=>option.value===requestedSource))sourceSelect.value=requestedSource;
+subjectSelect.onchange=()=>{
+  setSources(catalog);
+  load();
+};
+sourceSelect.onchange=load;
 load();
 })();
