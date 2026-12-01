@@ -273,6 +273,78 @@ async function verifyRestoredHubs(browser) {
   }
 }
 
+async function verifyLessonTools(browser) {
+  const page = await browser.newPage({viewport: {width: 320, height: 844}, isMobile: true, hasTouch: true});
+  await page.addInitScript(() => {
+    window.narration = {spoken: []};
+    Object.defineProperty(window, 'speechSynthesis', {value: {
+      getVoices: () => [{lang: 'fa-IR'}],
+      speak: part => window.narration.spoken.push({text: part.text, lang: part.lang}),
+      pause: () => { window.narration.paused = true; },
+      resume: () => { window.narration.paused = false; },
+      cancel: () => { window.narration.cancelled = true; },
+    }});
+    window.SpeechSynthesisUtterance = class {
+      constructor(text) { this.text = text; }
+    };
+  });
+  try {
+    await page.goto(base);
+    await page.locator('.book-heading').first().waitFor();
+    await page.locator('#nav [data-subject=tafsir]').click();
+    await page.fill('#search', 'عدم ملکه');
+    await page.getByRole('button', {name: /مطالعهٔ المیزان/}).first().click();
+    await page.locator('#narrate').waitFor();
+    assert.match(await page.locator('#lesson-guide').innerText(), /استاد حکیمی/);
+    await page.click('#diagram-toggle');
+    const chapterNode = page.locator('#diagram').getByRole('button', {name: /عدم ملکه/});
+    await chapterNode.click();
+    assert.match(await page.locator('#diagram .map-root').innerText(), /عدم ملکه/);
+    assert.ok(await page.locator('#diagram .map-branches li').count() > 0);
+    await page.click('#narrate');
+    assert.match(await page.evaluate(() => window.narration.spoken[0].text), /عدم ملکه/);
+    assert.equal(await page.evaluate(() => window.narration.spoken[0].lang), 'fa-IR');
+    await page.click('#narration-pause');
+    assert.equal(await page.evaluate(() => window.narration.paused), true);
+    await page.click('#narration-pause');
+    assert.equal(await page.evaluate(() => window.narration.paused), false);
+    await page.click('#narration-stop');
+    assert.equal(await page.evaluate(() => window.narration.cancelled), true);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2));
+
+    const sheetUrl = new URL(await page.locator('#lesson-pdf').getAttribute('href'), base + '/');
+    const sheet = await browser.newPage();
+    try {
+      await sheet.goto(sheetUrl.href);
+      await sheet.locator('#print-sheet:enabled').waitFor();
+      assert.match(await sheet.locator('.lesson-guide').innerText(), /استاد حکیمی/);
+      assert.match(await sheet.locator('.sheet-topic').innerText(), /عدم ملکه/);
+      await sheet.emulateMedia({media: 'print'});
+      assert.equal(await sheet.locator('.sheet-actions').isVisible(), false);
+      const pdf = await sheet.pdf({preferCSSPageSize: true, printBackground: true, path: process.env.ACADEMY_TEST_PDF});
+      assert.equal(pdf.subarray(0, 5).toString(), '%PDF-');
+    } finally {
+      await sheet.close();
+    }
+
+    const examples = [
+      ['itqan-v392.html', 'استاد رفیعی'],
+      ['arabic-sarf-001.html', 'استاد ادیب'],
+      ['hadith-understanding.html', 'استاد محدّثی'],
+      ['english-translation-en001.html', 'استاد فرهادی'],
+    ];
+    for (const [source, guide] of examples) {
+      const query = new URLSearchParams({source, level: 0});
+      await page.goto(base + '/lesson-sheet.html?' + query);
+      await page.locator('#print-sheet:enabled').waitFor();
+      assert.match(await page.locator('.lesson-guide').innerText(), new RegExp(guide));
+      assert.ok(await page.locator('.sheet-topic').count() > 0);
+    }
+  } finally {
+    await page.close();
+  }
+}
+
 async function main() {
   const browser = await chromium.launch({headless: true, executablePath: process.env.ACADEMY_CHROMIUM});
   try {
@@ -288,6 +360,7 @@ async function main() {
     }
     await verifySourcePractice(browser);
     await verifyRestoredHubs(browser);
+    await verifyLessonTools(browser);
     console.log('Desktop and mobile: five banks, preserved progress, timer, study levels, theme, plan and source-grounded tutor passed');
   } finally {
     await browser.close();

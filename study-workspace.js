@@ -1,4 +1,5 @@
 import {normalize, material, sourceUrl, bestPassages} from './study-material.js';
+import {guideCard, lessonSelection, lessonMap, createNarrator} from './lesson-tools.js';
 import {glossary} from './study-glossary.js';
 
 const $ = id => document.getElementById(id);
@@ -41,6 +42,16 @@ let current;
 let currentUnits = [];
 let opened = 0;
 let tutorTurn = 0;
+const narrator = createNarrator($('narration-status'), $('narrate'), $('narration-pause'), $('narration-stop'));
+function displayDiagram(show) {
+  $('diagram').hidden = !show;
+  $('diagram-toggle').setAttribute('aria-expanded', String(show));
+}
+$('diagram-toggle').onclick = () => displayDiagram($('diagram').hidden);
+$('reader').addEventListener('close', () => {
+  opened++;
+  narrator.reset();
+});
 const completedKey = 'academy.preview.completed';
 const activityKey = 'academy.study.activity';
 const settingsKey = 'academy.study.settings';
@@ -87,7 +98,12 @@ function renderLibrary() {
   const cards = $('cards');
   cards.replaceChildren();
   if (!filtered.length) cards.append(make('p', catalog.length ? 'منبعی با این فیلتر پیدا نشد.' : 'در حال دریافت فهرست منابع…'));
+  let lastBook = '';
   for (const item of filtered.slice(0, pageSize)) {
+    if (item.book !== lastBook) {
+      cards.append(make('h3', item.book, 'book-heading'));
+      lastBook = item.book;
+    }
     const article = make('article', undefined, 'resource');
     article.append(make('span', symbols[item.subject], 'tool-icon'));
     article.firstChild.setAttribute('aria-hidden', 'true');
@@ -167,6 +183,11 @@ async function openReader(item, resume = false) {
   const token = ++opened;
   current = item;
   currentUnits = [];
+  narrator.reset();
+  $('lesson-actions').hidden = true;
+  $('lesson-guide').replaceChildren(guideCard(item.subject));
+  $('diagram').replaceChildren();
+  displayDiagram(false);
   $('reader-title').textContent = item.title;
   $('reader-meta').textContent = subjects[item.subject] + ' · ' + item.book;
   $('original').href = item.path;
@@ -204,13 +225,30 @@ async function openReader(item, resume = false) {
 }
 function renderLesson() {
   const chapter = $('chapter').value;
-  const units = chapter === '' ? currentUnits.slice(0, 12) : [currentUnits[Number(chapter)]];
   const level = Number($('level').value);
+  const selected = lessonSelection(currentUnits, chapter, level);
+  narrator.reset();
+  const diagram = $('diagram');
+  diagram.replaceChildren();
+  $('lesson-actions').hidden = !selected.length;
+  if (selected.length) {
+    diagram.append(lessonMap(current, selected, chapter, index => {
+      $('chapter').value = String(index);
+      $('chapter').onchange();
+    }));
+    $('lesson-pdf').href = 'lesson-sheet.html?' +
+      new URLSearchParams({source: current.path, level, chapter});
+    $('narrate').onclick = () => {
+      const narration = (chapter === '' ? selected.slice(0, 12) : selected).flatMap(({unit, rows}) =>
+        [unit.title, ...(chapter === '' ? rows.slice(0, 4) : rows).map(row => row.text)]);
+      narrator.play(narration.join('. ').replace(/\s+/g, ' '));
+    };
+  } else {
+    displayDiagram(false);
+  }
   const content = $('lesson');
   content.replaceChildren();
-  for (const unit of units) {
-    const rows = unit.rows.filter(row => row.level === level || row.level === null);
-    if (!rows.length) continue;
+  for (const {unit, rows} of selected.slice(0, chapter === '' ? 12 : 1)) {
     const article = make('article');
     article.append(make('h3', unit.title));
     for (const row of (chapter === '' ? rows.slice(0, 4) : rows)) article.append(make('p', row.text));
@@ -218,7 +256,7 @@ function renderLesson() {
     content.append(article);
   }
   if (!content.children.length) content.textContent = 'برای این سطح، متن جداگانه‌ای در این بخش ثبت نشده است. نسخهٔ کامل یا سطح دیگری را باز کنید.';
-  if (chapter === '' && currentUnits.length > 12) content.append(make('p', 'برای بخش‌های بیشتر، موضوع را از فهرست بالا انتخاب کنید.', 'muted'));
+  if (chapter === '' && selected.length > 12) content.append(make('p', 'برای بخش‌های بیشتر، موضوع را از فهرست بالا انتخاب کنید.', 'muted'));
 }
 $('chapter').onchange = $('level').onchange = () => {
   settings.position = {

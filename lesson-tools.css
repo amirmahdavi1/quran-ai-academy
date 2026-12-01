@@ -1,0 +1,42 @@
+.book-heading { margin: 22px 0 6px; color: var(--accent); }
+.lesson-guide {
+  display: flex; gap: 12px; align-items: center; padding: 11px 13px;
+  border: 1px solid var(--line); border-inline-start: 4px solid var(--guide-color);
+  background: var(--paper); border-radius: 12px; margin-block: 10px;
+}
+.lesson-guide p { margin: 0; }
+.guide-portrait {
+  flex: 0 0 44px; inline-size: 44px; block-size: 44px; display: grid;
+  place-items: center; background: var(--soft); border-radius: 50%; font-size: 26px;
+}
+.lesson-actions { margin-block: 10px; }
+.lesson-map { margin-block: 14px; }
+.map-root {
+  width: fit-content; padding: 6px 12px; border-radius: 9px;
+  background: var(--soft); color: var(--accent); font-weight: bold;
+}
+.map-branches {
+  list-style: none; padding-inline-start: 16px; margin: 0 12px 0 0;
+  border-inline-start: 2px solid var(--line); overflow-wrap: anywhere;
+}
+.map-branches li { position: relative; padding: 5px 0; }
+.map-branches li::before {
+  content: ""; position: absolute; inset-inline-start: -17px; inset-block-start: 50%;
+  inline-size: 13px; border-block-start: 2px solid var(--line);
+}
+.map-branches button { text-align: start; }
+#diagram:not([hidden]) { padding: 4px 10px; border: 1px solid var(--line); border-radius: 12px; }
+.lesson-sheet { max-inline-size: 780px; margin-inline: auto; padding: 16px; }
+.sheet-actions { margin-block-end: 18px; }
+.sheet-topic { border-block-start: 1px solid var(--line); margin-block: 18px; padding-block: 10px; }
+.sheet-topic h2 { break-after: avoid; }
+.sheet-topic p { overflow-wrap: anywhere; }
+@page { size: A4; margin: 16mm; }
+@media print {
+  .lesson-sheet { padding: 0; background: #fff; color: #182522; font-size: 11pt; }
+  .sheet-actions { display: none; }
+  .lesson-guide { break-inside: avoid; print-color-adjust: exact; }
+  .map-root { print-color-adjust: exact; }
+  .map-branches li { break-inside: avoid; }
+  .sheet-topic a { text-decoration: underline; }
+}
