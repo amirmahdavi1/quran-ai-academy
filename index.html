@@ -39,7 +39,7 @@
 <li><a href="bayan-naskh-v440.html#coverage">جدول تطبیقی</a></li>
 <li><a href="bayan-naskh-v440.html#quiz">آزمون جامع</a></li>
 <li><a href="bayan-naskh-v440.html#audit">ممیزی</a></li></ul></details>
-<details><summary><span>الاتقان · جلال‌الدین سیوطی</span><small>۴ بخش</small></summary><ul><li><a href="itqan-selected.html">مرکز ۱۸ مبحث و ثبت پیشرفت مطالعه</a></li>
+<details><summary><span>الاتقان · جلال‌الدین سیوطی</span><small>۵ بخش</small></summary><ul><li><a href="itqan-persian.html">الاتقان فارسی — ۲۵ بسته، درس، مرور هوشمند و آزمون <span id="itqan-persian-mini"></span></a></li><li><a href="itqan-selected.html">مرکز ۱۸ مبحث و ثبت پیشرفت مطالعه</a></li>
 <li><a href="itqan-v428.html#exam">آزمون جامع ۶۷ سؤال</a></li>
 <li><a href="itqan-majaz-supplement-v523.html#v523">درس تکمیلی</a></li>
 <li><a href="itqan-v412.html#v412">درس اصلی</a></li></ul></details>
@@ -555,4 +555,4 @@ selectSubject();
 window.addEventListener('hashchange', selectSubject);
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(() => {});
 </script>
-</body></html>
+<script>(()=>{const n=document.getElementById('itqan-persian-mini');function refresh(){try{const s=JSON.parse(localStorage.getItem('quranAcademy.itqan.persian.v1')||'{}');const count=Object.values(s.read||{}).filter(Boolean).length;n.textContent=' · مطالعه: '+count.toLocaleString('fa-IR')+' از ۷۵ سطح'}catch{n.textContent=''}}refresh();window.addEventListener('storage',refresh);window.addEventListener('focus',refresh)})();</script></body></html>
