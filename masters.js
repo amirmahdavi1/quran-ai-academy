@@ -135,9 +135,12 @@ function questions(panel, lesson) {
 }
 
 function audio(panel, lesson) {
-  const recording = recordings[lesson.subject];
+  const recording = lesson.narration
+    ? {script: lesson.narration, file: 'masters-audio/' + lesson.id + '.mp3'}
+    : recordings[lesson.subject];
   panel.append(create('h3', 'تدریس صوتی ' + subjects[lesson.subject].name));
-  const topics = lessons.filter(item => item.subject === lesson.subject);
+  const topics = lesson.narration ? [lesson] : lessons.filter(item =>
+    item.subject === lesson.subject && !item.narration);
   panel.append(create('p', topics.map(item => item.title).join(' و ')));
   if (recording.file) {
     const player = create('audio');
