@@ -202,9 +202,10 @@ async function openReader(item, resume = false) {
   $('reader-title').textContent = item.title;
   $('reader-meta').textContent = subjects[item.subject] + ' · ' + item.book;
   $('original').href = item.path;
-  $('source-practice').hidden = !practicePaths.has(item.path);
-  $('source-practice').href = 'academy-bank.html?' +
-    new URLSearchParams({subject: item.subject, source: item.path});
+  const practiceUrl = 'academy-bank.html?' + new URLSearchParams({subject: item.subject, source: item.path});
+  $('source-cards').hidden = $('source-practice').hidden = !practicePaths.has(item.path);
+  $('source-cards').href = practiceUrl + '#flashcards';
+  $('source-practice').href = practiceUrl + '#quiz-section';
   $('complete').textContent = done.has(item.path) ? '✓ مطالعه ثبت شده' : 'ثبت مطالعه';
   $('complete').disabled = done.has(item.path);
   $('chapter').replaceChildren(option('', 'همهٔ موضوع‌ها'));
@@ -263,6 +264,16 @@ function renderLesson() {
     const article = make('article');
     article.append(make('h3', unit.title));
     for (const row of (chapter === '' ? rows.slice(0, 4) : rows)) article.append(make('p', row.text));
+    if (chapter !== '' && unit.cards?.length) {
+      const group = make('section', undefined, 'topic-cards');
+      group.append(make('h4', 'فلش‌کارت‌های همین بخش'));
+      for (const card of unit.cards) {
+        const details = make('details');
+        details.append(make('summary', card.front), make('p', card.back));
+        group.append(details);
+      }
+      article.append(group);
+    }
     article.append(link('ارجاع به بخش اصلی ←', sourceUrl(current, unit)));
     content.append(article);
   }

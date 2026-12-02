@@ -1,6 +1,7 @@
 const LEVEL = /^(?:سطح\s+)?(پایه|ساده|مقدماتی|متوسط|میانی|پیشرفته|تخصصی)(?=\s|[:：—–-]|$)/;
 const HEADING = 'h1,h2,h3,h4,h5';
 const BODY = 'p,li,dd,blockquote,pre';
+const CARD = /^فلش[‌ -]?کارت\s*[:：—–-]\s*/;
 const EXAMPLE = /(?:^|[.!؟:\s])(?:مثال|نمونه|شاهد)(?=\s|[:：])/;
 const exercise = /فلش[‌ -]?کارت|بانک تست|آزمون|تمرین|کنترل کیفیت/;
 const tidy = value => value.replace(/\s+/g, ' ').trim();
@@ -49,11 +50,24 @@ function htmlUnits(raw, title) {
   units.push(unit);
   let level = null;
   let skip = false;
-  for (const node of doc.querySelectorAll(HEADING + ',' + BODY)) {
-    if (node.closest('nav,aside,footer,form,fieldset,details,template,[hidden]') ||
+  for (const node of doc.querySelectorAll(HEADING + ',' + BODY + ',summary')) {
+    if (node.closest('nav,aside,footer,form,fieldset,template,[hidden]') ||
         node.parentElement.closest('li,blockquote,dd')) continue;
+    const detail = node.closest('details');
     const text = tidy(node.textContent);
     if (!text) continue;
+    if (node.matches('summary')) {
+      if (!skip && detail && CARD.test(text)) {
+        const front = text.replace(CARD, '');
+        const copy = detail.cloneNode(true);
+        copy.querySelector(':scope > summary')?.remove();
+        const back = tidy(copy.textContent);
+        if (front && back) (unit.cards ??= []).push({front, back});
+      }
+      continue;
+    }
+    const detailLevel = detail ? levelOf(tidy(detail.querySelector(':scope > summary')?.textContent ?? '')) : null;
+    if (detail && detailLevel === null) continue;
     if (node.matches(HEADING)) {
       skip = exercise.test(text) && levelOf(text) === null;
       level = levelOf(text);
@@ -61,7 +75,7 @@ function htmlUnits(raw, title) {
       if (!skip) units.push(unit);
     } else if (!skip) {
       const explicit = node.querySelector(':scope > b:first-child, :scope > strong:first-child');
-      unit.rows.push({text, level: levelOf(explicit ? tidy(explicit.textContent) : text) ?? level, example: EXAMPLE.test(text)});
+      unit.rows.push({text, level: levelOf(explicit ? tidy(explicit.textContent) : text) ?? detailLevel ?? level, example: EXAMPLE.test(text)});
     }
   }
   return units;

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#183c35">
+<title>مرور کنکور ارشد | آکادمی قرآن</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="masters.css">
+<script defer src="academy-learning-engine.js"></script>
+<script type="module" src="masters.js"></script>
+</head>
+<body>
+<a class="skip" href="#study">رفتن به محتوای مطالعه</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><span aria-hidden="true">۞</span> آکادمی قرآن</a>
+  <a href="index.html#library">کتابخانهٔ کامل</a>
+</header>
+<main class="layout">
+  <aside class="rail" aria-label="فهرست درس‌ها">
+    <h2>درس‌های ارشد</h2>
+    <nav id="subjects" aria-label="درس‌ها"></nav>
+    <div id="chapters"></div>
+  </aside>
+  <div class="main-area">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">علوم قرآن و حدیث</p>
+        <h1 id="page-title">مرور کنکور ارشد</h1>
+        <p>نکته‌های دشوار را با مثال بخوان، از خودت امتحان بگیر و با فلش‌کارت مرور کن.</p>
+        <a class="hero-link" href="masters-illustrated.pdf" download>دانلود جزوهٔ تصویری</a>
+      </div>
+      <img src="masters-illustration.webp" width="520" height="300" alt="">
+    </section>
+    <section class="workbook" id="study" tabindex="-1" aria-labelledby="topic-title">
+      <div class="topic-head">
+        <p id="breadcrumb"></p>
+        <h2 id="topic-title"></h2>
+      </div>
+      <nav id="views" aria-label="ابزارهای این مبحث"></nav>
+      <div id="panel"></div>
+      <div class="references">
+        <a id="source-link">درس‌نامهٔ کاملِ منبع</a>
+        <a id="bank-link">بانک تست زمان‌دار این درس</a>
+      </div>
+    </section>
+    <p class="progress" id="progress" role="status"></p>
+  </div>
+</main>
+</body>
+</html>

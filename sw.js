@@ -1,8 +1,9 @@
-const CACHE = 'quran-academy-study-v7';
+const CACHE = 'quran-academy-study-v8';
 const SHELL = [
   './', './index.html', './academy-final-preview.html', './study-workspace.css',
   './study-workspace.js', './study-material.js', './study-glossary.js',
   './study-catalog.json', './lesson-tools.js', './lesson-tools.css', './lesson-sheet.js', './lesson-sheet.html', './academy-theme.js', './academy-learning-engine.js',
+  './masters.html', './masters.css', './masters.js', './masters-lessons.js', './masters-recordings.js',
   './academy-bank-sources.js', './manifest.webmanifest', './icon.svg',
 ];
 self.addEventListener('install', event => {

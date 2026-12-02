@@ -1,0 +1,206 @@
+import {lessons, subjects} from './masters-lessons.js';
+import {recordings} from './masters-recordings.js';
+import {createNarrator} from './lesson-tools.js';
+
+const byId = id => document.getElementById(id);
+const engine = globalThis.AcademyLearning.create(localStorage);
+const numeral = new Intl.NumberFormat('fa-IR');
+const views = {notes:'جزوهٔ امتحانی', cards:'فلش‌کارت', questions:'نمونه‌سؤال', audio:'آموزش صوتی'};
+const validLesson = id => lessons.find(lesson => lesson.id === id);
+let state = readLocation();
+
+function create(tag, label, className) {
+  const node = document.createElement(tag);
+  if (label) node.textContent = label;
+  if (className) node.className = className;
+  return node;
+}
+
+function readLocation() {
+  const params = new URLSearchParams(location.search);
+  const requested = validLesson(params.get('topic'));
+  const group = Object.hasOwn(subjects, params.get('subject')) ? params.get('subject') : 'quran';
+  return {
+    lesson: requested ?? lessons.find(lesson => lesson.subject === group),
+    view: Object.hasOwn(views, params.get('view')) ? params.get('view') : 'notes',
+  };
+}
+
+function viewUrl(lesson, view) {
+  return 'masters.html?' + new URLSearchParams({topic: lesson.id, view});
+}
+
+function route(label, lesson, view, active, target) {
+  const link = create('a', label);
+  link.href = viewUrl(lesson, view);
+  if (active) link.setAttribute('aria-current', 'page');
+  link.onclick = event => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    if (lesson !== state.lesson || view !== state.view) {
+      history.pushState(null, '', link.href);
+      state = {lesson, view};
+      render();
+    }
+    document.querySelector(target)?.focus({preventScroll: true});
+    if (target !== '#views [aria-current]' && window.matchMedia('(max-width: 820px)').matches) {
+      byId('study').scrollIntoView({block: 'start'});
+      byId('study').focus({preventScroll: true});
+    }
+  };
+  return link;
+}
+
+function updateProgress(lesson) {
+  const entries = engine.state().cards;
+  const reviewed = lesson.cards.filter((_, i) => entries[lesson.subject + ':' + cardId(lesson, i)]).length;
+  byId('progress').textContent = numeral.format(reviewed) + ' از ' +
+    numeral.format(lesson.cards.length) + ' کارت این مبحث مرور شده · ذخیره در همین مرورگر';
+}
+
+function cardId(lesson, index) {
+  return 'masters:' + lesson.id + ':' + index;
+}
+
+function notes(panel, lesson) {
+  panel.append(create('h3', 'نکته‌های امتحانی'));
+  const list = create('ol', '', 'points');
+  for (const point of lesson.points) list.append(create('li', point));
+  panel.append(list);
+  for (const [heading, text, kind] of [
+    ['مثال حل‌شده', lesson.example, 'example'],
+    ['دام امتحانی', lesson.trap, 'trap'],
+  ]) {
+    const box = create('section', '', 'callout ' + kind);
+    box.append(create('h3', heading), create('p', text));
+    panel.append(box);
+  }
+}
+
+function cards(panel, lesson, index = 0, focus = false) {
+  const [question, answer] = lesson.cards[index];
+  const view = create('section', '', 'flashcard');
+  view.append(create('p', 'کارت ' + numeral.format(index + 1) + ' از ' + numeral.format(lesson.cards.length), 'counter'));
+  view.append(create('h3', question));
+  const response = create('p', answer, 'answer');
+  response.hidden = true;
+  response.tabIndex = -1;
+  const reveal = create('button', 'نمایش پاسخ', 'solid');
+  const review = create('div', '', 'row');
+  review.hidden = true;
+  const status = create('p');
+  status.setAttribute('role', 'status');
+  reveal.onclick = () => {
+    response.hidden = review.hidden = false;
+    reveal.hidden = true;
+    response.focus();
+  };
+  for (const [label, known] of [['دوباره بخوانم', false], ['بلد بودم', true]]) {
+    const button = create('button', label);
+    button.onclick = () => {
+      try {
+        engine.review(lesson.subject, cardId(lesson, index), known);
+      } catch {
+        status.textContent = 'ذخیرهٔ مرور انجام نشد. دوباره امتحان کنید.';
+        return;
+      }
+      updateProgress(lesson);
+      cards(panel, lesson, (index + 1) % lesson.cards.length, true);
+    };
+    review.append(button);
+  }
+  const next = create('button', 'کارت بعدی');
+  next.onclick = () => cards(panel, lesson, (index + 1) % lesson.cards.length, true);
+  const actions = create('div', '', 'row');
+  actions.append(reveal, next);
+  view.append(response, actions, review, status);
+  panel.replaceChildren(view);
+  if (focus) reveal.focus();
+}
+
+function questions(panel, lesson) {
+  panel.append(create('h3', 'سؤال‌های تألیفی با پاسخ تشریحی'));
+  for (const [i, [prompt, answer]] of lesson.questions.entries()) {
+    const item = create('section', '', 'exam-item');
+    const label = create('label', numeral.format(i + 1) + '٫ ' + prompt);
+    const draft = create('textarea');
+    draft.rows = 3;
+    draft.placeholder = 'پاسخ خودت را اینجا بنویس';
+    label.append(draft);
+    const solution = create('details');
+    solution.append(create('summary', 'دیدن پاسخ تشریحی'), create('p', answer));
+    item.append(label, solution);
+    panel.append(item);
+  }
+}
+
+function audio(panel, lesson) {
+  const recording = recordings[lesson.subject];
+  panel.append(create('h3', 'تدریس صوتی ' + subjects[lesson.subject].name));
+  const topics = lessons.filter(item => item.subject === lesson.subject);
+  panel.append(create('p', topics.map(item => item.title).join(' و ')));
+  if (recording.file) {
+    const player = create('audio');
+    player.controls = true;
+    player.preload = 'none';
+    player.src = recording.file;
+    previousAudio = () => player.pause();
+    const download = create('a', 'دانلود فایل MP3', 'download');
+    download.href = recording.file;
+    download.download = '';
+    panel.append(player, download);
+  } else {
+    const play = create('button', 'خواندن با صدای دستگاه', 'solid');
+    const pause = create('button', 'مکث');
+    const stop = create('button', 'توقف');
+    const controls = create('div', '', 'row');
+    const status = create('p', 'پخش به صدای فارسی نصب‌شده در دستگاه بستگی دارد.');
+    status.setAttribute('role', 'status');
+    const narrator = createNarrator(status, play, pause, stop);
+    previousAudio = narrator.reset;
+    play.textContent = 'خواندن با صدای دستگاه';
+    play.onclick = () => narrator.play(recording.script);
+    controls.append(play, pause, stop);
+    panel.append(controls, status);
+  }
+  const script = create('details', '', 'transcript');
+  script.append(create('summary', 'متن تدریس'), create('p', recording.script));
+  panel.append(script);
+}
+
+let previousAudio;
+function render() {
+  previousAudio?.();
+  previousAudio = undefined;
+  const {lesson, view} = state;
+  const subject = subjects[lesson.subject];
+  document.documentElement.style.setProperty('--topic', subject.color);
+  byId('subjects').replaceChildren(...Object.entries(subjects).map(([id, item]) => {
+    const active = id === lesson.subject;
+    const first = active ? lesson : lessons.find(topic => topic.subject === id);
+    const link = route(item.name, first, 'notes', active, '#subjects [aria-current]');
+    const mark = create('span', item.mark);
+    mark.setAttribute('aria-hidden', 'true');
+    link.prepend(mark);
+    return link;
+  }));
+  const chapters = byId('chapters');
+  chapters.replaceChildren(create('h3', 'فصل‌های مرور'));
+  for (const topic of lessons.filter(item => item.subject === lesson.subject)) {
+    const link = route(topic.title, topic, 'notes', lesson.id === topic.id, '#chapters [aria-current]');
+    link.prepend(create('small', topic.chapter));
+    chapters.append(link);
+  }
+  byId('breadcrumb').textContent = [subject.name, lesson.book, lesson.chapter].join('  /  ');
+  byId('topic-title').textContent = lesson.title;
+  byId('views').replaceChildren(...Object.entries(views).map(([id, label]) =>
+    route(label, lesson, id, id === view, '#views [aria-current]')));
+  byId('source-link').href = lesson.source;
+  byId('bank-link').href = 'academy-bank.html?subject=' + lesson.subject + '#quiz-section';
+  const panel = byId('panel');
+  panel.replaceChildren();
+  ({notes, cards, questions, audio})[view](panel, lesson);
+  updateProgress(lesson);
+}
+window.addEventListener('popstate', () => { state = readLocation(); render(); });
+render();
