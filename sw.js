@@ -1,9 +1,9 @@
-const CACHE = 'quran-academy-study-v8';
+const CACHE = 'quran-academy-study-v9';
 const SHELL = [
   './', './index.html', './academy-final-preview.html', './study-workspace.css',
   './study-workspace.js', './study-material.js', './study-glossary.js',
   './study-catalog.json', './lesson-tools.js', './lesson-tools.css', './lesson-sheet.js', './lesson-sheet.html', './academy-theme.js', './academy-learning-engine.js',
-  './masters.html', './masters.css', './masters.js', './masters-lessons.js', './masters-recordings.js',
+  './masters.html', './masters.css', './masters.js', './masters-lessons.js', './masters-recordings.js', './masters-motion.js',
   './academy-bank-sources.js', './manifest.webmanifest', './icon.svg',
 ];
 self.addEventListener('install', event => {
@@ -16,7 +16,7 @@ self.addEventListener('activate', event => {
 });
 self.addEventListener('fetch', event => {
   const request = event.request;
-  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  if (request.method !== 'GET' || request.headers.has('Range') || new URL(request.url).origin !== self.location.origin) return;
   event.respondWith(fetch(request).then(response => {
     if (response.ok) {
       const copy = response.clone();

@@ -1,11 +1,12 @@
 import {lessons, subjects} from './masters-lessons.js';
 import {recordings} from './masters-recordings.js';
+import {motionLessons} from './masters-motion.js';
 import {createNarrator} from './lesson-tools.js';
 
 const byId = id => document.getElementById(id);
 const engine = globalThis.AcademyLearning.create(localStorage);
 const numeral = new Intl.NumberFormat('fa-IR');
-const views = {notes:'جزوهٔ امتحانی', cards:'فلش‌کارت', questions:'نمونه‌سؤال', audio:'آموزش صوتی'};
+const views = {notes:'جزوهٔ امتحانی', cards:'فلش‌کارت', questions:'نمونه‌سؤال', audio:'آموزش صوتی', motion:'موشن‌گرافی'};
 const validLesson = id => lessons.find(lesson => lesson.id === id);
 let state = readLocation();
 
@@ -165,7 +166,7 @@ function audio(panel, lesson) {
     player.controls = true;
     player.preload = 'none';
     player.src = recording.file;
-    previousAudio = () => player.pause();
+    stopMedia = () => player.pause();
     const download = create('a', 'دانلود فایل MP3', 'download');
     download.href = recording.file;
     download.download = '';
@@ -178,7 +179,7 @@ function audio(panel, lesson) {
     const status = create('p', 'پخش به صدای فارسی نصب‌شده در دستگاه بستگی دارد.');
     status.setAttribute('role', 'status');
     const narrator = createNarrator(status, play, pause, stop);
-    previousAudio = narrator.reset;
+    stopMedia = narrator.reset;
     play.textContent = 'خواندن با صدای دستگاه';
     play.onclick = () => narrator.play(recording.script);
     controls.append(play, pause, stop);
@@ -189,17 +190,57 @@ function audio(panel, lesson) {
   panel.append(script);
 }
 
-let previousAudio;
+function motion(panel, lesson) {
+  const film = motionLessons[lesson.id];
+  const duration = numeral.format(Math.floor(film.duration / 60)) + ':' +
+    new Intl.NumberFormat('fa-IR', {minimumIntegerDigits: 2}).format(film.duration % 60);
+  const figure = create('figure', '', 'motion-figure');
+  const player = create('video');
+  player.controls = true;
+  player.playsInline = true;
+  player.preload = 'metadata';
+  player.width = 540;
+  player.height = 960;
+  player.poster = film.poster;
+  player.src = film.video + (film.start ? '#t=' + film.start : '');
+  player.setAttribute('aria-label', 'موشن‌گرافی ' + lesson.title);
+  stopMedia = () => player.pause();
+
+  const info = create('figcaption');
+  info.append(create('h3', 'موشن‌گرافی ' + lesson.title));
+  const paired = lessons.find(item => item.id !== lesson.id && motionLessons[item.id]?.video === film.video);
+  const note = paired ? 'این ویدئو مبحث «' + paired.title + '» را هم پوشش می‌دهد.' : '';
+  info.append(create('p', 'ویدئوی عمودی · ' + duration + ' · گویندگی فارسی'));
+  if (note) info.append(create('p', note));
+
+  const download = create('a', 'دانلود MP4', 'download');
+  download.href = film.video;
+  download.download = '';
+  info.append(download);
+  const transcript = create('details', '', 'transcript');
+  transcript.append(create('summary', 'متن گویندگی'),
+    create('p', lesson.narration ?? recordings[lesson.subject].script));
+  info.append(transcript);
+  const error = create('p', 'پخش در این مرورگر ممکن نشد. از پیوند دانلود استفاده کن.');
+  error.hidden = true;
+  error.setAttribute('role', 'status');
+  player.addEventListener('error', () => { error.hidden = false; });
+  info.append(error);
+  figure.append(player, info);
+  panel.append(figure);
+}
+
+let stopMedia;
 function render() {
-  previousAudio?.();
-  previousAudio = undefined;
+  stopMedia?.();
+  stopMedia = undefined;
   const {lesson, view} = state;
   const subject = subjects[lesson.subject];
   document.documentElement.style.setProperty('--topic', subject.color);
   byId('subjects').replaceChildren(...Object.entries(subjects).map(([id, item]) => {
     const active = id === lesson.subject;
     const first = active ? lesson : lessons.find(topic => topic.subject === id);
-    const link = route(item.name, first, 'notes', active, '#subjects [aria-current]');
+    const link = route(item.name, first, view, active, '#subjects [aria-current]');
     const mark = create('span', item.mark);
     mark.setAttribute('aria-hidden', 'true');
     link.prepend(mark);
@@ -208,7 +249,7 @@ function render() {
   const chapters = byId('chapters');
   chapters.replaceChildren(create('h3', 'فصل‌های مرور'));
   for (const topic of lessons.filter(item => item.subject === lesson.subject)) {
-    const link = route(topic.title, topic, 'notes', lesson.id === topic.id, '#chapters [aria-current]');
+    const link = route(topic.title, topic, view, lesson.id === topic.id, '#chapters [aria-current]');
     link.prepend(create('small', topic.chapter));
     chapters.append(link);
   }
@@ -220,7 +261,7 @@ function render() {
   byId('bank-link').href = 'academy-bank.html?subject=' + lesson.subject + '#quiz-section';
   const panel = byId('panel');
   panel.replaceChildren();
-  ({notes, cards, questions, audio})[view](panel, lesson);
+  ({notes, cards, questions, audio, motion})[view](panel, lesson);
   updateProgress(lesson);
 }
 window.addEventListener('popstate', () => { state = readLocation(); render(); });
