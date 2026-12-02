@@ -119,13 +119,31 @@ function cards(panel, lesson, index = 0, focus = false) {
 }
 
 function questions(panel, lesson) {
-  panel.append(create('h3', 'سؤال‌های تألیفی با پاسخ تشریحی'));
+  const status = create('p', 'پاسخ‌های تمرینی فقط در همین مرورگر ذخیره می‌شوند.');
+  status.setAttribute('role', 'status');
+  panel.append(create('h3', 'سؤال‌های تألیفی با پاسخ تشریحی'), status);
   for (const [i, [prompt, answer]] of lesson.questions.entries()) {
     const item = create('section', '', 'exam-item');
     const label = create('label', numeral.format(i + 1) + '٫ ' + prompt);
     const draft = create('textarea');
     draft.rows = 3;
     draft.placeholder = 'پاسخ خودت را اینجا بنویس';
+    // Include the prompt so editing or reordering questions never attaches a draft to a different question.
+    const key = 'academy.masters.draft.v1:' + lesson.id + ':' + prompt;
+    try {
+      draft.value = localStorage.getItem(key) ?? '';
+    } catch {
+      status.textContent = 'ذخیرهٔ پاسخ در این مرورگر در دسترس نیست.';
+    }
+    draft.addEventListener('input', () => {
+      try {
+        if (draft.value) localStorage.setItem(key, draft.value);
+        else localStorage.removeItem(key);
+        status.textContent = 'پاسخ‌های تمرینی فقط در همین مرورگر ذخیره می‌شوند.';
+      } catch {
+        status.textContent = 'آخرین تغییر پاسخ ذخیره نشد. قبل از خروج آن را کپی کن.';
+      }
+    });
     label.append(draft);
     const solution = create('details');
     solution.append(create('summary', 'دیدن پاسخ تشریحی'), create('p', answer));

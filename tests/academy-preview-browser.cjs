@@ -345,6 +345,41 @@ async function verifyLessonTools(browser) {
   }
 }
 
+async function verifyMastersDrafts(browser, options) {
+  const page = await browser.newPage({...options, serviceWorkers: 'block'});
+  try {
+    await page.goto(base + '/masters.html?topic=makki&view=questions');
+    const first = page.locator('#panel textarea').first();
+    const answer = 'پاسخ تمرینی: معیار مشهور، هجرت است.';
+    await first.fill(answer);
+    assert.equal(await page.locator('#panel textarea').nth(1).inputValue(), '');
+    await page.getByRole('link', {name: 'فلش‌کارت', exact: true}).click();
+    await page.goBack();
+    assert.equal(await first.inputValue(), answer);
+    await page.reload();
+    assert.equal(await first.inputValue(), answer);
+    await page.goto(base + '/masters.html?topic=naskh&view=questions');
+    assert.equal(await first.inputValue(), '');
+    await page.goBack();
+    assert.equal(await first.inputValue(), answer);
+    await page.evaluate(() => {
+      Storage.prototype.setItem = () => { throw new DOMException('Quota exceeded', 'QuotaExceededError'); };
+    });
+    await first.fill('پاسخ ذخیره‌نشده');
+    assert.match(await page.locator('#panel').getByRole('status').innerText(), /آخرین تغییر پاسخ ذخیره نشد/);
+    assert.equal(await first.inputValue(), 'پاسخ ذخیره‌نشده');
+    await page.reload();
+    assert.equal(await first.inputValue(), answer);
+    await first.fill('');
+    await page.reload();
+    assert.equal(await first.inputValue(), '');
+    assert.equal(await page.evaluate(() => Object.keys(localStorage)
+      .filter(key => key.startsWith('academy.masters.draft.v1:')).length), 0);
+  } finally {
+    await page.close();
+  }
+}
+
 async function main() {
   const browser = await chromium.launch({headless: true, executablePath: process.env.ACADEMY_CHROMIUM});
   try {
@@ -361,6 +396,8 @@ async function main() {
     await verifySourcePractice(browser);
     await verifyRestoredHubs(browser);
     await verifyLessonTools(browser);
+    await verifyMastersDrafts(browser, {viewport: {width: 1280, height: 900}});
+    await verifyMastersDrafts(browser, {viewport: {width: 360, height: 844}, isMobile: true, hasTouch: true});
     console.log('Desktop and mobile: five banks, preserved progress, timer, study levels, theme, plan and source-grounded tutor passed');
   } finally {
     await browser.close();
