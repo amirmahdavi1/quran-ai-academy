@@ -14,5 +14,13 @@
   "wisdom": {
     "video": "itqan-media/wisdom.mp4",
     "audio": "itqan-media/wisdom.mp3"
+  },
+  "quran-sunna": {
+    "video": "itqan-media/quran-sunna.mp4",
+    "audio": "itqan-media/quran-sunna.mp3"
+  },
+  "naskh-scope": {
+    "video": "itqan-media/naskh-scope.mp4",
+    "audio": "itqan-media/naskh-scope.mp3"
   }
 }
