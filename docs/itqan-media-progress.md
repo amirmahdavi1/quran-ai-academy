@@ -5,3 +5,12 @@
 - Technical audio verified with FFprobe and per-segment levels. Neither the pronunciation nor likeness to the user's fluid-pressure style reference has been verified by listening, and the sample does not cover all units inside type 47.
 - Reproducible participant-facing status page: run `python scripts/generate-itqan-media.py` after changing the verified assets manifest. `docs/itqan/` has 25 text packages; those are not the complete printed-edition syllabus and none is reported as having a dedicated full media pair by this pilot.
 - Next: paginate the full book index against the source edition; split the 28 existing learning units in type 47 by their actual source headings and retain their corresponding source links; extend the manifest only as genuine pairs are added. Catalogue the remaining books separately. Do not change Emtehanat or main.
+
+## دستهٔ بعد از 5397bb97 — ۱۴۰۵/۰۹/۱۳
+
+- علوم قرآنی ← الاتقان ← نوع ۴۷ ← واحدهای ۱ تا ۳. سه موشن مستقل و سه گفت‌وگوی مستقل در [صفحهٔ رسانه](../itqan-media.html#history) و پیوند واحدهای متن. ارجاعات از درس‌نامهٔ ممیزی‌شدهٔ همین شاخه هستند. مقابلهٔ دوباره با اسکن اصلی انجام نشده است.
+- واحد ۱ پیشینه و ضرورت، PDF ۳۹۹؛ واحد ۲ معانی لغوی، PDF ۳۹۹؛ واحد ۳ حکمت و عدم بداء، PDF ۳۹۹–۴۰۰. پوشش فنی رسانه‌های اختصاصی نوع ۴۷ برابر ۳/۲۸ (۱۰٫۷٪) است. نمونهٔ آغاز در این کسر لحاظ نشده است.
+- کنترل فنی: FFmpeg هر شش فایل را رمزگشایی کرد. سه MP4 دارای H.264 و AAC هستند. سه MP3 دو نقش با دو مدل محلی مستقل دارند. میانگین شدت صدا در شش فایل بین ‎−۱۸٫۶ و ‎−۱۷٫۸ dBFS بود. پخش پادکست اول در مرورگر شروع شد. آزمون شنیداری تلفظ، آزمایش روی دستگاه اندروید و مقایسه با «فشار مایعات» باز است. پیش از تولید انبوه باید نمونه شنیده شود.
+- پنج جزوهٔ موضوعیِ منتخب برای مرور پنج درس ساخته شد. هر پنج PDF دوباره باز و ۱۰ صفحهٔ متنی در هر فایل کنترل شد. ارجاعات همان درس‌نامه‌های ثبت‌شده هستند. هر جزوه گزیدهٔ ده موضوع است. برای استفادهٔ تجاری، مجوز مدل‌های صدا و حقوق منابع باید جداگانه احراز شود.
+- فهرست جست‌وجو اکنون عنوان‌های بعد از عنوان دوازدهم HTML را هم نمایه می‌کند. آزمون‌های موجود موتور یادگیری، مهاجرت داده و مرور المیزان گذشتند. [گزارش کتاب‌ها](media-coverage.md)
+- نقطهٔ ادامه برای Muse یا Codex: شاخه را تازه بخوان، سپس واحد ۴ «نسخ قرآن با سنت» در PDF۳۹۹–۴۰۰ را بررسی کن. پیش از تولید، عنوان و فایل‌های manifest را تطبیق بده. آخرین واحد دارای جفت فایل «حکمت و عدم بداء» است. پیش‌نمایش خصوصی: https://quran-ai-academy-preview.finitedumpling2.chatgpt.site/itqan-media.html#history

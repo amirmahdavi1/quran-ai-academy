@@ -257,6 +257,10 @@ function render() {
   byId('topic-title').textContent = lesson.title;
   byId('views').replaceChildren(...Object.entries(views).map(([id, label]) =>
     route(label, lesson, id, id === view, '#views [aria-current]')));
+  const booklet = 'subject-notes/' + lesson.subject + '.pdf';
+  byId('subject-notes').href = booklet;
+  byId('download-subject-notes').href = booklet;
+  byId('subject-notes').textContent = 'جزوهٔ مصور ' + subject.name + ' · ۱۰ صفحه';
   byId('source-link').href = lesson.source;
   byId('bank-link').href = 'academy-bank.html?subject=' + lesson.subject + '#quiz-section';
   const panel = byId('panel');

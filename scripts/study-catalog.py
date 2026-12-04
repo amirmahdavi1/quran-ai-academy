@@ -41,7 +41,7 @@ for subject, book, pattern in BOOKS:
         match = re.search(r"<title[^>]*>(.*?)</title>", source, re.I | re.S)
         title = unescape(re.sub(r"<[^>]+>", "", match[1])).strip() if match else source.splitlines()[0].lstrip("# ").strip()
         title = title or book
-        chapters = re.findall(r"<h[23]\b[^>]*>(.*?)</h[23]>", source, re.I | re.S)[:12] if match else []
+        chapters = re.findall(r"<h[23]\b[^>]*>(.*?)</h[23]>", source, re.I | re.S) if match else []
         topics = [re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", chapter))).strip()[:110] for chapter in chapters]
         if path.endswith(".md"):
             topics = [line.strip()[:110] for line in source.splitlines()[1:2]]

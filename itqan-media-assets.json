@@ -2,5 +2,17 @@
   "type-47-intro": {
     "video": "itqan-media/itqan-naskh-motion.mp4",
     "audio": "itqan-media/itqan-naskh-dialogue.mp3"
+  },
+  "history": {
+    "video": "itqan-media/history.mp4",
+    "audio": "itqan-media/history.mp3"
+  },
+  "meanings": {
+    "video": "itqan-media/meanings.mp4",
+    "audio": "itqan-media/meanings.mp3"
+  },
+  "wisdom": {
+    "video": "itqan-media/wisdom.mp4",
+    "audio": "itqan-media/wisdom.mp3"
   }
 }
