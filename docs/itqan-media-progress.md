@@ -1,0 +1,7 @@
+# Quran AI Academy: الاتقان media rollout
+
+- Source of truth for the pilot: translation by Mahdi Haeri Qazvini, PDF pp. 399–408, type 47; see [source lesson](../itqan-v407.html#v407) and [source audit](audits/v407-itqan-naskh-p399-408.md).
+- [Pilot: introductory Nasikh and Mansukh](../itqan-media.html#naskh): single-voice animated MP4 (about 55 s) and independently scripted two-voice dialogue MP3 (about 92 s), produced with local Persian voices. The 10-page illustrated booklet is explicitly a **topic** booklet, not a substitute for an all-subject review.
+- Technical audio verified with FFprobe and per-segment levels. Neither the pronunciation nor likeness to the user's fluid-pressure style reference has been verified by listening, and the sample does not cover all units inside type 47.
+- Reproducible participant-facing status page: run `python scripts/generate-itqan-media.py` after changing the verified assets manifest. `docs/itqan/` has 25 text packages; those are not the complete printed-edition syllabus and none is reported as having a dedicated full media pair by this pilot.
+- Next: paginate the full book index against the source edition; split the 28 existing learning units in type 47 by their actual source headings and retain their corresponding source links; extend the manifest only as genuine pairs are added. Catalogue the remaining books separately. Do not change Emtehanat or main.
