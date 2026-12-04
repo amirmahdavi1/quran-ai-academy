@@ -1,0 +1,17 @@
+{
+  "name": "quran-academy-telegram",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env main.mjs",
+    "coverage": "node --env-file-if-exists=.env main.mjs --coverage",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.15"
+  }
+}
