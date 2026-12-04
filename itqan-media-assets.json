@@ -22,5 +22,97 @@
   "naskh-scope": {
     "video": "itqan-media/naskh-scope.mp4",
     "audio": "itqan-media/naskh-scope.mp3"
+  },
+  "change-types": {
+    "video": "itqan-media/change-types.mp4",
+    "audio": "itqan-media/change-types.mp3"
+  },
+  "time-bound": {
+    "video": "itqan-media/time-bound.mp4",
+    "audio": "itqan-media/time-bound.mp3"
+  },
+  "surah-groups": {
+    "video": "itqan-media/surah-groups.mp4",
+    "audio": "itqan-media/surah-groups.mp3"
+  },
+  "makki-four": {
+    "video": "itqan-media/makki-four.mp4",
+    "audio": "itqan-media/makki-four.mp3"
+  },
+  "three-modes": {
+    "video": "itqan-media/three-modes.mp4",
+    "audio": "itqan-media/three-modes.mp3"
+  },
+  "radaa-chronology": {
+    "video": "itqan-media/radaa-chronology.mp4",
+    "audio": "itqan-media/radaa-chronology.mp3"
+  },
+  "overclaim": {
+    "video": "itqan-media/overclaim.mp4",
+    "audio": "itqan-media/overclaim.mp3"
+  },
+  "specification": {
+    "video": "itqan-media/specification.mp4",
+    "audio": "itqan-media/specification.mp3"
+  },
+  "prior-customs": {
+    "video": "itqan-media/prior-customs.mp4",
+    "audio": "itqan-media/prior-customs.mp3"
+  },
+  "suyuti-list": {
+    "video": "itqan-media/suyuti-list.mp4",
+    "audio": "itqan-media/suyuti-list.mp3"
+  },
+  "recitation-value": {
+    "video": "itqan-media/recitation-value.mp4",
+    "audio": "itqan-media/recitation-value.mp3"
+  },
+  "order": {
+    "video": "itqan-media/order.mp4",
+    "audio": "itqan-media/order.mp3"
+  },
+  "sword-claim": {
+    "video": "itqan-media/sword-claim.mp4",
+    "audio": "itqan-media/sword-claim.mp3"
+  },
+  "unusual-examples": {
+    "video": "itqan-media/unusual-examples.mp4",
+    "audio": "itqan-media/unusual-examples.mp3"
+  },
+  "successive-naskh": {
+    "video": "itqan-media/successive-naskh.mp4",
+    "audio": "itqan-media/successive-naskh.mp3"
+  },
+  "ibn-hassar-rule": {
+    "video": "itqan-media/ibn-hassar-rule.mp4",
+    "audio": "itqan-media/ibn-hassar-rule.mp3"
+  },
+  "recitation-claim": {
+    "video": "itqan-media/recitation-claim.mp4",
+    "audio": "itqan-media/recitation-claim.mp3"
+  },
+  "reports-one": {
+    "video": "itqan-media/reports-one.mp4",
+    "audio": "itqan-media/reports-one.mp3"
+  },
+  "reports-two": {
+    "video": "itqan-media/reports-two.mp4",
+    "audio": "itqan-media/reports-two.mp3"
+  },
+  "solitary-report": {
+    "video": "itqan-media/solitary-report.mp4",
+    "audio": "itqan-media/solitary-report.mp3"
+  },
+  "recording-debate": {
+    "video": "itqan-media/recording-debate.mp4",
+    "audio": "itqan-media/recording-debate.mp3"
+  },
+  "final-replacement": {
+    "video": "itqan-media/final-replacement.mp4",
+    "audio": "itqan-media/final-replacement.mp3"
+  },
+  "comparative-review": {
+    "video": "itqan-media/comparative-review.mp4",
+    "audio": "itqan-media/comparative-review.mp3"
   }
 }

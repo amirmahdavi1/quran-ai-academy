@@ -36,28 +36,30 @@
 | [حکمت و عدم بداء](../itqan-v407.html#unit-3) | PDF 399–400 | [آمادهٔ پخش](../itqan-media.html#wisdom) |
 | [نسخ قرآن با سنت](../itqan-v407.html#unit-4) | PDF 399–400 | [آمادهٔ پخش](../itqan-media.html#quran-sunna) |
 | [موضوع قابل نسخ](../itqan-v407.html#unit-5) | PDF 400 | [آمادهٔ پخش](../itqan-media.html#naskh-scope) |
-| [تقسیم برحسب ماهیت تغییر](../itqan-v407.html#unit-6) | PDF 400 | در انتظار تولید |
-| [منسأ و حکم زمان‌دار](../itqan-v407.html#unit-7) | PDF 400 | در انتظار تولید |
-| [تقسیم سوره‌ها](../itqan-v407.html#unit-8) | PDF 400 | در انتظار تولید |
-| [چهار گونه نزد مکی](../itqan-v407.html#unit-9) | PDF 400 | در انتظار تولید |
-| [سه قسم نسخ در تقسیم منقول](../itqan-v407.html#unit-10) | PDF 400–401 | در انتظار تولید |
-| [رضعات و اشکال زمانی](../itqan-v407.html#unit-11) | PDF 401 | در انتظار تولید |
-| [نقد افراط در نسخ](../itqan-v407.html#unit-12) | PDF 401 | در انتظار تولید |
-| [تخصیص نه نسخ](../itqan-v407.html#unit-13) | PDF 401 | در انتظار تولید |
-| [رفع رسوم پیشین](../itqan-v407.html#unit-14) | PDF 401–402 | در انتظار تولید |
-| [فهرست محدود سیوطی](../itqan-v407.html#unit-15) | PDF 402–403 | در انتظار تولید |
-| [حکمت بقای تلاوت](../itqan-v407.html#unit-16) | PDF 403 | در انتظار تولید |
-| [ترتیب ناسخ و منسوخ](../itqan-v407.html#unit-17) | PDF 404 | در انتظار تولید |
-| [نقد تعمیم آیه شمشیر](../itqan-v407.html#unit-18) | PDF 404 | در انتظار تولید |
-| [فواید و نمونه‌های شگفت](../itqan-v407.html#unit-19) | PDF 404 | در انتظار تولید |
-| [نسخ ناسخ و سوره مائده](../itqan-v407.html#unit-20) | PDF 404 | در انتظار تولید |
-| [اولین نسخ و ضابطه ابن حصار](../itqan-v407.html#unit-21) | PDF 404–405 | در انتظار تولید |
-| [نسخ تلاوت با بقای حکم؛ حکمت منقول](../itqan-v407.html#unit-22) | PDF 405 | در انتظار تولید |
-| [گزارش‌های روایی دسته اول](../itqan-v407.html#unit-23) | PDF 405–406 | در انتظار تولید |
-| [گزارش‌های روایی دسته دوم](../itqan-v407.html#unit-24) | PDF 406 | در انتظار تولید |
-| [خبر واحد و قطعیت قرآن](../itqan-v407.html#unit-25) | PDF 406–407 | در انتظار تولید |
-| [بحث کتابت گزارش رجم](../itqan-v407.html#unit-26) | PDF 407 | در انتظار تولید |
-| [پاسخ نهایی ابن حصار](../itqan-v407.html#unit-27) | PDF 408 | در انتظار تولید |
-| [مقایسه فریقین و روش ارزیابی](../itqan-v407.html#unit-28) | PDF 401,405–408 | در انتظار تولید |
+| [تقسیم برحسب ماهیت تغییر](../itqan-v407.html#unit-6) | PDF 400 | [آمادهٔ پخش](../itqan-media.html#change-types) |
+| [منسأ و حکم زمان‌دار](../itqan-v407.html#unit-7) | PDF 400 | [آمادهٔ پخش](../itqan-media.html#time-bound) |
+| [تقسیم سوره‌ها](../itqan-v407.html#unit-8) | PDF 400 | [آمادهٔ پخش](../itqan-media.html#surah-groups) |
+| [چهار گونه نزد مکی](../itqan-v407.html#unit-9) | PDF 400 | [آمادهٔ پخش](../itqan-media.html#makki-four) |
+| [سه قسم نسخ در تقسیم منقول](../itqan-v407.html#unit-10) | PDF 400–401 | [آمادهٔ پخش](../itqan-media.html#three-modes) |
+| [رضعات و اشکال زمانی](../itqan-v407.html#unit-11) | PDF 401 | [آمادهٔ پخش](../itqan-media.html#radaa-chronology) |
+| [نقد افراط در نسخ](../itqan-v407.html#unit-12) | PDF 401 | [آمادهٔ پخش](../itqan-media.html#overclaim) |
+| [تخصیص نه نسخ](../itqan-v407.html#unit-13) | PDF 401 | [آمادهٔ پخش](../itqan-media.html#specification) |
+| [رفع رسوم پیشین](../itqan-v407.html#unit-14) | PDF 401–402 | [آمادهٔ پخش](../itqan-media.html#prior-customs) |
+| [فهرست محدود سیوطی](../itqan-v407.html#unit-15) | PDF 402–403 | [آمادهٔ پخش](../itqan-media.html#suyuti-list) |
+| [حکمت بقای تلاوت](../itqan-v407.html#unit-16) | PDF 403 | [آمادهٔ پخش](../itqan-media.html#recitation-value) |
+| [ترتیب ناسخ و منسوخ](../itqan-v407.html#unit-17) | PDF 404 | [آمادهٔ پخش](../itqan-media.html#order) |
+| [نقد تعمیم آیه شمشیر](../itqan-v407.html#unit-18) | PDF 404 | [آمادهٔ پخش](../itqan-media.html#sword-claim) |
+| [فواید و نمونه‌های شگفت](../itqan-v407.html#unit-19) | PDF 404 | [آمادهٔ پخش](../itqan-media.html#unusual-examples) |
+| [نسخ ناسخ و سوره مائده](../itqan-v407.html#unit-20) | PDF 404 | [آمادهٔ پخش](../itqan-media.html#successive-naskh) |
+| [اولین نسخ و ضابطه ابن حصار](../itqan-v407.html#unit-21) | PDF 404–405 | [آمادهٔ پخش](../itqan-media.html#ibn-hassar-rule) |
+| [نسخ تلاوت با بقای حکم؛ حکمت منقول](../itqan-v407.html#unit-22) | PDF 405 | [آمادهٔ پخش](../itqan-media.html#recitation-claim) |
+| [گزارش‌های روایی دسته اول](../itqan-v407.html#unit-23) | PDF 405–406 | [آمادهٔ پخش](../itqan-media.html#reports-one) |
+| [گزارش‌های روایی دسته دوم](../itqan-v407.html#unit-24) | PDF 406 | [آمادهٔ پخش](../itqan-media.html#reports-two) |
+| [خبر واحد و قطعیت قرآن](../itqan-v407.html#unit-25) | PDF 406–407 | [آمادهٔ پخش](../itqan-media.html#solitary-report) |
+| [بحث کتابت گزارش رجم](../itqan-v407.html#unit-26) | PDF 407 | [آمادهٔ پخش](../itqan-media.html#recording-debate) |
+| [پاسخ نهایی ابن حصار](../itqan-v407.html#unit-27) | PDF 408 | [آمادهٔ پخش](../itqan-media.html#final-replacement) |
+| [مقایسه فریقین و روش ارزیابی](../itqan-v407.html#unit-28) | PDF 401,405–408 | [آمادهٔ پخش](../itqan-media.html#comparative-review) |
 
 به‌روزرسانی: پنج زیربخش از ۲۸ زیربخش نوع ۴۷ جفت رسانهٔ مستقل دارند. ۲۳ زیربخش مانده؛ نمونهٔ آغاز جداست.
+
+به‌روزرسانی بعدی: ۲۸ از ۲۸ واحد درس‌نامهٔ نوع ۴۷ دارای جفت مستقل موشن و صوت‌اند. این شمارش پوشش کل الاتقان یا دیگر منابع آکادمی نیست.
