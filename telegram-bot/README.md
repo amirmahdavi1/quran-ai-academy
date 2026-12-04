@@ -2,6 +2,27 @@
 
 بات از فهرست، بسته‌ها، صفحه‌های تمرین و بانک سؤال همین کپی آکادمی می‌خواند. کد داخل پوشهٔ `telegram-bot/` است. پیشرفت با SQLite روی دستگاه اجراکننده ذخیره می‌شود. نصب روی Node.js 24 انجام می‌شود.
 
+## نصب روی اندروید
+
+[Termux از F-Droid](https://f-droid.org/en/packages/com.termux/) را باز کن و فرمان زیر را در آن بزن. این فرمان نسخهٔ آکادمی را از شاخهٔ پیش‌نمایش می‌گیرد و راه‌انداز بات را اجرا می‌کند.
+
+```bash
+pkg install -y git nodejs-lts && \
+  git clone --depth 1 --single-branch --branch integration-final-preview \
+    https://github.com/amirmahdavi1/quran-ai-academy.git ~/quran-academy-android && \
+  bash ~/quran-academy-android/telegram-bot/android.sh
+```
+
+۱. در تلگرام، توکن بات `@QuranAcademyStudyBot` را از [BotFather](https://t.me/BotFather) بردار و فقط در ورودی پنهان Termux وارد کن. تنظیمات در پوشهٔ خصوصی Termux ذخیره می‌شوند.
+
+۲. پیام یک‌بارمصرفی را که Termux نشان می‌دهد در [چت بات](https://t.me/QuranAcademyStudyBot) بفرست. با همین پیام، راه‌انداز فقط شناسهٔ حساب فرستنده را مجاز می‌کند. اگر مجوز ارسال متن و سه فایل معرفی «ناسخ و منسوخ» را داری، در پرسش بعدی `y` بزن. بعد از بالا آمدن برنامه، در بات `/start` بفرست تا منو باز شود.
+
+۳. برای اجرای دوباره بعد از بستن Termux یا راه‌اندازی دوبارهٔ گوشی، فقط فرمان زیر را در Termux بزن. بات وقتی فرایند Termux متوقف شود پاسخ نمی‌دهد. اتصال استاد خصوصی را طبق بخش مربوط به مدل در همین راهنما تنظیم کن.
+
+```bash
+bash ~/quran-academy-android/telegram-bot/android.sh
+```
+
 ## اجرای محلی
 
 از ریشهٔ مخزن این دستورها را بزن:
