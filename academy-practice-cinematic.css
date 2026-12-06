@@ -24,3 +24,5 @@
 @media(max-width:600px){.cinema-practice button,.cinema-practice select,.cinema-report button,.cinema-report select,.cinema-report input{min-height:44px}.cinema-report{padding:12px}.cinema-report section{padding:14px}.cinema-practice main>div:first-child label{display:block}.cinema-practice main>div:first-child select{width:100%}}
 
 .cinema-practice main>div:first-child #status{color:#fff3d5}.cinema-report input[type=file]{width:100%;max-width:100%}.cinema-report section{overflow-wrap:anywhere}.cinema-report .report-table{max-width:100%}
+
+#study-calendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}.study-day{padding:8px;border:1px solid #b99a5577;border-radius:9px;font-size:13px}.study-day.logged{background:#174b3b;color:#fff}#goal-progress{width:100%;accent-color:#24755a}
