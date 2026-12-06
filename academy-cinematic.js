@@ -34,16 +34,16 @@ async function enhance(){
  for(let i=0;i<5;i++)box(.095,.025,.46,gold,-.98,-1+i*.5,0);
  const ring=new T.Mesh(new T.TorusGeometry(1.75,.009,8,96),gold);ring.rotation.x=Math.PI/2;ring.position.y=-1.6;scene.add(ring);
  renderer.domElement.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none';
- let visible=true,queued=false,px=0,py=0;
- function draw(){queued=false;if(!visible||document.hidden)return;const r=host.getBoundingClientRect();const t=Math.max(0,Math.min(1,(innerHeight*.65-r.top)/Math.max(1,r.height)));book.rotation.set(.12+t*.25+py*.12,-.38+t*1.05+px*.2,0);book.position.y=.08+t*.18;camera.position.z=8-t*.7;renderer.render(scene,camera);}
+ let visible=true,queued=false,px=0,py=0,lost=false;
+ function draw(){queued=false;if(lost||reduced.matches||!visible||document.hidden)return;const r=host.getBoundingClientRect();const t=Math.max(0,Math.min(1,(innerHeight*.65-r.top)/Math.max(1,r.height)));book.rotation.set(.12+t*.25+py*.12,-.38+t*1.05+px*.2,0);book.position.y=.08+t*.18;camera.position.z=8-t*.7;renderer.render(scene,camera);}
  function schedule(){if(!queued){queued=true;requestAnimationFrame(draw)}}
- function resize(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();schedule();}
+ function resize(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.fov=Math.max(35,2*Math.atan(1.35/(7.3*camera.aspect))*180/Math.PI+5);camera.updateProjectionMatrix();schedule();}
  host.append(renderer.domElement);resize();draw();host.querySelector('.book').style.visibility='hidden';
- renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();renderer.domElement.remove();host.querySelector('.book').style.visibility='visible';visible=false;});
+ renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();lost=true;renderer.domElement.remove();host.querySelector('.book').style.visibility='visible';visible=false;});
  new ResizeObserver(resize).observe(host);
  new IntersectionObserver(([e])=>{visible=e.isIntersecting;if(visible)schedule()}).observe(host);
  addEventListener('scroll',schedule,{passive:true});document.addEventListener('visibilitychange',schedule);
  host.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=host.getBoundingClientRect();px=(e.clientX-r.left)/r.width-.5;py=(e.clientY-r.top)/r.height-.5;schedule()});
  host.addEventListener('pointerleave',()=>{px=py=0;schedule()});
- reduced.addEventListener('change',()=>{if(reduced.matches){visible=false;renderer.domElement.hidden=true;host.querySelector('.book').style.visibility='visible';}else{visible=true;renderer.domElement.hidden=false;host.querySelector('.book').style.visibility='hidden';schedule()}});
+ reduced.addEventListener('change',()=>{if(lost)return;if(reduced.matches){visible=false;renderer.domElement.hidden=true;host.querySelector('.book').style.visibility='visible';}else{visible=true;renderer.domElement.hidden=false;host.querySelector('.book').style.visibility='hidden';schedule()}});
 }
