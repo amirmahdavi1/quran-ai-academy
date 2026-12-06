@@ -69,3 +69,9 @@ audio{display:block;width:min(100%,560px);margin:16px 0}
 .motion-figure figcaption p{margin:3px 0 10px}
 .motion-figure figcaption .download{margin-top:5px}
 @media(max-width:620px){.motion-figure{grid-template-columns:minmax(0,1fr);gap:12px}.motion-figure video{max-width:315px;margin-inline:auto}}
+
+/* Mobile media safeguards */
+.main-area,.motion-figure figcaption,#panel{min-width:0}
+audio,video{max-width:100%}
+@media(max-width:550px){.site-header a,.hero-link,.download,#views a,.row button{min-height:44px;display:inline-flex;align-items:center}.motion-figure video{max-height:70svh;object-fit:contain}.references a{overflow-wrap:anywhere}.rail nav a{min-height:44px}.hero img{height:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
