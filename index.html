@@ -57,7 +57,7 @@
         <input id="search" type="search" placeholder="جست‌وجوی کتاب، فصل یا موضوع" aria-label="جست‌وجوی کتاب، فصل یا موضوع">
         <select id="books" aria-label="کتاب"><option value="">همهٔ کتاب‌ها</option></select>
       </div>
-      <div id="cards"></div>
+      <label><input type="checkbox" id="saved-only"> فقط منابع نشانک‌دار و محبوب</label><div id="cards"></div>
       <button class="secondary" id="more" type="button" hidden>منابع بیشتر</button>
     </section>
   </main>
@@ -90,7 +90,7 @@
 </div>
 <dialog id="reader" aria-labelledby="reader-title">
   <div class="dialog-head"><h2 id="reader-title">درس‌نامه</h2><form method="dialog"><button type="submit" aria-label="بستن">×</button></form></div>
-  <p id="reader-meta" class="muted"></p>
+  <p id="reader-meta" class="muted"></p><div class="actions"><button type="button" id="bookmark" aria-pressed="false">نشانک</button><button type="button" id="favorite" aria-pressed="false">علاقه‌مندی</button></div><details class="personal-notes"><summary>یادداشت شخصی این منبع</summary><label for="personal-note">یادداشت شما</label><textarea id="personal-note" rows="4" maxlength="10000"></textarea><button type="button" id="save-note">ذخیره یادداشت</button><p id="note-status" role="status"></p></details>
   <div class="filters">
     <select id="chapter" aria-label="فصل و موضوع"><option value="">همهٔ موضوع‌ها</option></select>
     <select id="level" aria-label="سطح مطالعه"><option value="0">مقدماتی</option><option value="1">متوسط</option><option value="2">پیشرفته</option></select>
