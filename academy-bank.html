@@ -28,14 +28,14 @@
     <p id="status" role="status"></p>
   </div>
   <section class="surface" id="flashcards">
-    <h2>مرور فلش‌کارت</h2>
+    <h2>مرور فلش‌کارت</h2><label for="card-mode">نوع مرور</label><select id="card-mode"><option value="normal">موعددار و جدید</option><option value="weak">منابع نقاط ضعف</option></select><p id="review-schedule" role="status"></p>
     <p id="front"></p><p id="back" hidden></p><p><a id="card-source" hidden>منبع کارت ←</a></p>
     <div class="actions"><button id="reveal" disabled>نمایش پاسخ</button><button id="good" disabled>بلدم</button><button id="again" disabled>مرور مجدد</button></div>
   </section>
   <section class="surface" id="quiz-section">
     <h2>آزمون زمان‌دار</h2>
     <div class="actions">
-      <label for="duration">زمان آزمون</label>
+      <label for="quiz-mode">نوع آزمون</label><select id="quiz-mode"><option value="random">تصادفی</option><option value="adaptive">تطبیقی با سابقه اشتباهات</option><option value="missed">مرور اشتباهات قبلی</option></select><label for="duration">زمان آزمون</label>
       <select id="duration"><option value="10">۱۰ دقیقه</option><option value="20" selected>۲۰ دقیقه</option><option value="30">۳۰ دقیقه</option></select>
       <button class="primary" id="start" disabled>شروع آزمون</button><span id="timer" dir="ltr" role="timer" hidden></span>
     </div>
