@@ -170,7 +170,12 @@ function audio(panel, lesson) {
     const download = create('a', 'دانلود فایل MP3', 'download');
     download.href = recording.file;
     download.download = '';
-    panel.append(player, download);
+    const error = create('p', 'پخش فایل صوتی ممکن نشد. دانلود یا متن تدریس را امتحان کنید.');
+    error.hidden = true;
+    error.setAttribute('role', 'status');
+    player.addEventListener('error', () => { error.hidden = false; });
+    player.addEventListener('playing', () => { error.hidden = true; });
+    panel.append(player, download, error);
   } else {
     const play = create('button', 'خواندن با صدای دستگاه', 'solid');
     const pause = create('button', 'مکث');
@@ -192,13 +197,17 @@ function audio(panel, lesson) {
 
 function motion(panel, lesson) {
   const film = motionLessons[lesson.id];
+  if (!film?.video) {
+    panel.append(create('h3', 'موشن‌گرافی ' + lesson.title), create('p', 'فایل موشن این مبحث هنوز در دسترس نیست. از جزوه یا آموزش صوتی استفاده کنید.'));
+    return;
+  }
   const duration = numeral.format(Math.floor(film.duration / 60)) + ':' +
     new Intl.NumberFormat('fa-IR', {minimumIntegerDigits: 2}).format(film.duration % 60);
   const figure = create('figure', '', 'motion-figure');
   const player = create('video');
   player.controls = true;
   player.playsInline = true;
-  player.preload = 'metadata';
+  player.preload = 'none';
   player.width = 540;
   player.height = 960;
   player.poster = film.poster;
