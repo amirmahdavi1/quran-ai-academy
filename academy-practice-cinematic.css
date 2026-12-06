@@ -22,3 +22,5 @@
 .cinema-report :focus-visible{outline:3px solid #a4782e;outline-offset:3px}
 @media(prefers-reduced-motion:no-preference){.cinema-practice main>*,.cinema-report section,.cinema-report .report-hero{animation:practice-enter .45s ease-out both}@keyframes practice-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
 @media(max-width:600px){.cinema-practice button,.cinema-practice select,.cinema-report button,.cinema-report select,.cinema-report input{min-height:44px}.cinema-report{padding:12px}.cinema-report section{padding:14px}.cinema-practice main>div:first-child label{display:block}.cinema-practice main>div:first-child select{width:100%}}
+
+.cinema-practice main>div:first-child #status{color:#fff3d5}.cinema-report input[type=file]{width:100%;max-width:100%}.cinema-report section{overflow-wrap:anywhere}.cinema-report .report-table{max-width:100%}
