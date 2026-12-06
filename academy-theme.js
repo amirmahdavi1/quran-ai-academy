@@ -6,7 +6,7 @@
   root.dataset.theme = ['light', 'dark'].includes(saved)
     ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 
-  document.addEventListener('DOMContentLoaded', () => {
+  const init = () => {
     const button = document.getElementById('theme');
     if (!button) return;
     const update = () => {
@@ -14,6 +14,7 @@
       button.textContent = dark ? '☀︎' : '☾';
       button.setAttribute('aria-label', dark ? 'حالت روشن' : 'حالت تاریک');
       button.title = button.getAttribute('aria-label');
+      button.setAttribute('aria-pressed', String(dark));
     };
     update();
     button.onclick = () => {
@@ -21,5 +22,7 @@
       try { localStorage.setItem(key, JSON.stringify(root.dataset.theme)); } catch {}
       update();
     };
-  });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, {once:true});
+  else init();
 })();
