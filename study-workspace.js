@@ -9,7 +9,7 @@ const number = new Intl.NumberFormat('fa-IR');
 const engine = globalThis.AcademyLearning.create(localStorage);
 const DAY = 86400000;
 const initialHash = location.hash.slice(1);
-if (initialHash && !['library', 'tutor'].includes(initialHash) && !Object.hasOwn(subjects, initialHash)) {
+if (initialHash && !['library', 'tutor', 'learning-studio'].includes(initialHash) && !Object.hasOwn(subjects, initialHash)) {
   location.replace('academy-library-legacy.html' + location.hash);
 }
 function read(key, fallback) {
@@ -60,6 +60,15 @@ let activity = read(activityKey, {});
 const settings = read(settingsKey, {});
 $('minutes').value = String([20, 40, 60, 90].includes(settings.minutes) ? settings.minutes : 40);
 
+const personalKey='academy.study.personal.v1';
+function personal(){const p=read(personalKey,{});return p&&typeof p==='object'&&!Array.isArray(p)?p:{};}
+function entry(path){return personal()[path]||{};}
+function updatePersonal(patch){if(!current)return;try{const all=personal();all[current.path]={...entry(current.path),...patch};write(personalKey,all);$('note-status').textContent='ذخیره شد';syncPersonal(false);renderLibrary();}catch{$('note-status').textContent='ذخیره ناموفق؛ دوباره تلاش کنید.';}}
+function syncPersonal(loadNote=true){const p=entry(current.path);for(const [id,key,label] of [['bookmark','bookmark','نشانک'],['favorite','favorite','علاقه‌مندی']]){$(id).setAttribute('aria-pressed',String(!!p[key]));$(id).textContent=(p[key]?'✓ ':'')+label;}if(loadNote){$('personal-note').value=p.note||'';$('note-status').textContent='';}}
+$('bookmark').onclick=()=>updatePersonal({bookmark:!entry(current.path).bookmark});
+$('favorite').onclick=()=>updatePersonal({favorite:!entry(current.path).favorite});
+$('save-note').onclick=()=>updatePersonal({note:$('personal-note').value});
+$('saved-only').onchange=()=>{pageSize=12;renderLibrary();};
 function scoped() {
   return catalog.filter(item => active === 'all' || item.subject === active);
 }
@@ -92,6 +101,7 @@ function renderLibrary() {
   const book = $('books').value;
   const filtered = scoped().filter(item => {
     if (book && item.book !== book) return false;
+    if ($('saved-only').checked && !entry(item.path).bookmark && !entry(item.path).favorite) return false;
     const aliases = item.path === 'hadith-understanding.html' ? 'روش فهم حدیث درسنامه فهم حدیث عبدالهادی مسعودی' : '';
     const wordsInItem = normalize([item.book, item.title, aliases, ...item.topics].join(' '));
     return words.every(word => wordsInItem.includes(word));
@@ -120,6 +130,7 @@ function renderLibrary() {
     article.firstChild.setAttribute('aria-hidden', 'true');
     const info = make('div');
     info.append(make('h3', item.title), make('small', subjects[item.subject] + ' · ' + item.book));
+    const saved=entry(item.path);if(saved.bookmark||saved.favorite)info.append(make('small',[saved.bookmark?'نشانک‌دار':'',saved.favorite?'محبوب':''].filter(Boolean).join(' · ')));
     const open = make('button', done.has(item.path) ? '✓ مطالعه' : 'مطالعه');
     open.setAttribute('aria-label', 'مطالعهٔ ' + item.title);
     open.onclick = () => openReader(item);
@@ -147,8 +158,8 @@ function renderProgress() {
     ' آزمون · ' + number.format(due) + ' کارت موعددار';
   const history = engine.state().attempts.slice(-20).reverse();
   const weak = history.find(attempt => attempt.missed?.length && (active === 'all' || attempt.subject === active));
-  const recent = scoped().find(item => item.path === settings.last);
-  const suggested = recent && !done.has(recent.path) ? recent : scoped().find(item => !done.has(item.path));
+  const recent = catalog.find(item => item.path === settings.last);
+  const suggested = recent && scoped().includes(recent) && !done.has(recent.path) ? recent : scoped().find(item => !done.has(item.path));
   const minutes = Number($('minutes').value);
   const studyTime = Math.round(minutes / 2);
   const reviewTime = Math.floor(minutes / 4);
@@ -193,6 +204,7 @@ window.addEventListener('pageshow', () => {
 async function openReader(item, resume = false) {
   const token = ++opened;
   current = item;
+  syncPersonal();
   currentUnits = [];
   narrator.reset();
   $('lesson-actions').hidden = true;
