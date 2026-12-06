@@ -89,7 +89,10 @@ if(path.endsWith('.md'))return majmaMarkdown(html,path,subject);const d=new DOMP
   return {cards,questions};
 }
 return {cards,questions:parseFieldsets(d,path,subject)};}
-function next(){const saved={...engine.importedItqanCards(),...engine.state().cards},now=Date.now();current=cards.find(c=>saved[c.subject+':'+c.id]?.due<=now)||cards.find(c=>!saved[c.subject+':'+c.id]);$('front').textContent=current?.front||'مرور موعددار یا کارت جدید موجود نیست';$('back').textContent=current?.back||'';$('back').hidden=true;$('card-source').hidden=true;$('reveal').disabled=!current;$('good').disabled=$('again').disabled=true}async function load(){const token=++generation,subject=$('subject').value;
+function weakness(){const ids=new Map(),sources=new Map(),cut=Date.now()-30*86400000;for(const a of engine.state().attempts){if(a.subject!==$('subject').value||a.at<cut)continue;for(const m of a.missed||[]){const k=m.source+'|'+m.id;ids.set(k,(ids.get(k)||0)+1);sources.set(m.source,(sources.get(m.source)||0)+1)}}return {ids,sources};}
+function chooseQuestions(){const mode=$('quiz-mode').value,w=weakness(),key=q=>q.source+'|'+q.id;if(mode==='missed')return shuffle(questions.filter(q=>w.ids.has(key(q)))).slice(0,20);if(mode==='adaptive'){const ranked=shuffle(questions).sort((a,b)=>(w.ids.get(key(b))||0)*5+(w.sources.get(b.source)||0)-(w.ids.get(key(a))||0)*5-(w.sources.get(a.source)||0));const priority=ranked.filter(q=>w.sources.has(q.source)).slice(0,12);return [...priority,...shuffle(questions.filter(q=>!priority.includes(q))).slice(0,20-priority.length)];}return shuffle(questions).slice(0,20);}
+$('card-mode').onchange=next;
+function next(){const saved={...engine.importedItqanCards(),...engine.state().cards},now=Date.now();const w=weakness(),pool=$('card-mode').value==='weak'?cards.filter(c=>w.sources.has(c.source)):cards;const due=pool.filter(c=>saved[c.subject+':'+c.id]?.due<=now),fresh=pool.filter(c=>!saved[c.subject+':'+c.id]);current=due[0]||fresh[0];$('review-schedule').textContent=due.length+' کارت موعددار · '+fresh.length+' کارت جدید · '+(pool.length-due.length-fresh.length)+' کارت برای آینده';$('front').textContent=current?.front||'مرور موعددار یا کارت جدید موجود نیست';$('back').textContent=current?.back||'';$('back').hidden=true;$('card-source').hidden=true;$('reveal').disabled=!current;$('good').disabled=$('again').disabled=true}async function load(){const token=++generation,subject=$('subject').value;
 pendingLoad?.abort();
 const controller=new AbortController();
 pendingLoad=controller;
@@ -99,11 +102,13 @@ $('analysis').replaceChildren();
 $('duration').disabled=false;
 cards=[];questions=[];session=[];current=null;$('front').textContent='در حال بارگذاری';$('back').hidden=true;$('card-source').hidden=true;$('reveal').disabled=$('good').disabled=$('again').disabled=true;$('quiz').replaceChildren();$('grade').disabled=true;$('start').disabled=true;$('status').textContent='در حال بارگذاری';let failures=0;const sources=AcademyBankSources.filter(x=>x.subject===subject&&(!$('source').value||x.path===$('source').value));for(let i=0;i<sources.length;i+=4){const results=await Promise.all(sources.slice(i,i+4).map(async s=>{try{const r=await fetch(s.path,{signal:controller.signal});if(!r.ok)throw Error(r.status);const html=await r.text();if(!html.trim())throw Error('Empty source');const parsed=parse(html,s.path,s.subject);if(!parsed.cards.length&&!parsed.questions.length)throw Error('No supported learning items');for(const item of [...parsed.cards,...parsed.questions])item.source=s.path;return parsed}catch{return null}}));if(token!==generation)return;for(const r of results){if(!r){failures++;continue}cards.push(...r.cards);questions.push(...r.questions)}if(!current&&cards.length)next()}$('status').textContent=cards.length+' کارت، '+questions.length+' تست؛ '+failures+' فایل ناموفق';$('start').disabled=!questions.length;next()}$('reveal').onclick=()=>{if(current){$('back').hidden=false;$('card-source').href=current.source;$('card-source').hidden=false;$('good').disabled=$('again').disabled=false}};for(const [id,known] of [['good',true],['again',false]])$(id).onclick=()=>{try{if(current){engine.review(current.subject,current.id,known);next()}}catch(e){$('status').textContent=e.message}};$('start').onclick=()=>{
   if(session.length)return;
+  const selected=chooseQuestions();if(!selected.length){$('status').textContent='برای این حالت سؤال قابل مرور موجود نیست.';return;}
+  $('quiz-mode').disabled=true;
   $('start').disabled=true;
   $('duration').disabled=true;
   $('subject').disabled=$('source').disabled=true;
   $('analysis').replaceChildren();
-  session=shuffle(questions).slice(0,20);$('quiz').replaceChildren();session.forEach((q,i)=>{const f=document.createElement('fieldset'),l=document.createElement('legend');l.textContent=q.prompt;f.append(l);shuffle(q.opts).forEach(o=>{const label=document.createElement('label'),r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=o.value;label.append(r,document.createTextNode(o.text));f.append(label)});$('quiz').append(f)});$('grade').disabled=!session.length;
+  session=selected;$('quiz').replaceChildren();session.forEach((q,i)=>{const f=document.createElement('fieldset'),l=document.createElement('legend');l.textContent=q.prompt;f.append(l);shuffle(q.opts).forEach(o=>{const label=document.createElement('label'),r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=o.value;label.append(r,document.createTextNode(o.text));f.append(label)});$('quiz').append(f)});$('grade').disabled=!session.length;
   $('timer').hidden=false;
   deadline=Date.now()+Number($('duration').value)*60000;
   ticker=setInterval(updateTimer,250);
@@ -141,7 +146,7 @@ function grade(){
     for(const input of fieldset.querySelectorAll('input'))input.disabled=true;
     const answer=question.opts.find(option=>option.value===question.key);
     const feedback=document.createElement('p');
-    feedback.textContent='پاسخ: '+answer.text+(question.explanation?' — '+question.explanation:'');
+    feedback.textContent=(value===question.key?'درست · ':value===undefined?'بی‌پاسخ · ':'نادرست · ')+'پاسخ: '+answer.text+(question.explanation?' — '+question.explanation:'');
     const source=document.createElement('a');
     source.href=question.source;
     source.textContent='منبع سؤال ←';
@@ -168,6 +173,8 @@ function grade(){
     analysis.append(heading,list);
   }
   session=[];
+  $('quiz-mode').disabled=false;
+  next();
   $('grade').disabled=true;
   $('subject').disabled=$('source').disabled=false;
   $('duration').disabled=false;
