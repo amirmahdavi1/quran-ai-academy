@@ -1,0 +1,19 @@
+/* Shared accessibility and theme polish */
+#theme{min-width:44px;min-height:44px;border:1px solid #b99a55;border-radius:12px;background:#194b3d;color:#f4d48c;font:inherit;cursor:pointer}
+:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=dark] body.cinematic-study{--ink:#eff8f3;--muted:#abc1b6;--line:#364943;--paper:#111b19;--topic:#91dfb9;--dark:#174438;background:var(--paper);color:var(--ink)}
+:root[data-theme=dark] .cinematic-study :is(.rail,.workbook,.topic-head,button,textarea,.download){background:#1a2925;color:var(--ink)}
+:root[data-theme=dark] .cinematic-study :is(.flashcard,.callout,.rail a[aria-current],.rail a:hover,#views a:hover){background:#253f35;color:var(--ink)}
+:root[data-theme=dark] .cinematic-study .callout.trap{background:#443a25}
+:root[data-theme=dark] .cinematic-study .skip{background:#1a2925;color:#fff}
+:root[data-theme=dark] .cinema-report{background:#111b19;color:#eff8f3}
+:root[data-theme=dark] .cinema-report section{background:#1a2925;border-color:#364943}
+:root[data-theme=dark] .cinema-report th,:root[data-theme=dark] .cinema-report tbody tr:nth-child(even){background:#253f35}
+:root[data-theme=dark] .cinema-report td,:root[data-theme=dark] .cinema-report th{border-color:#364943}
+:root[data-theme=dark] .cinema-report a{color:#91dfb9}
+:root[data-theme=dark] .cinema-report input,:root[data-theme=dark] .cinema-report select{background:#1a2925;color:#eff8f3;border-color:#52675d}
+:root[data-theme=dark] .cinematic-study .hero-link{color:#17362f}
+.cinema-workspace :focus-visible,.cinema-practice :focus-visible,.cinema-report :focus-visible,.cinematic-study :focus-visible{outline:3px solid #b99a55;outline-offset:3px}
+.cinema-report .report-hero{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between}
+.cinema-report .report-hero h1{flex-basis:100%;margin:0}
+@media(prefers-reduced-motion:reduce){.cinema-workspace *,.cinema-practice *,.cinema-report *,.cinematic-study *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
