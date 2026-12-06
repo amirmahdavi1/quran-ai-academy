@@ -1,0 +1,19 @@
+/* Cinematic study skin: scoped to the masters page, no changes to learning logic. */
+body.cinematic-study{--ink:#17362f;--muted:#52675d;--line:#d9dfd2;--paper:#f4f3eb;background:radial-gradient(ellipse at 90% 0,#e4e9d9,transparent 45%),var(--paper)}
+.cinematic-study .site-header{background:#092c25;color:#f5e7c5;border-bottom:1px solid #b99a55;min-height:70px;height:auto;padding-block:12px;flex-wrap:wrap}
+.cinematic-study .brand span{background:#194b3d;color:#f4d48c;border:1px solid #b99a55}
+.cinematic-study .hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 15% 10%,#32654b,transparent 65%),linear-gradient(125deg,#092c25,#153f32);border:1px solid #b99a55;box-shadow:0 16px 38px #163b3020}
+.cinematic-study .hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-conic-gradient(from 45deg at 15% 40%,#d9b66a12 0deg 1deg,transparent 1deg 45deg);mask-image:linear-gradient(90deg,#000,transparent 75%)}
+.cinematic-study .hero img{border:1px solid #d9b66a88;box-shadow:0 8px 24px #0003}
+.cinematic-study .hero-link{background:#efd08c;color:#17362f;border:1px solid #f7e2b0}
+.cinematic-study .rail,.cinematic-study .workbook{box-shadow:0 8px 28px #17362f09;border-radius:22px}
+.cinematic-study .rail a[aria-current]{background:#e5eee3;box-shadow:inset -3px 0 #a88742}
+.cinematic-study .topic-head{background:linear-gradient(100deg,#fff,#f6f4e9)}
+.cinematic-study #views a[aria-current]{border-bottom-color:#a88742}
+.cinematic-study #views a:hover{background:#f5f3e9}
+.cinematic-study .flashcard{border:1px solid #c9d8c6;background:linear-gradient(145deg,#f4f8ef,#e8f0e7)}
+.cinematic-study .callout{border-inline-start:3px solid #9bb79b}
+.cinematic-study .callout.trap{border-inline-start-color:#b58a43}
+.cinematic-study .site-header a:focus-visible{outline-color:#f4d48c}
+@media(prefers-reduced-motion:no-preference){.cinematic-study .hero{animation:study-enter .55s ease-out both}.cinematic-study .rail,.cinematic-study .workbook{animation:study-enter .45s ease-out both}@keyframes study-enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}}
+@media(max-width:550px){.cinematic-study .site-header{gap:6px 14px}.cinematic-study .hero{border-radius:18px}.cinematic-study #views{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.cinematic-study #views a{flex-shrink:0}.cinematic-study .rail,.cinematic-study .workbook{border-radius:16px}}
