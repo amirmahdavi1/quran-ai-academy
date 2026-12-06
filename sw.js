@@ -1,4 +1,4 @@
-const CACHE = 'quran-academy-study-v11';
+const CACHE = 'quran-academy-study-v12';
 const SHELL = [
   './', './index.html', './academy-final-preview.html', './study-workspace.css',
   './study-workspace.js', './study-material.js', './study-glossary.js',
@@ -7,7 +7,7 @@ const SHELL = [
   './academy-bank-sources.js', './academy-bank.html', './academy-bank.js', './itqan-package-parser.js', './academy-learning.html', './academy-goals.js', './academy-simulator-history.js', './exam-simulator.html', './academy-accessibility.css', './academy-practice-cinematic.css', './academy-workspace-cinematic.css', './masters-cinematic.css', './academy-3d-preview.html', './academy-cinematic.js', './manifest.webmanifest', './icon.svg',
 ];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(async cache => { await cache.addAll(['./index.html','./study-workspace.js','./study-workspace.css']); await Promise.allSettled(SHELL.map(path => cache.add(path))); }).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then(async cache => { await cache.addAll(['./index.html','./study-workspace.js','./study-workspace.css','./study-material.js','./study-glossary.js','./lesson-tools.js','./academy-learning-engine.js','./study-catalog.json']); await Promise.allSettled(SHELL.map(path => cache.add(path))); }).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys
