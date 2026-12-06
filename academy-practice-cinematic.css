@@ -1,0 +1,24 @@
+/* Scoped cinematic practice and reporting skin */
+.bank.cinema-practice{max-width:1050px}
+.cinema-practice .top{border-bottom:1px solid #b99a5555;margin-bottom:16px}
+.cinema-practice .brand-mark{color:#f3d58c;border:1px solid #b99a55}
+.cinema-practice main>div:first-child,.cinema-report .report-hero{padding:clamp(18px,4vw,34px);border-radius:22px;background:radial-gradient(ellipse at 10% 0,#37684d,transparent 65%),#10392e;color:#fff3d5;border:1px solid #b99a55}
+.cinema-practice main>div:first-child a,.cinema-report .report-hero a{color:#f3d58c}
+.cinema-practice main>div:first-child select{color:var(--ink);max-width:100%}
+.cinema-practice .surface,.cinema-report section{border:1px solid var(--line,#d9dfd2);border-radius:20px;box-shadow:0 8px 24px #123b3010}
+.cinema-practice #front,.cinema-practice #back{padding:18px;border-radius:14px;background:var(--soft);border-inline-start:3px solid #b99a55;overflow-wrap:anywhere}
+.cinema-practice #back{border-inline-start-color:var(--accent)}
+.cinema-practice #timer{padding:5px 12px;border:1px solid #b99a55;border-radius:10px}
+.cinema-practice fieldset:focus-within{border-color:var(--accent)}
+.cinema-report{box-sizing:border-box;max-width:1050px;background:#f4f3eb;color:#17362f}
+.cinema-report *{box-sizing:border-box}
+.cinema-report section h2,.cinema-practice section h2{border-inline-start:4px solid #b99a55;padding-inline-start:10px}
+.cinema-report button{background:#174b3b;color:#fff;border:1px solid #174b3b;border-radius:10px;cursor:pointer}
+.cinema-report input,.cinema-report select{border:1px solid #b9c9bd;border-radius:9px}
+.cinema-report th{background:#e7eee4;text-align:start}
+.cinema-report tbody tr:nth-child(even){background:#f7f8f4}
+.cinema-report .report-table{overflow-x:auto}
+.cinema-report table{min-width:360px}
+.cinema-report :focus-visible{outline:3px solid #a4782e;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){.cinema-practice main>*,.cinema-report section,.cinema-report .report-hero{animation:practice-enter .45s ease-out both}@keyframes practice-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
+@media(max-width:600px){.cinema-practice button,.cinema-practice select,.cinema-report button,.cinema-report select,.cinema-report input{min-height:44px}.cinema-report{padding:12px}.cinema-report section{padding:14px}.cinema-practice main>div:first-child label{display:block}.cinema-practice main>div:first-child select{width:100%}}
