@@ -61,7 +61,7 @@
       <button class="secondary" id="more" type="button" hidden>منابع بیشتر</button>
     </section>
   </main>
-  <aside class="studio" id="learning-studio" aria-label="استودیوی یادگیری">
+  <aside class="studio" id="learning-studio" aria-label="استودیوی یادگیری"><section class="surface"><h2>دفترچه شخصی</h2><button type="button" id="open-notebook">مدیریت یادداشت‌ها و نشانک‌ها</button></section>
     <section class="surface">
       <h2>استودیوی یادگیری</h2><p class="muted">ابزار مناسب مرحله مطالعه خود را انتخاب کنید.</p>
       <a class="tool" id="ask" href="#tutor"><span class="tool-icon violet">✦</span><span><strong>استاد منابع</strong><small>پاسخ و مثال با ارجاع</small></span><span aria-hidden="true">‹</span></a>
@@ -120,6 +120,6 @@
   </form>
   <div id="answer" aria-live="polite"></div>
 </dialog>
-<noscript><p><a href="academy-library-legacy.html">باز کردن کتابخانهٔ قبلی</a></p></noscript>
+<dialog id="notebook" aria-labelledby="notebook-title"><div class="dialog-head"><h2 id="notebook-title">دفترچه شخصی</h2><form method="dialog"><button aria-label="بستن">×</button></form></div><div class="actions"><button id="personal-export" type="button">دریافت پشتیبان</button><label>بازیابی پشتیبان <input id="personal-import" type="file" accept=".json,application/json"></label></div><p class="muted">بازیابی، یادداشت‌ها و نشانک‌های فعلی را پس از تأیید جایگزین می‌کند.</p><p id="personal-status" role="status"></p><div id="personal-list"></div></dialog><noscript><p><a href="academy-library-legacy.html">باز کردن کتابخانهٔ قبلی</a></p></noscript>
 </body>
 </html>
