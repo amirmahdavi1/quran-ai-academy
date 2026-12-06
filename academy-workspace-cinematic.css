@@ -1,0 +1,21 @@
+/* Cinematic workspace skin, preserving theme variables and study controls */
+.cinema-workspace .top{border-bottom:1px solid #b99a5555;margin-bottom:16px}
+.cinema-workspace .brand-mark{color:#f3d58c;border:1px solid #b99a55}
+.cinema-workspace .hero{background:radial-gradient(ellipse at 0% 0%,#386b4e,transparent 65%),#10392e;border:1px solid #b99a55;box-shadow:0 12px 30px #102e2520}
+.cinema-workspace .hero-art i{border-color:#e8bf6a}
+.cinema-workspace .hero .eyebrow{color:#f3d58c}
+.cinema-workspace .hero .primary{background:#efd08c;color:#17362f}
+.cinema-workspace .surface,.cinema-workspace .sidebar{box-shadow:0 6px 24px #102e250b}
+.cinema-workspace .surface h2{border-inline-start:3px solid #b99a55;padding-inline-start:9px}
+.cinema-workspace #search{min-height:46px;padding-inline:16px;border-color:#b99a5588}
+.cinema-workspace .filters select{min-height:44px}
+.cinema-workspace .resource{border-radius:10px;padding-inline:8px}
+.cinema-workspace .resource:hover,.cinema-workspace .resource:focus-within,.cinema-workspace .tool:hover{background:var(--soft)}
+.cinema-workspace .tool{border-radius:10px;padding-inline:7px}
+.cinema-workspace .tool-icon{border:1px solid #b99a5544}
+.cinema-workspace dialog{border-color:#b99a55;box-shadow:0 24px 70px #0005}
+.cinema-workspace .dialog-head{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:12px}
+.cinema-workspace #answer{overflow-wrap:anywhere}
+.cinema-workspace .segments button[aria-pressed=true]{box-shadow:inset 0 -2px #b99a55}
+@media(prefers-reduced-motion:no-preference){.cinema-workspace .hero,.cinema-workspace .studio,.cinema-workspace #library{animation:workspace-enter .45s ease-out both}@keyframes workspace-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
+@media(max-width:670px){.cinema-workspace .top{flex-wrap:wrap}.cinema-workspace .top .actions{gap:6px}.cinema-workspace .tool{min-height:52px}.cinema-workspace .resource{padding-inline:3px}.cinema-workspace .mobile-tools a{border-color:#b99a5577}.cinema-workspace dialog{padding:12px}.cinema-workspace .lesson-actions>*{min-height:44px}}
