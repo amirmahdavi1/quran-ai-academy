@@ -1,10 +1,10 @@
-const CACHE = 'quran-academy-study-v9';
+const CACHE = 'quran-academy-study-v10';
 const SHELL = [
   './', './index.html', './academy-final-preview.html', './study-workspace.css',
   './study-workspace.js', './study-material.js', './study-glossary.js',
   './study-catalog.json', './lesson-tools.js', './lesson-tools.css', './lesson-sheet.js', './lesson-sheet.html', './academy-theme.js', './academy-learning-engine.js',
   './masters.html', './masters.css', './masters.js', './masters-lessons.js', './masters-recordings.js', './masters-motion.js',
-  './academy-bank-sources.js', './manifest.webmanifest', './icon.svg',
+  './academy-bank-sources.js', './academy-bank.html', './academy-bank.js', './itqan-package-parser.js', './academy-learning.html', './academy-goals.js', './academy-simulator-history.js', './exam-simulator.html', './academy-accessibility.css', './academy-practice-cinematic.css', './academy-workspace-cinematic.css', './masters-cinematic.css', './academy-3d-preview.html', './academy-cinematic.js', './manifest.webmanifest', './icon.svg',
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -16,12 +16,13 @@ self.addEventListener('activate', event => {
 });
 self.addEventListener('fetch', event => {
   const request = event.request;
-  if (request.method !== 'GET' || request.headers.has('Range') || new URL(request.url).origin !== self.location.origin) return;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || request.headers.has('Range') || url.origin !== self.location.origin || !url.pathname.startsWith(new URL(self.registration.scope).pathname) || /\.(mp4|mp3|wav|pdf|zip|webm)$/i.test(url.pathname)) return;
   event.respondWith(fetch(request).then(response => {
-    if (response.ok) {
+    if (response.ok && !/no-store|private/i.test(response.headers.get('Cache-Control') || '') && !request.headers.has('Authorization')) {
       const copy = response.clone();
       event.waitUntil(caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {}));
     }
     return response;
-  }).catch(async () => (await caches.match(request)) || Response.error()));
+  }).catch(async () => (await caches.match(request)) || (request.mode === 'navigate' ? (await caches.match(url.origin + url.pathname)) || new Response('این صفحه هنوز برای استفاده آفلاین ذخیره نشده است.', {status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}}) : Response.error())));
 });
