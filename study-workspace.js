@@ -69,6 +69,18 @@ $('bookmark').onclick=()=>updatePersonal({bookmark:!entry(current.path).bookmark
 $('favorite').onclick=()=>updatePersonal({favorite:!entry(current.path).favorite});
 $('save-note').onclick=()=>updatePersonal({note:$('personal-note').value});
 $('saved-only').onchange=()=>{pageSize=12;renderLibrary();};
+function renderNotebook(){
+ const list=$('personal-list');list.replaceChildren();
+ for(const item of catalog){const p=entry(item.path);if(!p.note&&!p.bookmark&&!p.favorite)continue;
+ const article=make('article');article.append(make('h3',item.title),make('p',item.book),make('p',[p.bookmark?'نشانک':'',p.favorite?'محبوب':''].filter(Boolean).join(' · ')),make('p',p.note||''));
+ const open=make('button','باز کردن منبع');open.onclick=()=>{$('notebook').close();openReader(item,true);};
+ const remove=make('button','حذف یادداشت و نشانک');remove.onclick=()=>{if(!confirm('اطلاعات شخصی این منبع حذف شود؟'))return;try{const all=personal();delete all[item.path];write(personalKey,all);renderNotebook();renderLibrary();}catch{$('personal-status').textContent='حذف ناموفق بود.';}};
+ article.append(open,remove);list.append(article);}
+ if(!list.children.length)list.textContent='هنوز یادداشت یا نشانکی ثبت نشده است.';
+}
+$('open-notebook').onclick=()=>{renderNotebook();$('notebook').showModal();};
+$('personal-export').onclick=()=>{try{const url=URL.createObjectURL(new Blob([JSON.stringify({version:1,personal:personal()},null,2)],{type:'application/json'}));const a=make('a');a.href=url;a.download='academy-personal-notebook.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('personal-status').textContent='پشتیبان آماده شد.';}catch{$('personal-status').textContent='پشتیبان‌گیری ناموفق بود.';}};
+$('personal-import').onchange=async()=>{try{const file=$('personal-import').files[0];if(!file)return;if(file.size>5000000)throw Error('حجم فایل زیاد است');const x=JSON.parse(await file.text());if(x.version!==1||!x.personal||typeof x.personal!=='object'||Array.isArray(x.personal))throw Error('قالب نامعتبر');const clean=Object.create(null);const paths=new Set(catalog.map(i=>i.path));for(const [path,p] of Object.entries(x.personal)){if(!paths.has(path)||!p||typeof p!=='object'||Array.isArray(p)||('note' in p&&(typeof p.note!=='string'||p.note.length>10000))||['bookmark','favorite'].some(k=>k in p&&typeof p[k]!=='boolean'))throw Error('رکورد نامعتبر یا منبع ناشناخته');clean[path]={note:p.note||'',bookmark:!!p.bookmark,favorite:!!p.favorite};}if(!confirm('اطلاعات شخصی فعلی با پشتیبان جایگزین شود؟'))return;write(personalKey,clean);renderNotebook();renderLibrary();$('personal-status').textContent='بازیابی موفق بود.';}catch(e){$('personal-status').textContent='بازیابی ناموفق: '+e.message;}finally{$('personal-import').value='';}};
 function scoped() {
   return catalog.filter(item => active === 'all' || item.subject === active);
 }
