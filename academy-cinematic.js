@@ -1,11 +1,14 @@
 // Optional WebGL enhancement. Existing CSS book remains the fallback.
 const host=document.querySelector('.scene');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-if(host && !reduced.matches) enhance().catch(()=>{});
+if(host && !reduced.matches && !navigator.connection?.saveData && 'ResizeObserver' in window && 'IntersectionObserver' in window){
+ const start=new IntersectionObserver(([entry])=>{if(entry.isIntersecting){start.disconnect();if(!reduced.matches)enhance().catch(()=>{});}}, {rootMargin:'100px'});
+ start.observe(host);
+}
 async function enhance(){
  const T=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
  const renderer=new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});
- renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
+ renderer.setPixelRatio(Math.min(devicePixelRatio,matchMedia('(pointer:coarse)').matches?1.25:1.5));
  renderer.setClearColor(0,0);
  const scene=new T.Scene(),camera=new T.PerspectiveCamera(35,1,.1,50);
  camera.position.set(0,0,8);
@@ -45,5 +48,5 @@ async function enhance(){
  addEventListener('scroll',schedule,{passive:true});document.addEventListener('visibilitychange',schedule);
  host.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=host.getBoundingClientRect();px=(e.clientX-r.left)/r.width-.5;py=(e.clientY-r.top)/r.height-.5;schedule()});
  host.addEventListener('pointerleave',()=>{px=py=0;schedule()});
- reduced.addEventListener('change',()=>{if(lost)return;if(reduced.matches){visible=false;renderer.domElement.hidden=true;host.querySelector('.book').style.visibility='visible';}else{visible=true;renderer.domElement.hidden=false;host.querySelector('.book').style.visibility='hidden';schedule()}});
+ reduced.addEventListener('change',()=>{if(lost)return;if(reduced.matches){visible=false;renderer.domElement.style.display='none';host.querySelector('.book').style.visibility='visible';}else{visible=true;renderer.domElement.style.display='block';host.querySelector('.book').style.visibility='hidden';schedule()}});
 }
